@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "juegos": {
     "game:mortal-kombat-arcade-1992": {
       "carpeta": "img/fatality/mk1-arcade/",
@@ -215,6 +215,88 @@
           "fatality": [
             "img/fatality/mk1-snes/the-pit-fatality.gif"
           ]
+        }
+      ]
+    },
+    "game:mortal-kombat-game-boy-1993": {
+      "carpeta": "img/fatality/mk1-gameboy/",
+      "intro": "La versión portátil: 6 luchadores, porque Johnny Cage no está en el cartucho, y Fatalities simplificados en blanco y negro. Compara con el arcade y califica.",
+      "botones": "Controles de Game Boy: B = Golpe · A = Patada · START = Bloqueo. Algunas guías antiguas indican A+B como bloqueo: si no te sale con START, prueba A+B. Las flechas asumen que miras hacia la derecha.",
+      "lista": [
+        {
+          "id": "kano",
+          "personaje": "Kano",
+          "nombre": "Patada alta",
+          "seq": "↓ → → A",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Kano remata al rival con una patada alta.",
+          "fuente": "MKKomplete (lista de Game Boy) · confirmado con la guía de GameFAQs (Cybertaz)",
+          "fatality": [
+            "img/fatality/mk1-gameboy/kano-fatality.gif"
+          ]
+        },
+        {
+          "id": "liu-kang",
+          "personaje": "Liu Kang",
+          "nombre": "Voltereta + uppercut",
+          "seq": "→ → ← B",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Liu Kang da una voltereta en el aire y termina con un uppercut que deja al rival tendido en el suelo.",
+          "fuente": "MKKomplete (lista de Game Boy) · confirmado con la guía de GameFAQs (Cybertaz)",
+          "fatality": [
+            "img/fatality/mk1-gameboy/liu-kang-fatality.gif"
+          ],
+          "dato": "A diferencia del arcade, aquí no hay que girar la cruceta en círculo: basta con 3 direcciones y el puño."
+        },
+        {
+          "id": "raiden",
+          "personaje": "Rayden",
+          "nombre": "Electrocución",
+          "seq": "← → ↓ START",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Rayden se transforma en energía, electrocuta al rival y lo deja tirado en el suelo.",
+          "fuente": "MKKomplete (lista de Game Boy)",
+          "fatality": [
+            "img/fatality/mk1-gameboy/raiden-fatality.gif"
+          ],
+          "dato": "En Game Boy se escribe 'Rayden', como en las versiones de consola."
+        },
+        {
+          "id": "scorpion",
+          "personaje": "Scorpion",
+          "nombre": "¡Toasty! (aliento de fuego)",
+          "seq": "→ → → START",
+          "distancia": "A media pantalla (un salto de distancia)",
+          "descripcion": "Se quita la máscara, muestra la calavera y le escupe fuego al rival hasta dejarlo en esqueleto.",
+          "fuente": "MKKomplete (lista de Game Boy) · confirmado con la guía de GameFAQs (Cybertaz)",
+          "fatality": [
+            "img/fatality/mk1-gameboy/scorpion-fatality.gif"
+          ]
+        },
+        {
+          "id": "sonya",
+          "personaje": "Sonya Blade",
+          "nombre": "Beso de fuego",
+          "seq": "← ← → START",
+          "distancia": "A distancia de barrido (un par de pasos)",
+          "descripcion": "Lanza un beso de fuego que calcina al rival y lo deja en esqueleto.",
+          "fuente": "MKKomplete (lista de Game Boy) · confirmado con la guía de GameFAQs (Cybertaz)",
+          "fatality": [
+            "img/fatality/mk1-gameboy/sonya-fatality.gif"
+          ]
+        },
+        {
+          "id": "sub-zero",
+          "personaje": "Sub-Zero",
+          "nombre": "Puñetazo demoledor",
+          "seq": "→ ↓ → B",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Un solo puñetazo que manda al rival volando hasta el otro lado de la pantalla. Nada de arrancar la columna.",
+          "fuente": "MKKomplete (lista de Game Boy)",
+          "fatality": [
+            "img/fatality/mk1-gameboy/sub-zero-fatality.gif"
+          ],
+          "dato": "Arcade: arrancaba la cabeza con la columna. SNES: congelaba y rompía. Game Boy: un solo puñetazo."
         }
       ]
     }
