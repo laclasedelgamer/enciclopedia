@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 5,
   "juegos": {
     "game:mortal-kombat-arcade-1992": {
       "carpeta": "img/fatality/mk1-arcade/",
@@ -104,6 +104,117 @@
             "img/fatality/mk1-arcade/the-pit-fatality.gif"
           ],
           "fuente": "MKKomplete, lista de remates MK 1992 (arcade)"
+        }
+      ]
+    },
+    "game:mortal-kombat-snes-1993": {
+      "carpeta": "img/fatality/mk1-snes/",
+      "intro": "La versión censurada por Nintendo: el juego los llama 'Finishing Moves', la sangre es gris y 3 Fatalities fueron reemplazados. Compara con el arcade y califica.",
+      "botones": "Controles de fábrica de SNES: Y = Golpe alto · B = Golpe bajo · X = Patada alta · A = Patada baja · L o R = Bloqueo. Las flechas asumen que miras hacia la derecha.",
+      "lista": [
+        {
+          "id": "johnny-cage",
+          "personaje": "Johnny Cage",
+          "nombre": "Patada que atraviesa",
+          "seq": "→ → → Y",
+          "distancia": "Pegado al rival",
+          "descripcion": "En vez del uppercut que vuela la cabeza, Johnny Cage atraviesa al rival con una patada. Es uno de los Fatalities que Nintendo cambió por completo.",
+          "fuente": "MKKomplete (comandos y botones de SNES) · Movie-Censorship.com (comparación SNES vs. arcade)",
+          "dato": "Arcade: decapitaba de un uppercut. SNES: lo cambiaron por esta patada.",
+          "fatality": [
+            "img/fatality/mk1-snes/johnny-cage-fatality.webp"
+          ]
+        },
+        {
+          "id": "kano",
+          "personaje": "Kano",
+          "nombre": "Golpe al pecho",
+          "seq": "← ↓ → B",
+          "distancia": "Pegado al rival",
+          "descripcion": "Kano golpea el pecho del rival y levanta la mano en alto, pero sin el corazón.",
+          "fuente": "MKKomplete (comandos y botones de SNES) · Movie-Censorship.com (comparación SNES vs. arcade)",
+          "dato": "Arcade: arrancaba el corazón y lo mostraba. SNES: mismo movimiento, sin corazón.",
+          "fatality": [
+            "img/fatality/mk1-snes/kano-fatality.gif"
+          ]
+        },
+        {
+          "id": "liu-kang",
+          "personaje": "Liu Kang",
+          "nombre": "Voltereta mariposa + uppercut",
+          "seq": "\"Mantén L/R\" → ↓ ← ↑ →",
+          "distancia": "Cualquier distancia, pero debe alcanzarlo",
+          "descripcion": "Gira la palanca en un círculo completo: voltereta y uppercut que saca al rival de la pantalla. Igual que en el arcade, solo sin sangre.",
+          "fuente": "MKKomplete (comandos y botones de SNES) · Movie-Censorship.com (comparación SNES vs. arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/liu-kang-fatality.webp"
+          ],
+          "dato": "La animación es la misma del arcade; en SNES el líquido se ve gris en vez de rojo."
+        },
+        {
+          "id": "raiden",
+          "personaje": "Raiden",
+          "nombre": "Electrocución hasta las cenizas",
+          "seq": "→ ← ← ← Y",
+          "distancia": "Pegado al rival",
+          "descripcion": "Electrocuta al rival hasta reducirlo a cenizas, y solo queda una calavera en el suelo.",
+          "fuente": "MKKomplete (comandos y botones de SNES) · Movie-Censorship.com (comparación SNES vs. arcade)",
+          "dato": "Arcade: la cabeza le estallaba. SNES: lo deja hecho cenizas.",
+          "fatality": [
+            "img/fatality/mk1-snes/raiden-fatality.webp"
+          ]
+        },
+        {
+          "id": "scorpion",
+          "personaje": "Scorpion",
+          "nombre": "Aliento de fuego",
+          "seq": "\"Mantén L/R\" ↑ ↑",
+          "distancia": "A distancia de barrido",
+          "descripcion": "Se quita la máscara, muestra la calavera y quema al rival con fuego. La animación es igual al arcade; solo se quitó el grito del rival.",
+          "fuente": "MKKomplete (comandos y botones de SNES) · Movie-Censorship.com (comparación SNES vs. arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/scorpion-fatality.webp"
+          ],
+          "dato": "La animación es la misma del arcade; en SNES el líquido se ve gris en vez de rojo."
+        },
+        {
+          "id": "sonya",
+          "personaje": "Sonya Blade",
+          "nombre": "Beso de fuego",
+          "seq": "→ → ← ← L/R",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Lanza un beso de fuego que calcina al rival. Igual al arcade; solo se quitó el grito del rival.",
+          "fuente": "MKKomplete (comandos y botones de SNES) · Movie-Censorship.com (comparación SNES vs. arcade)",
+          "fatality": [
+            "img/fatality/mk1-snes/sonya-fatality.webp"
+          ]
+        },
+        {
+          "id": "sub-zero",
+          "personaje": "Sub-Zero",
+          "nombre": "Congelar y romper",
+          "seq": "→ ↓ → Y",
+          "distancia": "Pegado al rival",
+          "descripcion": "Salta hacia atrás, congela al rival con un rayo de hielo, vuelve de un salto y lo hace pedazos de un golpe.",
+          "fuente": "MKKomplete (comandos y botones de SNES) · Movie-Censorship.com (comparación SNES vs. arcade)",
+          "dato": "Arcade: arrancaba la cabeza con la columna. Este reemplazo gustó tanto que volvió en Mortal Kombat II.",
+          "fatality": [
+            "img/fatality/mk1-snes/sub-zero-fatality.webp"
+          ]
+        },
+        {
+          "id": "the-pit",
+          "escenario": true,
+          "personaje": "The Pit (El Puente)",
+          "nombre": "Uppercut al foso de pinchos",
+          "seq": "↓ + Y",
+          "distancia": "Pegado al rival, en el escenario The Pit",
+          "descripcion": "Un uppercut en el 'Finish Him' lanza al rival desde el puente al foso, donde cae sobre los pinchos.",
+          "dato": "En SNES quitaron los cadáveres, restos y esqueletos que se ven en el fondo del foso del arcade.",
+          "fuente": "MKKomplete (comandos y botones de SNES) · Movie-Censorship.com (comparación SNES vs. arcade)",
+          "fatality": [
+            "img/fatality/mk1-snes/the-pit-fatality.gif"
+          ]
         }
       ]
     }

@@ -201,6 +201,7 @@ h2.sec{margin:0 0 10px;font-family:var(--f-pixel);font-size:11px;color:var(--gol
 .k.sys{background:#6b6b6b;border-radius:999px;font-size:10px;letter-spacing:.08em;height:24px;padding:0 10px}
 .k.n64a{background:#2f5fd0;border-radius:50%;width:30px;padding:0}.k.n64b{background:#2f9e48;border-radius:50%;width:30px;padding:0}
 .k.n64c{background:#e3b320;color:#222;border-radius:50%;width:30px;padding:0;font-size:12px}.k.n64s{background:#C8102E;border-radius:999px;font-size:10px;height:24px;padding:0 10px}
+.k.snes{border-radius:50%;width:30px;padding:0}.k.sa{background:#C8102E}.k.sb{background:#E8B13A;color:#222}.k.sx{background:#2f5fd0}.k.sy{background:#2f9e48}
 .k.sh{background:#555;border-radius:6px;font-size:12px}
 .k.name{background:transparent;border:1.5px dashed var(--gold);color:var(--gold);border-radius:6px;font-family:var(--f-pixel);font-size:10px;font-weight:400;box-shadow:none;padding:0 10px;height:30px}
 .k.plus{min-width:auto;background:none;box-shadow:none;color:var(--muted);padding:0 2px}
@@ -681,6 +682,7 @@ var prem={status:lsGet('premStatus','none'),codigo:lsGet('premCodigo','')};
 var PREM_FIELDS=['duracion','dificultad','rareza','precio','disponibilidad','historia','curiosidades','notaMundial'];
 function keyHtml(tok,cons){
   var n64=/N64|Nintendo 64/i.test(cons||'');
+  if(/^(SNES|Super Famicom)$/i.test(cons||'')&&/^[ABXY]$/.test(tok))return '<span class="k snes s'+tok.toLowerCase()+'">'+tok+'</span>';
   if(/^".*"$/.test(tok))return '<span class="k name">'+esc(tok.slice(1,-1))+'</span>';
   if(tok==='+')return '<span class="k plus">+</span>';
   if(/^[↑↓←→↖↗↘↙]$/.test(tok))return '<span class="k dp">'+tok+'</span>';
