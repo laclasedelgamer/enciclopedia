@@ -1,5 +1,5 @@
 {
- "version": 1796510328940,
+ "version": 1796585379872,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -23909,6 +23909,136 @@
    "trucos": [],
    "secretos": [],
    "huella": "f501540adb02a93c"
+  },
+  {
+   "id": "game:virtua-fighter-saturn-1995",
+   "titulo": "Virtua Fighter",
+   "consola": "Sega Saturn",
+   "anio": "1995",
+   "genero": "Lucha (3D)",
+   "desarrolladora": "Sega AM2 (editado por Sega)",
+   "nota": 0,
+   "duracion": "Aprox. 20–40 minutos para terminar el modo arcade (según habilidad); rejugable sin fin en versus",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Barato",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Una misteriosa organización convoca al Torneo Mundial de Lucha y reúne a ocho de los mejores peleadores del planeta, cada uno con un estilo de artes marciales real: Akira Yuki (Hakkyokuken), Pai Chan y su padre Lau Chan (Kung fu), el luchador Wolf Hawkfield, el pescador Jeffry McWild (Pancracio), el ninja Kage-Maru y los hermanos estadounidenses Sarah y Jacky Bryant. El ganador debe enfrentar a Dural, una peleadora metálica que copia los movimientos de todos. Es el primer juego de lucha con personajes y escenarios hechos completamente en polígonos 3D: se pelea en un ring y quien sale de él pierde el round. Solo usa tres botones: golpe, patada y bloqueo.",
+   "curiosidades": [
+    "El Virtua Fighter original (arcade, 1993) fue el primer juego de lucha en 3D poligonal de la historia.",
+    "En Japón salió el 22 de noviembre de 1994, el mismo día que la consola, y se vendió casi uno a uno con la Saturn: fue la razón para comprarla.",
+    "En Norteamérica venía incluido con la Saturn cuando la consola se lanzó por sorpresa el 11 de mayo de 1995, cuatro meses antes de la fecha anunciada.",
+    "Pocos meses después Sega sacó Virtua Fighter Remix, con texturas y modelos mejorados, y en EE. UU. se lo regaló por correo a quienes registraron su Saturn.",
+    "La versión de Saturn tiene fallos de polígonos que parpadean o se cortan en algunos golpes: Sega Retro tiene registrados varios."
+   ],
+   "notaMundial": "En GameRankings tiene 90% (3 reseñas). Edge le dio 9/10, Electronic Gaming Monthly 31,5/40, Famitsu 36/40 y la revista japonesa Sega Saturn Tsūshin 38/40. Según PriceCharting, el disco suelto ronda los US$11, completo unos US$20 y nuevo cerca de US$20.",
+   "halloween": false,
+   "portada": "img/55a5c611c8c0a369.jpg",
+   "contraportada": "img/71b1ce10a63d0507.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796585379872,
+   "huella": "5d1b3cc35e888798",
+   "trucos": [
+    {
+     "nombre": "Jugar con Dural",
+     "donde": "Pantalla de selección de personaje (modo Arcade o VS)",
+     "seq": "Abajo, Arriba, Derecha, A + Izquierda",
+     "efecto": "Permite elegir a Dural, la jefa final de metal.",
+     "fuente": "GameRevolution (trucos de Saturn)",
+     "conf": false
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Saltarse la introducción con los créditos",
+     "donde": "Durante el demo que se repite en la pantalla de título",
+     "seq": "Mantener Start",
+     "efecto": "Cuando Sarah patea a Kage aparecen los créditos del equipo; al soltar Start se detienen.",
+     "fuente": "StrategyWiki",
+     "conf": false
+    }
+   ]
+  },
+  {
+   "id": "game:daytona-usa-championship-circuit-edition-saturn-1996",
+   "titulo": "Daytona USA: Championship Circuit Edition",
+   "consola": "Sega Saturn",
+   "anio": "1996",
+   "genero": "Carreras",
+   "desarrolladora": "Sega AM3 (editado por Sega Sports)",
+   "nota": 0,
+   "duracion": "Aprox. 1–3 horas para ganar las 5 pistas (según habilidad)",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Barato",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Una nueva versión del Daytona USA de Saturn, hecha para corregir los problemas del port de 1995. Corres en autos de stock car estilo NASCAR por cinco pistas: las tres del arcade (Three Seven Speedway, Dinosaur Canyon y Seaside Street Galaxy) y dos nuevas, National Park Speedway y Desert City. Puedes elegir entre 8 autos, cada uno con su equipo, y jugar en modo Arcade, Time Attack con fantasma o en pantalla dividida para dos jugadores. Funciona con el control 3D y el volante Arcade Racer.",
+   "curiosidades": [
+    "Se hizo como una disculpa: el primer Daytona USA de Saturn (1995) fue criticado por correr a unos 20 cuadros por segundo y por los objetos que aparecían de golpe en la pista. Esta versión corre a 30 cuadros estables.",
+    "Lo desarrolló Sega AM3, el mismo equipo que hizo el port de Sega Rally Championship para Saturn. Tenían planeado llevar Indy 500 a la consola, pero cambiaron de proyecto por la demanda de los fans.",
+    "Salió primero en Europa (14 de noviembre de 1996) y después en Norteamérica, al revés de lo normal. En Japón salió en 1997 como Daytona USA Circuit Edition, con más ajustes.",
+    "Richard Jacques y Jun Senoue remezclaron la música original en estilos rock, techno, jazz y funk.",
+    "La versión Daytona USA C.C.E. NetLink Edition (1998), para jugar en línea, es uno de los juegos más raros y caros de Saturn: en PriceCharting completa supera los US$4.000."
+   ],
+   "notaMundial": "Sega Saturn Magazine le dio 90%, Total Saturn 92%, Game Informer 8/10 y GameSpot 6,8/10. Según PriceCharting, el disco suelto ronda los US$16, completo unos US$30 y nuevo cerca de US$65.",
+   "halloween": false,
+   "portada": "img/e33d6bfaf19005c1.jpg",
+   "contraportada": "img/ea6693146c41f250.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796585379872,
+   "huella": "c15bb2a7e1b8bc8e",
+   "trucos": [
+    {
+     "nombre": "Modo espejo",
+     "donde": "Pantalla de selección de pista",
+     "seq": "Mantener X + Y + Z y presionar C",
+     "efecto": "Aparece \"MIRROR MODE\": las pistas se corren al revés, como en un espejo.",
+     "fuente": "FAQ de FFOGalvatron (GameFAQs, 2005)",
+     "conf": false
+    },
+    {
+     "nombre": "Auto Daytona original",
+     "donde": "Al elegir Arcade, Time Attack o 2 Player Battle en el menú principal",
+     "seq": "Mantener R + X + Y + Z y presionar C",
+     "efecto": "Aparece el auto \"Daytona\" en la selección (agarre, aceleración y velocidad al máximo). También se desbloquea para siempre ganando todas las pistas en dificultad normal.",
+     "fuente": "FAQ de FFOGalvatron (GameFAQs, 2005)",
+     "conf": false
+    },
+    {
+     "nombre": "Correr con el caballo (Uma)",
+     "donde": "Al elegir Arcade, Time Attack o 2 Player Battle en el menú principal",
+     "seq": "Mantener L + X + Z y presionar C",
+     "efecto": "Aparece Uma, un caballo que corre como si fuera un auto. Con L + R + Y + Z sale Uma2, el mismo caballo con otros colores.",
+     "fuente": "FAQ de FFOGalvatron (GameFAQs, 2005)",
+     "conf": false
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Jeffry baila",
+     "donde": "Seaside Street Galaxy, frente a la estatua de Jeffry (de Virtua Fighter)",
+     "seq": "Detente cerca y presiona X varias veces",
+     "efecto": "La estatua de Jeffry gira y da una vuelta de breakdance.",
+     "fuente": "Sega Retro y Codex Gamicus",
+     "conf": true
+    },
+    {
+     "nombre": "Máquina tragamonedas",
+     "donde": "Three Seven Speedway, antes de la curva cerrada",
+     "seq": "",
+     "efecto": "En la pared hay una tragamonedas que funciona de verdad mientras corres.",
+     "fuente": "FAQ de FFOGalvatron (GameFAQs, 2005)",
+     "conf": false
+    },
+    {
+     "nombre": "Letrero secreto",
+     "donde": "Dinosaur Canyon",
+     "seq": "",
+     "efecto": "Da la vuelta en la partida y acelera hasta una rampa; súbela y entra a un pequeño túnel donde hay un letrero escondido.",
+     "fuente": "FAQ de FFOGalvatron (GameFAQs, 2005)",
+     "conf": false
+    }
+   ]
   }
  ]
 }
