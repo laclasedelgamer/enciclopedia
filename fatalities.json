@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "juegos": {
     "game:mortal-kombat-arcade-1992": {
       "carpeta": "img/fatality/mk1-arcade/",
@@ -229,11 +229,12 @@
           "nombre": "Patada alta",
           "seq": "↓ → → A",
           "distancia": "Desde cualquier distancia",
-          "descripcion": "Kano remata al rival con una patada alta.",
+          "descripcion": "Kano salta y le da una patada alta tan fuerte que el rival sale volando por arriba de la pantalla.",
           "fuente": "MKKomplete (lista de Game Boy) · confirmado con la guía de GameFAQs (Cybertaz)",
           "fatality": [
             "img/fatality/mk1-gameboy/kano-fatality.gif"
-          ]
+          ],
+          "dato": "Arcade: arrancaba el corazón. SNES: golpe al pecho. Game Boy: una patada que lo saca de la pantalla."
         },
         {
           "id": "liu-kang",
