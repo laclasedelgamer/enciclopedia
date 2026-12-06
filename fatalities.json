@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "juegos": {
     "game:mortal-kombat-arcade-1992": {
       "carpeta": "img/fatality/mk1-arcade/",
@@ -298,6 +298,296 @@
             "img/fatality/mk1-gameboy/sub-zero-fatality.gif"
           ],
           "dato": "Arcade: arrancaba la cabeza con la columna. SNES: congelaba y rompía. Game Boy: un solo puñetazo."
+        }
+      ]
+    },
+    "game:mortal-kombat-ii-arcade-1993": {
+      "carpeta": "img/fatality/mk2-arcade/",
+      "intro": "Mortal Kombat II: 12 luchadores, 2 Fatalities por personaje y los nuevos Friendships, el chiste de Midway para burlarse de la polémica por la violencia. Califica los dos tipos.",
+      "botones": "HP = Golpe alto · LP = Golpe bajo · HK = Patada alta · LK = Patada baja · BL = Bloqueo. Las flechas asumen que miras hacia la derecha.",
+      "lista": [
+        {
+          "id": "johnny-cage-f1",
+          "personaje": "Johnny Cage",
+          "nombre": "Uppercut decapitador",
+          "seq": "→ → ↓ ↑",
+          "distancia": "Pegado al rival",
+          "descripcion": "Un uppercut que le vuela la cabeza al rival, como en el primer juego.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/johnny-cage-f1.webp"
+          ]
+        },
+        {
+          "id": "johnny-cage-f2",
+          "personaje": "Johnny Cage",
+          "nombre": "Arranca-torso",
+          "seq": "↓ ↓ → → LP",
+          "distancia": "Pegado al rival",
+          "descripcion": "Toma al rival y lo parte en dos: le arranca el torso y deja las piernas en pie.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/johnny-cage-f2.webp"
+          ]
+        },
+        {
+          "id": "johnny-cage-fr",
+          "personaje": "Johnny Cage",
+          "nombre": "Autógrafo",
+          "seq": "↓ ↓ ↓ ↓ HK",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "En vez de rematar, Johnny Cage saca una foto suya autografiada para su fan.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/johnny-cage-friendship.webp"
+          ],
+          "tipo": "friendship",
+          "dato": "Friendship: no presiones LP ni HP en el último round."
+        },
+        {
+          "id": "jax-f1",
+          "personaje": "Jax",
+          "nombre": "Arranca-brazos",
+          "seq": "BL BL BL BL LP",
+          "distancia": "A distancia de barrido (un par de pasos)",
+          "descripcion": "Jax le arranca los dos brazos al rival de un tirón.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/jax-f1.webp"
+          ]
+        },
+        {
+          "id": "jax-f2",
+          "personaje": "Jax",
+          "nombre": "Aplasta-cabeza",
+          "seq": "\"Mantén LP\" → → → \"Suelta LP\"",
+          "distancia": "Pegado al rival",
+          "descripcion": "Junta las manos con tanta fuerza sobre la cabeza del rival que se la deshace.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/jax-f2.webp"
+          ]
+        },
+        {
+          "id": "jax-fr",
+          "personaje": "Jax",
+          "nombre": "Muñequitos de papel",
+          "seq": "↓ ↓ ↑ ↑ LK",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Jax recorta una tira de muñequitos de papel.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/jax-friendship.webp"
+          ],
+          "tipo": "friendship",
+          "dato": "Friendship: no presiones LP ni HP en el último round."
+        },
+        {
+          "id": "kitana-f1",
+          "personaje": "Kitana",
+          "nombre": "Beso de la muerte",
+          "seq": "\"Mantén LK\" → → ↓ → \"Suelta LK\"",
+          "distancia": "Pegado al rival",
+          "descripcion": "Le da un beso al rival, que se infla como un globo y revienta.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/kitana-f1.webp"
+          ]
+        },
+        {
+          "id": "kitana-f2",
+          "personaje": "Kitana",
+          "nombre": "Abanico decapitador",
+          "seq": "BL BL BL HK",
+          "distancia": "Pegado al rival",
+          "descripcion": "Con sus abanicos de acero le corta la cabeza al rival.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/kitana-f2.webp"
+          ]
+        },
+        {
+          "id": "kitana-fr",
+          "personaje": "Kitana",
+          "nombre": "Torta de cumpleaños",
+          "seq": "↓ ↓ ↓ ↑ + LK",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Kitana saca una torta de cumpleaños con velitas.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/kitana-friendship.webp"
+          ],
+          "tipo": "friendship",
+          "dato": "Friendship: no presiones LP ni HP en el último round. Mantener BL es opcional."
+        },
+        {
+          "id": "kung-lao-f1",
+          "personaje": "Kung Lao",
+          "nombre": "Sombrero decapitador",
+          "seq": "\"Mantén LP\" ← → \"Suelta LP\"",
+          "distancia": "A pantalla completa (lo más lejos posible)",
+          "descripcion": "Lanza su sombrero con filo de navaja, que le corta la cabeza al rival.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/kung-lao-f1.webp"
+          ],
+          "dato": "Mientras el sombrero vuela, se puede guiar con ↑ y ↓."
+        },
+        {
+          "id": "kung-lao-f2",
+          "personaje": "Kung Lao",
+          "nombre": "Corte por la mitad",
+          "seq": "→ → → LK",
+          "distancia": "A distancia de barrido (un par de pasos)",
+          "descripcion": "Se saca el sombrero y parte al rival en dos, de arriba abajo.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/kung-lao-f2.webp"
+          ]
+        },
+        {
+          "id": "kung-lao-fr",
+          "personaje": "Kung Lao",
+          "nombre": "Truco de magia",
+          "seq": "← ← ← ↓ HK",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Como un mago, Kung Lao saca un conejo de su sombrero.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/kung-lao-friendship.webp"
+          ],
+          "tipo": "friendship",
+          "dato": "Friendship: no presiones LP ni HP en el último round."
+        },
+        {
+          "id": "liu-kang-f1",
+          "personaje": "Liu Kang",
+          "nombre": "Voltereta mariposa + uppercut",
+          "seq": "\"Mantén BL\" → ↑ ← ↓ →",
+          "distancia": "A distancia de barrido (un par de pasos)",
+          "descripcion": "Gira la palanca en un círculo completo: rueda de patadas y un uppercut que manda al rival por los aires.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/liu-kang-f1.webp"
+          ],
+          "dato": "Es la evolución del Fatality de Liu Kang en el primer Mortal Kombat."
+        },
+        {
+          "id": "liu-kang-f2",
+          "personaje": "Liu Kang",
+          "nombre": "Mordida del dragón",
+          "seq": "↓ → ← ← HK",
+          "distancia": "Pegado al rival",
+          "descripcion": "Liu Kang se transforma en dragón y parte al rival de un mordisco.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/liu-kang-f2.webp"
+          ]
+        },
+        {
+          "id": "liu-kang-fr",
+          "personaje": "Liu Kang",
+          "nombre": "Bola de disco",
+          "seq": "→ ← ← ← LK",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Baja una bola de disco y Liu Kang se pone a bailar.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/liu-kang-friendship.webp"
+          ],
+          "tipo": "friendship",
+          "dato": "Friendship: no presiones LP ni HP en el último round."
+        },
+        {
+          "id": "reptile-f1",
+          "personaje": "Reptile",
+          "nombre": "¡Yummy! (lengua)",
+          "seq": "← ← ↓ LP",
+          "distancia": "A media pantalla (un salto de distancia)",
+          "descripcion": "Se quita la máscara, atrapa la cabeza del rival con su lengua y se la come.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/reptile-f1.webp"
+          ]
+        },
+        {
+          "id": "reptile-f2",
+          "personaje": "Reptile",
+          "nombre": "Corte invisible",
+          "seq": "→ → ↓ HK",
+          "distancia": "Pegado al rival",
+          "descripcion": "Se vuelve invisible y le corta el torso al rival sin que se vea venir.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/reptile-f2.webp"
+          ],
+          "dato": "Primero hay que estar invisible."
+        },
+        {
+          "id": "reptile-fr",
+          "personaje": "Reptile",
+          "nombre": "Muñeco de Reptile",
+          "seq": "← ← ↓ LK",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Reptile intenta venderte un muñeco de sí mismo.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/reptile-fr.webp"
+          ],
+          "tipo": "friendship",
+          "dato": "Friendship: no presiones LP ni HP en el último round."
+        },
+        {
+          "id": "shang-tsung-f1",
+          "personaje": "Shang Tsung",
+          "nombre": "Robo de almas",
+          "seq": "\"Mantén BL\" ↑ ↓ ↑ + LK",
+          "distancia": "Pegado al rival",
+          "descripcion": "Levanta al rival en el aire y le absorbe la energía vital hasta dejarlo seco.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/shang-tsung-f1.webp"
+          ],
+          "dato": "Mantener BL es opcional."
+        },
+        {
+          "id": "shang-tsung-f2",
+          "personaje": "Shang Tsung",
+          "nombre": "Explosión interna",
+          "seq": "\"Mantén HK 2 seg\" \"Suelta HK\"",
+          "distancia": "A distancia de barrido (un par de pasos)",
+          "descripcion": "Se convierte en niebla, se mete dentro del cuerpo del rival y lo hace estallar.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/shang-tsung-f2.webp"
+          ]
+        },
+        {
+          "id": "shang-tsung-f3",
+          "personaje": "Shang Tsung",
+          "nombre": "Transformación en Kintaro",
+          "seq": "\"Mantén LP 30 seg\" \"Suelta LP\"",
+          "distancia": "A distancia de barrido (un par de pasos)",
+          "descripcion": "Se transforma en Kintaro y de un golpe manda el torso del rival al otro lado de la pantalla.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/shang-tsung-f3.webp"
+          ],
+          "dato": "Hay que mantener LP apretado durante todo el último round: unos 30 segundos."
+        },
+        {
+          "id": "shang-tsung-fr",
+          "personaje": "Shang Tsung",
+          "nombre": "Arcoíris",
+          "seq": "← ← ↓ → HK",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Aparece un arcoíris sobre la cabeza de Shang Tsung.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/shang-tsung-fr.webp"
+          ],
+          "tipo": "friendship",
+          "dato": "Friendship: no presiones LP ni HP en el último round."
         }
       ]
     }
