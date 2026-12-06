@@ -854,6 +854,8 @@ function codeFromUrl(){
 /* ---------- FATALITY (datos en fatalities.json, votos en Firestore: fatalities/{clave}) ---------- */
 var FAT_URL='fatalities.json';
 var FAT_CRIT=[['o','Originalidad','¿Idea nueva o ya vista?'],['b','Brutalidad','¿Qué tan salvaje es?'],['r','Realidad','¿Qué tan real se ve?'],['c','Coherencia','¿Calza con el personaje?']];
+var FR_CRIT=FAT_CRIT.map(function(c){return c[0]==='b'?['b','Humor','¿Qué tan gracioso es?']:c});
+function critOf(x){return x&&x.tipo==='friendship'?FR_CRIT:FAT_CRIT}
 var fat={data:lsGet('fatCache',null),comm:lsGet('fatComm',{}),mine:lsGet('fatMine',{}),pending:lsGet('fatPending',{}),busy:{}};
 function fatOf(g){var d=fat.data&&fat.data.juegos;var f=d&&d[g.id];return f&&Array.isArray(f.lista)&&f.lista.length?f:null}
 function loadFat(){
@@ -888,7 +890,7 @@ function fatHtml(g){
     '</div></details>'}).join('');
   return '<section class="fatsec" id="fatBox"><h2 class="sec">☠ FATALITY</h2>'+
     (f.intro?'<p class="fat-intro">'+esc(f.intro)+'</p>':'')+
-    '<p class="fat-intro">Toca un luchador para ver cómo se hace y califica su Fatality de <b>1 (pésimo)</b> a <b>7 (excelente)</b> en 4 parámetros. Tu nota se suma a la de la comunidad.</p>'+
+    '<p class="fat-intro">Toca un luchador para ver cómo se hace y califica su Fatality de <b>1 (pésimo)</b> a <b>7 (excelente)</b> en 4 parámetros. Tu nota se suma a la de la comunidad.'+(f.lista.some(function(x){return x.tipo==='friendship'})?' En los <b>Friendships</b>, Brutalidad se cambia por <b>Humor</b>.':'')+'</p>'+
     (f.botones?'<div class="fat-keys">🎮 '+esc(f.botones)+'</div>':'')+
     '<div class="fat-top" id="fatTop" hidden></div><div class="fatlist">'+cards+'</div></section>';
 }
@@ -902,11 +904,11 @@ function paintFat(g){
     if(a&&(!best||a.t>best.a.t||(a.t===best.a.t&&a.v>best.a.v)))best={x:x,a:a};
     var cb=d.querySelector('[data-fcomm]');
     cb.innerHTML='<span class="lbl">NOTA DE LA COMUNIDAD</span>'+(a?
-      FAT_CRIT.map(function(c){return '<div class="fbar"><span>'+c[1]+'</span><i><span style="width:'+(a[c[0]]/7*100)+'%"></span></i><b>'+fmt1(a[c[0]])+'</b></div>'}).join('')+
+      critOf(x).map(function(c){return '<div class="fbar"><span>'+c[1]+'</span><i><span style="width:'+(a[c[0]]/7*100)+'%"></span></i><b>'+fmt1(a[c[0]])+'</b></div>'}).join('')+
       '<span class="fres">Promedio: <b>'+fmt1(a.t)+' / 7</b> · '+a.v+(a.v===1?' voto':' votos')+'</span>'
       :'<span class="fres">'+(cloud.on||cloud.ready?'Aún nadie lo califica. ¡Sé el primero!':'Sin conexión: la nota de la comunidad aparecerá cuando vuelvas a estar en línea.')+'</span>');
     var m=fat.mine[k]||{},n=0,t=0,rows='';
-    FAT_CRIT.forEach(function(c){var v=m[c[0]]||0;if(v){n++;t+=v}
+    critOf(x).forEach(function(c){var v=m[c[0]]||0;if(v){n++;t+=v}
       var b='';for(var i=1;i<=7;i++)b+='<button type="button" data-c="'+c[0]+'" data-v="'+i+'" aria-pressed="'+(v===i)+'" aria-label="'+c[1]+' '+i+' de 7">'+i+'</button>';
       rows+='<div class="frow"><span class="rbname">'+c[1]+'<small>'+c[2]+'</small></span><div class="fpts" role="group" aria-label="'+c[1]+'">'+b+'</div></div>'});
     var mb=d.querySelector('[data-fmine]');
