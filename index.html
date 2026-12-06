@@ -309,6 +309,8 @@ h2.sec{margin:0 0 10px;font-family:var(--f-pixel);font-size:11px;color:var(--gol
         <option value="recent">Más recientes</option>
         <option value="year">Por año</option>
         <option value="mine">Mi nota</option>
+        <option value="console">Por consola</option>
+        <optgroup label="Ver solo una consola" id="sortCons"></optgroup>
       </select>
     </div>
     <div class="tabs" id="tabs" role="toolbar" aria-label="Filtrar por consola"></div>
@@ -415,11 +417,23 @@ function renderTabs(){
     return '<button type="button" class="tab'+cls+'" data-f="'+esc(t[0])+'" aria-pressed="'+(state.filter===t[0])+'">'+esc(t[1])+'<span class="n">'+n+'</span></button>';
   }).join('');
   $('tabs').innerHTML=html;
+  fillSortCons();
 }
+function consKey(c){var i=CONSOLE_ORDER.indexOf(c);return i<0?99:i}
+function fillSortCons(){
+  var og=$('sortCons');if(!og)return;
+  var seen={};state.games.forEach(function(g){if(g.consola)seen[g.consola]=(seen[g.consola]||0)+1});
+  var cons=Object.keys(seen).sort(function(a,b){return consKey(a)-consKey(b)||a.localeCompare(b)});
+  og.innerHTML='<option value="c:">Todas las consolas</option>'+cons.map(function(c){return '<option value="c:'+esc(c)+'">'+esc(CONSOLE_LABEL[c]||c)+'</option>'}).join('');
+  syncSortSel();
+}
+function syncSortSel(){var sel=$('sort');var isCons=state.filter&&state.filter.indexOf('__')!==0;sel.value=isCons?'c:'+state.filter:state.sort;if(sel.selectedIndex<0)sel.value=state.sort}
 $('tabs').addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;state.filter=b.dataset.f;lsSet('filter',state.filter.indexOf('__new')===0?'':state.filter);renderTabs();render()});
 $('q').addEventListener('input',function(){state.q=this.value;render()});
 $('sort').value=state.sort;
-$('sort').addEventListener('change',function(){state.sort=this.value;lsSet('sort',state.sort);render()});
+$('sort').addEventListener('change',function(){
+  if(this.value.indexOf('c:')===0){state.filter=this.value.slice(2);lsSet('filter',state.filter);renderTabs();render();return}
+  state.sort=this.value;lsSet('sort',state.sort);render()});
 
 function visible(){
   var q=norm(state.q).trim();
@@ -431,6 +445,7 @@ function visible(){
   var by={
     alpha:function(a,b){return norm(a.titulo).localeCompare(norm(b.titulo))},
     recent:function(a,b){return (b.actualizado||0)-(a.actualizado||0)||(b._i||0)-(a._i||0)},
+    console:function(a,b){return consKey(a.consola)-consKey(b.consola)||String(a.consola).localeCompare(String(b.consola))||norm(a.titulo).localeCompare(norm(b.titulo))},
     year:function(a,b){return (parseInt(a.anio)||9999)-(parseInt(b.anio)||9999)||norm(a.titulo).localeCompare(norm(b.titulo))},
     community:function(a,b){var x=comm(a.id),y=comm(b.id);return (y?y.avg:0)-(x?x.avg:0)||(y?y.v:0)-(x?x.v:0)||norm(a.titulo).localeCompare(norm(b.titulo))},
     mine:function(a,b){return (state.mine[b.id]||0)-(state.mine[a.id]||0)||norm(a.titulo).localeCompare(norm(b.titulo))}
@@ -594,7 +609,7 @@ function initCloud(){
       var auth=firebase.auth();cloud.db=firebase.firestore();
       if(cfg.emulator){auth.useEmulator('http://127.0.0.1:9099');cloud.db.useEmulator('127.0.0.1',8080)}
       cloud.on=true;
-      var sel=$('sort');if(!sel.querySelector('option[value="community"]')){var o=document.createElement('option');o.value='community';o.textContent='Mejor nota comunidad';sel.appendChild(o);if(state.sort==='community')sel.value='community'}
+      var sel=$('sort');if(!sel.querySelector('option[value="community"]')){var o=document.createElement('option');o.value='community';o.textContent='Mejor nota comunidad';sel.insertBefore(o,$('sortCons'));syncSortSel()}
       fetchStats();
       cloud.authed=auth.signInAnonymously().then(function(c){cloud.uid=c.user.uid});
       // No se devuelve esta cadena: cloud.ready debe quedar listo antes de activar claves
