@@ -1,0 +1,8 @@
+Los GIF de cada Fatality ya están en esta carpeta (<luchador>-fatality.webp / .gif).
+
+Si quieres agregar las 2 capturas de "Cómo se hace" de un luchador, nómbralas así:
+  <luchador>-comando-1.jpg   y   <luchador>-comando-2.jpg   (.png también sirve)
+
+Nombres: johnny-cage, kano, liu-kang, raiden, scorpion, sonya, sub-zero, the-pit
+Mientras no estén, la app simplemente no muestra ese espacio.
+Si reemplazas un archivo que ya subiste, sube el número de "version" en fatalities.json.

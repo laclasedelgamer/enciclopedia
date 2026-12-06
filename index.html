@@ -249,6 +249,41 @@ h2.sec{margin:0 0 10px;font-family:var(--f-pixel);font-size:11px;color:var(--gol
 .prem-badge{display:inline-block;margin-left:6px;padding:2px 5px;border-radius:3px;background:var(--gold);color:var(--surface2)}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:80;background:var(--surface2);border:1px solid var(--gold);color:var(--ink);border-radius:10px;padding:10px 16px;font-size:14px;max-width:calc(100% - 32px)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- FATALITY ---------- */
+.tab.fat[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.fatsec .sec{color:var(--red)}
+.fat-intro{font-size:14px;color:var(--muted);margin:0 0 10px;line-height:1.45}
+.fat-keys{font-size:12px;color:var(--muted);background:var(--surface2);border-radius:8px;padding:8px 10px;margin:0 0 10px;line-height:1.5}
+.fat-top{display:flex;align-items:center;gap:10px;background:rgba(200,16,46,.14);border:1px solid rgba(200,16,46,.55);border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px}
+.fat-top b{color:var(--gold)}
+.fatlist{display:grid;gap:10px}
+.trick.fat .tag{background:var(--red);color:#fff}
+.trick.fat .tn small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.fbadge{flex:0 0 auto;font-size:12px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
+.fsub{font-family:var(--f-pixel);font-size:8px;letter-spacing:.06em;color:var(--gold);margin-top:4px}
+.fimgs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fimgs button,.fimgs .fph{display:block;width:100%;aspect-ratio:4/3;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:var(--surface2);padding:0;cursor:zoom-in}
+.fimgs.one{grid-template-columns:1fr}.fimgs.one button{aspect-ratio:auto;cursor:zoom-in}.fimgs.one img{height:auto;object-fit:contain}
+.fimgs img{width:100%;height:100%;object-fit:cover;display:block}
+.fimgs .fph{display:grid;place-items:center;cursor:default;font-family:var(--f-pixel);font-size:7px;line-height:1.6;color:var(--muted);text-align:center;border-style:dashed}
+.fdato{font-size:13px;line-height:1.45;background:var(--surface2);border-left:3px solid var(--gold);border-radius:6px;padding:8px 10px}
+.fcomm,.fmine{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:7px}
+.fcomm .lbl,.fmine .lbl{color:var(--gold)}
+.fbar{display:grid;grid-template-columns:96px 1fr 34px;align-items:center;gap:8px;font-size:12px}
+.fbar i{display:block;height:8px;border-radius:99px;background:var(--surface2);overflow:hidden}
+.fbar i span{display:block;height:100%;background:var(--red)}
+.fbar b{text-align:right;font-variant-numeric:tabular-nums}
+.frow{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:8px}
+.frow .rbname{font-weight:800;font-size:12px;letter-spacing:.03em;text-transform:uppercase}
+.frow .rbname small{display:block;font-weight:400;font-size:10.5px;letter-spacing:0;text-transform:none;color:var(--muted)}
+.fpts{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.fpts button{height:34px;border-radius:7px;border:1.5px solid var(--line);background:var(--bg);color:var(--muted);font-weight:800;font-size:14px;cursor:pointer;padding:0;font-variant-numeric:tabular-nums}
+.fpts button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.fscale{display:flex;justify-content:space-between;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;padding-left:104px}
+.fres{font-size:13px;color:var(--muted)}
+.fres b{color:var(--ink);font-size:15px}
+.fmine .link{justify-self:start}
 </style>
 
 <header class="top">
@@ -303,7 +338,7 @@ var CONSOLE_LABEL={'Famicom Disk System':'Famicom Disk','GAME&WATCH':'Game & Wat
 function buildTabs(){
   var seen={};state.games.forEach(function(g){if(g.consola)seen[g.consola]=1});
   var cons=Object.keys(seen).sort(function(a,b){var i=CONSOLE_ORDER.indexOf(a),j=CONSOLE_ORDER.indexOf(b);return (i<0?99:i)-(j<0?99:j)||a.localeCompare(b)});
-  return [['','Todas'],['__rated','★ Mis notas'],['__played','🎮 Jugados'],['__done','🏁 Terminados'],['__mine','✔ Lo tengo']].concat(cons.map(function(c){return [c,CONSOLE_LABEL[c]||c]}),[['__hw','🎃 Halloween']]);
+  return [['','Todas'],['__rated','★ Mis notas'],['__played','🎮 Jugados'],['__done','🏁 Terminados'],['__mine','✔ Lo tengo']].concat(cons.map(function(c){return [c,CONSOLE_LABEL[c]||c]}),[['__fat','☠ Fatality'],['__hw','🎃 Halloween']]);
 }
 
 function lsGet(k,d){try{var v=localStorage.getItem(LS+k);return v==null?d:JSON.parse(v)}catch(e){return d}}
@@ -360,6 +395,7 @@ function markOneSeen(g){if(!state.known)state.known={};state.known[g.id]=fp(g);l
 function matches(g,f){
   if(!f)return true;
   if(f==='__hw')return !!g.halloween;
+  if(f==='__fat')return !!fatOf(g);
   if(f==='__mine')return !!state.owned[g.id];
   if(f==='__done')return state.play[g.id]==='done';
   if(f==='__played')return state.play[g.id]==='played';
@@ -372,8 +408,8 @@ function renderTabs(){
   if(Object.keys(state.newIds).length)tabs.splice(1,0,['__new','★ Novedades']);
   var html=tabs.map(function(t){
     var n=state.games.filter(function(g){return matches(g,t[0])}).length;
-    if(!n&&t[0]&&(t[0].indexOf('__')!==0||t[0]==='__hw')&&t[0]!==state.filter)return '';
-    var cls={'__hw':' hw','__mine':' t-own t-sep','__done':' t-done','__played':' t-played'}[t[0]]||'';
+    if(!n&&t[0]&&(t[0].indexOf('__')!==0||t[0]==='__hw'||t[0]==='__fat')&&t[0]!==state.filter)return '';
+    var cls={'__hw':' hw','__fat':' fat','__mine':' t-own t-sep','__done':' t-done','__played':' t-played'}[t[0]]||'';
     return '<button type="button" class="tab'+cls+'" data-f="'+esc(t[0])+'" aria-pressed="'+(state.filter===t[0])+'">'+esc(t[1])+'<span class="n">'+n+'</span></button>';
   }).join('');
   $('tabs').innerHTML=html;
@@ -403,7 +439,7 @@ function render(){
   var list=visible();
   $('count').innerHTML='<b>'+list.length+'</b> de '+state.games.length+' juegos';
   if(!list.length){
-    $('grid').innerHTML='<div class="empty"><span class="pix">GAME OVER</span>'+(state.filter==='__mine'?'Aún no marcas juegos como tuyos. Abre una ficha y toca “Lo tengo”.':state.filter==='__done'?'Aún no marcas juegos terminados. Abre una ficha y toca “Terminado”.':state.filter==='__played'?'Aún no marcas juegos jugados. Abre una ficha y toca “Jugado”.':state.filter==='__rated'?'Aún no calificas ningún juego. Abre una ficha y toca las estrellas.':'Ningún juego coincide con tu búsqueda.')+'</div>';return;
+    $('grid').innerHTML='<div class="empty"><span class="pix">GAME OVER</span>'+(state.filter==='__mine'?'Aún no marcas juegos como tuyos. Abre una ficha y toca “Lo tengo”.':state.filter==='__done'?'Aún no marcas juegos terminados. Abre una ficha y toca “Terminado”.':state.filter==='__played'?'Aún no marcas juegos jugados. Abre una ficha y toca “Jugado”.':state.filter==='__rated'?'Aún no calificas ningún juego. Abre una ficha y toca las estrellas.':state.filter==='__fat'?'Cargando los Fatalities…':'Ningún juego coincide con tu búsqueda.')+'</div>';return;
   }
   $('grid').innerHTML=list.map(function(g){
     return '<button type="button" class="card" data-id="'+esc(g.id)+'">'+
@@ -436,11 +472,12 @@ function open(id,push){
       '<button type="button" class="btn st-played" id="playedBtn" aria-pressed="'+(state.play[g.id]==='played')+'">🎮 Jugado, no terminado</button>'+
       (isYT(g.youtubeUrl)?'<a class="btn yt" href="'+esc(g.youtubeUrl)+'" target="_blank" rel="noopener">▶ Ver en YouTube</a>':'')+'</div>'+
     (facts?'<section><h2 class="sec">FICHA</h2><dl class="facts">'+facts+'</dl></section>':'')+
+    fatHtml(g)+
     (hasInlinePremium(g)?premiumHtml(g):g.premium?'<section id="premiumBox" class="premium"></section>':'')+
     '<footer class="foot"><span>Ficha de El Profe L · La Clase del Gamer</span></footer>';
   $('sheet').hidden=false;$('sheet').scrollTop=0;document.body.style.overflow='hidden';
   if(state.newIds[g.id]){delete state.newIds[g.id];markOneSeen(g);renderNotice();}
-  renderCommunity(g);renderMyRate(g);
+  renderCommunity(g);renderMyRate(g);bindFat(g);
   bindVeils($('boleta'));bindTricks($('boleta'));if(g.premium&&!hasInlinePremium(g))renderPremium(g);
   $('ownBtn').onclick=function(){
     if(state.owned[g.id])delete state.owned[g.id];else state.owned[g.id]=1;
@@ -562,6 +599,7 @@ function initCloud(){
       cloud.authed.then(function(){
         trackUso();
         flushPending();
+        flushFat();
         return checkMembership().then(function(){
           if(pendingCode){var c=pendingCode;pendingCode='';return activateCode(c).then(function(r){toast(r.msg)})}
         }).then(function(){if(current&&$('premiumBox'))renderPremium(current)});
@@ -809,11 +847,130 @@ function codeFromUrl(){
   try{var u=new URL(location.href);var c=u.searchParams.get('clave');if(c){u.searchParams.delete('clave');history.replaceState(null,'',u.pathname+(u.search||'')+u.hash);return c}}catch(e){}
   return '';
 }
+
+/* ---------- FATALITY (datos en fatalities.json, votos en Firestore: fatalities/{clave}) ---------- */
+var FAT_URL='fatalities.json';
+var FAT_CRIT=[['o','Originalidad','¿Idea nueva o ya vista?'],['b','Brutalidad','¿Qué tan salvaje es?'],['r','Realidad','¿Qué tan real se ve?'],['c','Coherencia','¿Calza con el personaje?']];
+var fat={data:lsGet('fatCache',null),comm:lsGet('fatComm',{}),mine:lsGet('fatMine',{}),pending:lsGet('fatPending',{}),busy:{}};
+function fatOf(g){var d=fat.data&&fat.data.juegos;var f=d&&d[g.id];return f&&Array.isArray(f.lista)&&f.lista.length?f:null}
+function loadFat(){
+  return fetch(FAT_URL+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(function(d){fat.data=d;lsSet('fatCache',d)}).catch(function(){})
+    .then(function(){if(!state.games.length)return;renderTabs();if(state.filter==='__fat')render();if(current&&!$('fatBox')&&fatOf(current))open(current.id,false)});
+}
+function fatKey(g,x){return ('f_'+cid(g.id).replace(/^game:/,'').replace(/[^A-Za-z0-9_-]/g,'_')+'__'+String(x.id).replace(/[^A-Za-z0-9_-]/g,'_')).slice(0,150)}
+function fatAvg(c){if(!c||!c.v)return null;var r={v:c.v,t:0};FAT_CRIT.forEach(function(k){r[k[0]]=(c[k[0]]||0)/c.v;r.t+=r[k[0]]});r.t=r.t/4;return r}
+function fmt1(n){return (Math.round(n*10)/10).toFixed(1).replace('.0','').replace('.',',')}
+function fatImgs(f,x,tipo){
+  var v=fat.data&&fat.data.version?'?v='+fat.data.version:'';
+  var list=Array.isArray(x[tipo])&&x[tipo].length?x[tipo]:[1,2].map(function(i){return f.carpeta+x.id+'-'+tipo+'-'+i+'.jpg'});
+  var h='';for(var i=1;i<=list.length;i++){var src=list[i-1]+v;
+    var lab=(tipo==='comando'?'Cómo se hace':'Fatality')+' '+i+' de '+x.personaje;
+    h+='<button type="button" data-fzoom aria-label="'+esc(lab)+' (ampliar)"><img loading="lazy" data-fimg src="'+esc(src)+'" alt="'+esc(lab)+'"></button>'}
+  return '<div class="fimgs'+(list.length===1?' one':'')+'" data-tipo="'+tipo+'">'+h+'</div>';
+}
+function fatHtml(g){
+  var f=fatOf(g);if(!f)return '';
+  var cards=f.lista.map(function(x){var k=fatKey(g,x);
+    return '<details class="trick fat" data-fk="'+esc(k)+'"><summary><h3><span class="tag">'+(x.escenario?'ESCENARIO':'FATALITY')+'</span><span class="tn">'+esc(x.personaje)+'<small>'+esc(x.nombre||'')+'</small></span></h3><span class="fbadge" data-fbadge></span><span class="chev" aria-hidden="true">▾</span></summary><div class="tbody">'+
+      '<span class="fsub">☠ EL FATALITY</span>'+fatImgs(f,x,'fatality')+
+      '<span class="fsub">🕹 CÓMO SE HACE</span>'+
+      (x.distancia?'<span class="where">📍 '+esc(x.distancia)+'</span>':'')+seqHtml(x.seq,g.consola)+
+      fatImgs(f,x,'comando')+
+
+      (x.descripcion?'<p class="eff">'+esc(x.descripcion)+'</p>':'')+
+      (x.dato?'<div class="fdato">💡 '+esc(x.dato)+'</div>':'')+
+      (x.fuente?'<span class="src">Fuente: '+esc(x.fuente)+'</span>':'')+
+      '<div class="fcomm" data-fcomm></div><div class="fmine" data-fmine></div>'+
+    '</div></details>'}).join('');
+  return '<section class="fatsec" id="fatBox"><h2 class="sec">☠ FATALITY</h2>'+
+    (f.intro?'<p class="fat-intro">'+esc(f.intro)+'</p>':'')+
+    '<p class="fat-intro">Toca un luchador para ver cómo se hace y califica su Fatality de <b>1 (pésimo)</b> a <b>7 (excelente)</b> en 4 parámetros. Tu nota se suma a la de la comunidad.</p>'+
+    (f.botones?'<div class="fat-keys">🎮 '+esc(f.botones)+'</div>':'')+
+    '<div class="fat-top" id="fatTop" hidden></div><div class="fatlist">'+cards+'</div></section>';
+}
+function paintFat(g){
+  var f=fatOf(g),box=$('fatBox');if(!f||!box)return;
+  var best=null;
+  f.lista.forEach(function(x){
+    var k=fatKey(g,x),d=box.querySelector('details[data-fk="'+k+'"]');if(!d)return;
+    var a=fatAvg(fat.comm[k]);
+    d.querySelector('[data-fbadge]').textContent=a?'👥 '+fmt1(a.t):'';
+    if(a&&(!best||a.t>best.a.t||(a.t===best.a.t&&a.v>best.a.v)))best={x:x,a:a};
+    var cb=d.querySelector('[data-fcomm]');
+    cb.innerHTML='<span class="lbl">NOTA DE LA COMUNIDAD</span>'+(a?
+      FAT_CRIT.map(function(c){return '<div class="fbar"><span>'+c[1]+'</span><i><span style="width:'+(a[c[0]]/7*100)+'%"></span></i><b>'+fmt1(a[c[0]])+'</b></div>'}).join('')+
+      '<span class="fres">Promedio: <b>'+fmt1(a.t)+' / 7</b> · '+a.v+(a.v===1?' voto':' votos')+'</span>'
+      :'<span class="fres">'+(cloud.on||cloud.ready?'Aún nadie lo califica. ¡Sé el primero!':'Sin conexión: la nota de la comunidad aparecerá cuando vuelvas a estar en línea.')+'</span>');
+    var m=fat.mine[k]||{},n=0,t=0,rows='';
+    FAT_CRIT.forEach(function(c){var v=m[c[0]]||0;if(v){n++;t+=v}
+      var b='';for(var i=1;i<=7;i++)b+='<button type="button" data-c="'+c[0]+'" data-v="'+i+'" aria-pressed="'+(v===i)+'" aria-label="'+c[1]+' '+i+' de 7">'+i+'</button>';
+      rows+='<div class="frow"><span class="rbname">'+c[1]+'<small>'+c[2]+'</small></span><div class="fpts" role="group" aria-label="'+c[1]+'">'+b+'</div></div>'});
+    var mb=d.querySelector('[data-fmine]');
+    mb.innerHTML='<span class="lbl">TU CALIFICACIÓN</span>'+rows+'<div class="fscale"><span>1 · Pésimo</span><span>7 · Excelente</span></div>'+
+      (n===4?'<span class="fres">Tu nota: <b>'+fmt1(t/4)+' / 7</b></span>':n?'<span class="fres">'+(4-n===1?'Falta 1 parámetro':'Faltan '+(4-n)+' parámetros')+' para enviar tu nota.</span>':'')+
+      (n?'<button type="button" class="link" data-fclear>Borrar mi nota</button>':'');
+    mb.querySelectorAll('.fpts button').forEach(function(b){b.onclick=function(){
+      var cur=Object.assign({},fat.mine[k]||{});cur[b.dataset.c]=Number(b.dataset.v);fat.mine[k]=cur;lsSet('fatMine',fat.mine);
+      var full=FAT_CRIT.every(function(c){return cur[c[0]]});
+      if(full)sendFat(k,cur);
+      paintFat(g);
+    }});
+    var cl=mb.querySelector('[data-fclear]');if(cl)cl.onclick=function(){delete fat.mine[k];lsSet('fatMine',fat.mine);sendFat(k,null);paintFat(g)};
+  });
+  var top=$('fatTop');
+  if(top){if(best){top.hidden=false;top.innerHTML='<span>🏆</span><span>Fatality favorito de la comunidad: <b>'+esc(best.x.personaje)+'</b> · '+esc(best.x.nombre||'')+' ('+fmt1(best.a.t)+' / 7)</span>'}else top.hidden=true}
+}
+function bindFat(g){
+  var f=fatOf(g),box=$('fatBox');if(!f||!box)return;
+  box.querySelectorAll('img[data-fimg]').forEach(function(im){im.onerror=function(){
+    if(!im.dataset.tried&&/\.jpg(\?|$)/.test(im.src)){im.dataset.tried=1;im.src=im.src.replace(/\.jpg(\?|$)/,'.png$1');return}
+    var btn=im.closest('button');var grid=btn.parentNode;
+    if(grid.dataset.tipo==='comando'){btn.remove();if(!grid.children.length)grid.remove();return}
+    var ph=document.createElement('div');ph.className='fph';ph.innerHTML='CAPTURA<br>PENDIENTE';btn.replaceWith(ph);
+  }});
+  box.querySelectorAll('[data-fzoom]').forEach(function(b){b.onclick=function(){var im=b.querySelector('img');if(!im)return;$('lbImg').src=im.currentSrc||im.src;$('lbImg').alt=b.getAttribute('aria-label');$('lightbox').hidden=false}});
+  paintFat(g);
+  if(!cloud.ready)return;
+  cloud.ready.then(function(){if(!cloud.on)return;
+    return Promise.all(f.lista.map(function(x){var k=fatKey(g,x);
+      return cloud.db.collection('fatalities').doc(k).get().then(function(s){fat.comm[k]=s.exists?s.data():{v:0}}).catch(function(){});
+    })).then(function(){lsSet('fatComm',fat.comm);if(current&&current.id===g.id)paintFat(g)});
+  });
+}
+function sendFat(k,vote){
+  fat.pending[k]=vote||0;lsSet('fatPending',fat.pending);
+  if(!cloud.ready){toast('Tu nota quedó guardada en tu teléfono');return}
+  cloud.ready.then(function(){return cloud.authed}).then(function(){return flushFatOne(k,true)}).catch(function(){});
+}
+function flushFatOne(k,announce){
+  if(!(k in fat.pending)||fat.busy[k])return Promise.resolve();
+  fat.busy[k]=1;var want=fat.pending[k]||null;
+  var db=cloud.db,cRef=db.collection('fatalities').doc(k),vRef=cRef.collection('votos').doc(cloud.uid);
+  return db.runTransaction(function(tx){
+    return tx.get(cRef).then(function(cs){return tx.get(vRef).then(function(vs){
+      var c=cs.exists?cs.data():{};var a=vs.exists?vs.data():null;
+      var nc={v:(c.v||0)-(a?1:0)+(want?1:0)};
+      FAT_CRIT.forEach(function(x){var q=x[0];nc[q]=(c[q]||0)-(a?(a[q]||0):0)+(want?want[q]:0)});
+      tx.set(cRef,nc);
+      if(want)tx.set(vRef,{o:want.o,b:want.b,r:want.r,c:want.c,at:firebase.firestore.FieldValue.serverTimestamp()});else if(a)tx.delete(vRef);
+      return nc;
+    })});
+  }).then(function(nc){
+    if(fat.pending[k]===want||(!want&&!fat.pending[k])){delete fat.pending[k];lsSet('fatPending',fat.pending)}
+    fat.comm[k]=nc;lsSet('fatComm',fat.comm);
+    if(current&&$('fatBox'))paintFat(current);
+    if(announce)toast(want?'☠ ¡Nota enviada! Gracias por calificar':'Nota quitada');
+  }).catch(function(e){console.warn('Nota de Fatality pendiente, se reintentará:',e);if(announce)toast('Sin conexión: tu nota se enviará después')})
+  .then(function(){delete fat.busy[k];if(k in fat.pending&&fat.pending[k]!==want)return flushFatOne(k,false)});
+}
+function flushFat(){return Object.keys(fat.pending).reduce(function(p,k){return p.then(function(){return flushFatOne(k,false)})},Promise.resolve())}
 var pendingCode=codeFromUrl();
 renderPremBadge();
 
 initCloud();
 load(false);
+loadFat();
 })();
 </script>
 

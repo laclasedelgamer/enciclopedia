@@ -1,0 +1,24 @@
+REGLAS NUEVAS PARA FIREBASE (obligatorio para que funcione la nota de la comunidad)
+
+1. Entra a console.firebase.google.com -> proyecto clase-del-gamer -> Firestore Database -> pestaña "Reglas".
+2. NO borres nada. Pega este bloque justo ANTES de la última llave de cierre de
+   "match /databases/{database}/documents { ... }" (al lado de las reglas de "trucos").
+3. Toca "Publicar".
+
+    match /fatalities/{fk} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.resource.data.keys().hasOnly(['v','o','b','r','c'])
+        && request.resource.data.v is int && request.resource.data.v >= 0
+        && request.resource.data.v <= 100000;
+      match /votos/{uid} {
+        allow read: if true;
+        allow create, update: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['o','b','r','c','at'])
+          && request.resource.data.o is int && request.resource.data.o >= 1 && request.resource.data.o <= 7
+          && request.resource.data.b is int && request.resource.data.b >= 1 && request.resource.data.b <= 7
+          && request.resource.data.r is int && request.resource.data.r >= 1 && request.resource.data.r <= 7
+          && request.resource.data.c is int && request.resource.data.c >= 1 && request.resource.data.c <= 7;
+        allow delete: if request.auth != null && request.auth.uid == uid;
+      }
+    }

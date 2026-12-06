@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "juegos": {
+    "game:mortal-kombat-arcade-1992": {
+      "carpeta": "img/fatality/mk1-arcade/",
+      "intro": "El roster original: 7 luchadores y un solo Fatality cada uno. Aquí nació todo.",
+      "botones": "HP = Golpe alto · LP = Golpe bajo · HK = Patada alta · LK = Patada baja · BL = Bloqueo. Las flechas asumen que miras hacia la derecha (→ = hacia el rival).",
+      "lista": [
+        {
+          "id": "johnny-cage",
+          "personaje": "Johnny Cage",
+          "nombre": "Uppercut decapitador",
+          "seq": "→ → → HP",
+          "distancia": "Pegado al rival",
+          "descripcion": "Un solo uppercut con tanta fuerza que la cabeza del rival sale volando.",
+          "dato": "En las primeras versiones del arcade se podía repetir el comando y volarle dos cabezas al rival, guiño que Mortal Kombat II después parodió.",
+          "fuente": "MKKomplete, lista de remates MK 1992 (arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/johnny-cage-fatality.webp"
+          ]
+        },
+        {
+          "id": "kano",
+          "personaje": "Kano",
+          "nombre": "Arranca-corazón",
+          "seq": "← ↓ → LP",
+          "distancia": "Pegado al rival",
+          "descripcion": "Le atraviesa el pecho, le saca el corazón todavía latiendo y lo levanta como trofeo.",
+          "fuente": "MKKomplete, lista de remates MK 1992 (arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/kano-fatality.webp"
+          ]
+        },
+        {
+          "id": "liu-kang",
+          "personaje": "Liu Kang",
+          "nombre": "Voltereta mariposa + uppercut",
+          "seq": "\"Mantén BL\" → ↓ ← ↑ →",
+          "distancia": "Cualquier distancia, pero debe alcanzarlo",
+          "descripcion": "Gira la palanca en un círculo completo: hace una voltereta acrobática y remata con un uppercut. Es el único Fatality del juego sin sangre ni mutilación.",
+          "fuente": "MKKomplete, lista de remates MK 1992 (arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/liu-kang-fatality.webp"
+          ]
+        },
+        {
+          "id": "raiden",
+          "personaje": "Raiden",
+          "nombre": "Electro-decapitación",
+          "seq": "→ ← ← ← HP",
+          "distancia": "Pegado al rival",
+          "descripcion": "Toma al rival de la cabeza y lo electrocuta hasta que la cabeza le estalla.",
+          "fuente": "MKKomplete, lista de remates MK 1992 (arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/raiden-fatality.gif"
+          ]
+        },
+        {
+          "id": "scorpion",
+          "personaje": "Scorpion",
+          "nombre": "Aliento de fuego",
+          "seq": "\"Mantén BL\" ↑ ↑",
+          "distancia": "A distancia de barrido",
+          "descripcion": "Se quita la máscara, deja ver una calavera y le escupe fuego al rival hasta dejarlo convertido en un esqueleto en llamas.",
+          "fuente": "MKKomplete, lista de remates MK 1992 (arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/scorpion-fatality.webp"
+          ]
+        },
+        {
+          "id": "sonya",
+          "personaje": "Sonya Blade",
+          "nombre": "Beso de fuego",
+          "seq": "→ → ← ← BL",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Lanza un beso que se convierte en una bola de fuego y calcina al rival.",
+          "fuente": "MKKomplete, lista de remates MK 1992 (arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/sonya-fatality.webp"
+          ]
+        },
+        {
+          "id": "sub-zero",
+          "personaje": "Sub-Zero",
+          "nombre": "Arranca-columna",
+          "seq": "→ ↓ → HP",
+          "distancia": "Pegado al rival",
+          "descripcion": "Le arranca la cabeza al rival con la columna vertebral colgando. Fue el Fatality más polémico de la época.",
+          "dato": "En la versión de SNES lo censuraron y lo cambiaron por congelar al rival y romperlo de un golpe.",
+          "fuente": "MKKomplete, lista de remates MK 1992 (arcade)",
+          "fatality": [
+            "img/fatality/mk1-arcade/sub-zero-fatality.webp"
+          ]
+        },
+        {
+          "id": "the-pit",
+          "escenario": true,
+          "personaje": "The Pit (El Puente)",
+          "nombre": "Uppercut al foso de pinchos",
+          "seq": "↓ + HP",
+          "distancia": "Pegado al rival, en el escenario The Pit",
+          "descripcion": "El primer Fatality de escenario de la saga: cualquier luchador puede hacerlo. Un uppercut en el momento del 'Finish Him' manda al rival desde el puente al fondo del foso, lleno de pinchos y de los que cayeron antes.",
+          "fatality": [
+            "img/fatality/mk1-arcade/the-pit-fatality.gif"
+          ],
+          "fuente": "MKKomplete, lista de remates MK 1992 (arcade)"
+        }
+      ]
+    }
+  }
+}
