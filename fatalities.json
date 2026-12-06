@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "juegos": {
     "game:mortal-kombat-arcade-1992": {
       "carpeta": "img/fatality/mk1-arcade/",
@@ -588,6 +588,45 @@
           ],
           "tipo": "friendship",
           "dato": "Friendship: no presiones LP ni HP en el último round."
+        },
+        {
+          "id": "sub-zero-f1",
+          "personaje": "Sub-Zero",
+          "nombre": "Congelar y despedazar",
+          "seq": "→ → ↓ HK \"luego\" → ↓ → → HP",
+          "distancia": "Paso 1 a distancia de barrido · paso 2 pegado al rival",
+          "descripcion": "Primero congela al rival entero con su aliento de hielo, se acerca y lo hace pedazos de un uppercut.",
+          "dato": "Son dos comandos seguidos: el segundo se hace mientras el rival sigue congelado. Viene del Fatality de la versión SNES del primer juego.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/sub-zero-f1.webp"
+          ]
+        },
+        {
+          "id": "sub-zero-f2",
+          "personaje": "Sub-Zero",
+          "nombre": "Granada de hielo",
+          "seq": "\"Mantén LP\" ← ← ↓ → \"Suelta LP\"",
+          "distancia": "A pantalla completa (lo más lejos posible)",
+          "descripcion": "Le lanza una granada de hielo al estómago y la mitad de arriba del rival vuela en pedazos.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/sub-zero-f2.webp"
+          ]
+        },
+        {
+          "id": "sub-zero-fr",
+          "tipo": "friendship",
+          "personaje": "Sub-Zero",
+          "nombre": "Muñeco de Sub-Zero",
+          "seq": "← ← ↓ HK",
+          "distancia": "Desde cualquier distancia",
+          "descripcion": "Sub-Zero intenta venderte un muñeco de sí mismo.",
+          "dato": "Friendship: no presiones LP ni HP en el último round.",
+          "fuente": "MKKomplete (MK II arcade) · confirmado con el FAQ de MK II de Vance y Henderson (1994)",
+          "fatality": [
+            "img/fatality/mk2-arcade/sub-zero-fr.webp"
+          ]
         }
       ]
     }
