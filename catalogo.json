@@ -1,5 +1,5 @@
 {
- "version": 1796585379872,
+ "version": 1796689442983,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -24036,6 +24036,161 @@
      "seq": "",
      "efecto": "Da la vuelta en la partida y acelera hasta una rampa; súbela y entra a un pequeño túnel donde hay un letrero escondido.",
      "fuente": "FAQ de FFOGalvatron (GameFAQs, 2005)",
+     "conf": false
+    }
+   ]
+  },
+  {
+   "id": "game:die-hard-arcade-saturn-1997",
+   "titulo": "Die Hard Arcade",
+   "consola": "Sega Saturn",
+   "anio": "1997",
+   "genero": "Beat 'em up (3D)",
+   "desarrolladora": "Sega AM1 y Sega Technical Institute (editado por Sega)",
+   "nota": 0,
+   "duracion": "Aprox. 30–40 minutos para terminarlo (según habilidad)",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Caro",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Unos terroristas toman un rascacielos y secuestran a Caroline Powell, la hija del presidente. El detective John McClane y su compañera Kris Thompsen suben piso por piso para rescatarla y enfrentar al líder, Wolf \"White Fang\" Hongo. Es un beat 'em up en 3D para uno o dos jugadores: se pelea con golpes, llaves y combos, y se puede usar casi cualquier cosa como arma, desde escobas y saleros hasta lanzacohetes. Entre escena y escena aparecen secuencias de acción en las que hay que presionar el botón correcto a tiempo; si fallas, pierdes energía o te toca pelear una escena extra.",
+   "curiosidades": [
+    "En Japón se llama Dynamite Deka (\"Detective Dinamita\") y no tiene relación oficial con la película: el protagonista es Bruno Delinger, inspirado en Bruce Willis. En Occidente Sega usó la licencia de Die Hard que ya tenía.",
+    "Según Guinness, es el primer beat 'em up de desplazamiento con gráficos poligonales con texturas.",
+    "La versión de Saturn trae de regalo Deep Scan, un arcade de submarinos de Sega de 1979: cada 200 puntos te da un crédito extra para Die Hard Arcade.",
+    "A diferencia del arcade, la versión de Saturn no deja cambiar la dificultad: empiezas con una sola vida y tres créditos.",
+    "Si dos jugadores llegan vivos al final, pelean entre ellos en la azotea, igual que en Double Dragon.",
+    "Fue el último juego de Sega Technical Institute, el estudio de Sega en EE. UU. que también trabajó en Sonic 2 y Sonic 3."
+   ],
+   "notaMundial": "Electronic Gaming Monthly le dio 7,4/10, GameSpot 7,1/10, Next Generation 4/5 y Sega Saturn Magazine 80%. En Japón, Famitsu lo calificó con 8, 5, 7 y 8. Según PriceCharting, el disco suelto ronda los US$70, completo unos US$140 y nuevo cerca de US$235.",
+   "halloween": false,
+   "portada": "img/863403504d9fcbf4.jpg",
+   "contraportada": "img/e31d6879e0168450.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796689442983,
+   "huella": "df7f8a1b45c848bd",
+   "trucos": [
+    {
+     "nombre": "Modo difícil (4 créditos, enemigos más duros)",
+     "donde": "Menú principal, con la pistola sobre DIE HARD ARCADE",
+     "seq": "Mantener B + X + Y + Z y presionar Start",
+     "efecto": "El juego empieza en un modo más difícil.",
+     "fuente": "GameRevolution y Almar's Guides",
+     "conf": true
+    },
+    {
+     "nombre": "Hyper Deep Scan",
+     "donde": "Menú principal, con Deep Scan marcado",
+     "seq": "Mantener X + Y + Z y presionar Start",
+     "efecto": "Una versión de Deep Scan con muchos más submarinos. En este modo no se ganan créditos para Die Hard Arcade.",
+     "fuente": "Sega Retro y Almar's Guides",
+     "conf": true
+    },
+    {
+     "nombre": "Hyper Deep Scan X",
+     "donde": "Menú principal, con Deep Scan marcado",
+     "seq": "Mantener A + B + C + X + Y + Z y presionar Start",
+     "efecto": "Igual que Hyper Deep Scan, pero los submarinos van mucho más rápido.",
+     "fuente": "Sega Retro y Almar's Guides",
+     "conf": false
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Créditos extra con Deep Scan",
+     "donde": "Menú principal, opción Deep Scan",
+     "seq": "",
+     "efecto": "Cada 200 puntos en Deep Scan suman un crédito para Die Hard Arcade. Ojo: en Deep Scan tienes una sola vida.",
+     "fuente": "Sega Retro y Wikipedia",
+     "conf": true
+    },
+    {
+     "nombre": "Duelo final entre jugadores",
+     "donde": "Final del juego, en modo para 2 jugadores",
+     "seq": "",
+     "efecto": "Si los dos llegan vivos, pelean entre ellos en la azotea para decidir quién se queda como guardaespaldas de la hija del presidente.",
+     "fuente": "Sega Retro y Wikipedia",
+     "conf": true
+    }
+   ]
+  },
+  {
+   "id": "game:elevator-action-returns-saturn-1997",
+   "titulo": "Elevator Action Returns",
+   "consola": "Sega Saturn",
+   "anio": "1997",
+   "genero": "Acción / Run and gun",
+   "desarrolladora": "Taito (port de Ving)",
+   "nota": 0,
+   "duracion": "Aprox. 1–2 horas para terminarlo",
+   "dificultad": "",
+   "rareza": "Raro",
+   "precio": "Caro",
+   "disponibilidad": "Difícil de conseguir (solo salió en Japón)",
+   "historia": "A fines de los años 90, un grupo terrorista dirigido por Red Suit quiere destruir la sociedad y armar su propio \"nuevo orden mundial\". La unidad antiterrorista DEF envía a tres agentes, cada uno con su estilo: Kart Bradfield (23 años, el más rápido, con una Glock 18 y granadas), Edie Burret (21 años, la mejor tiradora, con una Beretta e incendiarias) y Jad the Taff (32 años, el más fuerte y resistente, con una Desert Eagle y bombas sensoras). Como en el Elevator Action original de 1983, hay que entrar a todas las puertas rojas para recuperar datos, usar ascensores y escaleras, y llegar a la salida. Las puertas azules dan armas y objetos al azar. Se juega solo o con un amigo.",
+   "curiosidades": [
+    "Es la secuela del Elevator Action de 1983 y salió en arcades en 1994 con la placa Taito F3. En Norteamérica el arcade se llamó Elevator Action II.",
+    "La versión de Saturn la hizo Ving y salió solo en Japón el 14 de febrero de 1997, con el título Elevator Action² Returns.",
+    "El disco de Saturn trae el Elevator Action original de 1983: se desbloquea al terminar el juego o con un código.",
+    "En 2022 City Connection lo relanzó como Elevator Action Returns S-Tribute para Switch, PS4, Xbox One y PC, basado en el port de Saturn y con rebobinado, modo lento y selección de etapa.",
+    "GameSpot lo reseñó como importación en 1997 y concluyó que no valía lo que costaba en ese entonces, unos US$60; hoy la crítica retro lo trata mucho mejor."
+   ],
+   "notaMundial": "GameSpot (importación, 1997) le dio 5,2/10, SuperGamePower 3,5/5 y Next Generation 3/5 al arcade; las reseñas retro posteriores son en general positivas. En eBay la copia japonesa de Saturn se ha vendido entre unos US$150 y US$330.",
+   "halloween": false,
+   "portada": "img/bcad3604dee46f56.jpg",
+   "contraportada": "img/f3007277abbfe6be.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796689442983,
+   "huella": "1e84b339875ba5fe",
+   "trucos": [
+    {
+     "nombre": "Desbloquear el Elevator Action original",
+     "donde": "Menú principal",
+     "seq": "Izquierda, Derecha, Izquierda, Derecha, A, B, C, A",
+     "efecto": "Aparece la opción OLD para jugar el Elevator Action de 1983 sin tener que terminar el juego.",
+     "fuente": "Sega Retro y 32bits (Sega Saturn Shiro)",
+     "conf": true
+    },
+    {
+     "nombre": "Opciones extra",
+     "donde": "Menú principal",
+     "seq": "Izquierda, Derecha, Izquierda, Derecha, A, B, C, B",
+     "efecto": "Se agregan Player Stock (vidas) y Grenade Stock (granadas) al menú de opciones.",
+     "fuente": "Sega Retro y 32bits (Sega Saturn Shiro)",
+     "conf": true
+    },
+    {
+     "nombre": "Empezar con 7 créditos",
+     "donde": "Menú principal, con GAME START marcado",
+     "seq": "Mantener C + Z + L + R y presionar Start",
+     "efecto": "La partida empieza con 7 créditos.",
+     "fuente": "Sega Retro",
+     "conf": false
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Opciones extra del juego original",
+     "donde": "Pantalla de título del Elevator Action original (modo OLD)",
+     "seq": "Izquierda, Derecha, Izquierda, Derecha, A, B, C, C",
+     "efecto": "Agrega vidas, velocidad del juego y sonido al menú del Elevator Action de 1983. Lo descubrió en 2024 el investigador de 32bits.",
+     "fuente": "32bits (Sega Saturn Shiro)",
+     "conf": false
+    },
+    {
+     "nombre": "Pausa limpia",
+     "donde": "Con el juego en pausa",
+     "seq": "Presionar X + Y + Z",
+     "efecto": "Desaparece el texto de pausa.",
+     "fuente": "Sega Retro",
+     "conf": false
+    },
+    {
+     "nombre": "Modo OLD por terminar el juego",
+     "donde": "Después de terminar el juego y guardar tus iniciales",
+     "seq": "",
+     "efecto": "Si ingresas esas mismas iniciales al empezar otra partida, aparece la opción OLD con el Elevator Action original.",
+     "fuente": "GameSpot (trucos de Saturn)",
      "conf": false
     }
    ]
