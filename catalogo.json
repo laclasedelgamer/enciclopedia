@@ -1,5 +1,5 @@
 {
- "version": 1796689442983,
+ "version": 1796727902692,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -24191,6 +24191,167 @@
      "seq": "",
      "efecto": "Si ingresas esas mismas iniciales al empezar otra partida, aparece la opción OLD con el Elevator Action original.",
      "fuente": "GameSpot (trucos de Saturn)",
+     "conf": false
+    }
+   ]
+  },
+  {
+   "id": "game:ridge-racer-arcade-1993",
+   "titulo": "Ridge Racer",
+   "consola": "Arcade",
+   "anio": "1993",
+   "genero": "Carreras",
+   "desarrolladora": "Namco",
+   "nota": 0,
+   "duracion": "Una carrera dura unos pocos minutos (2 o 3 vueltas, según la dificultad)",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Precio no verificado (es una máquina recreativa original; su valor varía mucho según el estado)",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Un solo circuito junto al mar, con cuatro configuraciones: Novato, Intermedio, Avanzado y Contrarreloj, las dos últimas con un tramo extendido. Corres contra once rivales (en Contrarreloj, contra uno solo), en carreras de tres vueltas (dos en Novato), con cambio automático o manual de seis velocidades. Los choques no dañan el auto, solo te frenan; cada punto de control suma tiempo, y si el reloj llega a cero se acaba la carrera. La clave es derrapar en las curvas de montaña, una moda entre los fanáticos de los autos en Japón. Al ganar, el juego muestra una repetición de los mejores momentos.",
+   "curiosidades": [
+    "Para la prensa de la época fue el primer arcade con gráficos 3D con texturas, algo que en 1993 se veía casi fotográfico.",
+    "Nació de SimDrive (1992), un simulador hecho con Mazda sobre un MX-5 real. Ridge Racer Full Scale volvió a usar un Eunos Roadster rojo (el MX-5 japonés) frente a una pantalla de unos 3 metros, con llave de encendido y relojes que funcionaban. En 1994 costaba £150.000.",
+    "Al principio iba a ser un juego de Fórmula 1, pero el equipo lo cambió por derrapes en caminos de montaña.",
+    "Algunos autos llevan nombres de juegos de Namco: Solvalou, Mappy, Bosconian, Nebulasray y Xevious.",
+    "Sega le exigió a su equipo que Daytona USA fuera mejor que Ridge Racer y vendiera más.",
+    "Fue el arcade dedicado que más recaudó en Japón en 1994, y su versión de PlayStation fue uno de los juegos de lanzamiento de la consola."
+   ],
+   "notaMundial": "Computer and Video Games lo llamó el arcade más realista visto hasta entonces, y Edge dijo que mostraba la imagen más fotorrealista de los arcades. Game Machine lo puso como el arcade vertical o de cabina más exitoso de noviembre de 1993 en Japón, y fue el que más recaudó en Londres a comienzos de 1994. Como referencia de precio, la versión doble se vendía a distribuidores en US$11.995 en 1993.",
+   "halloween": false,
+   "portada": "img/f8f99efde8250763.jpg",
+   "contraportada": "img/b635749becf6117e.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796727902692,
+   "huella": "4ecab2bac08817af",
+   "trucos": [],
+   "secretos": []
+  },
+  {
+   "id": "game:virtua-racing-arcade-1992",
+   "titulo": "Virtua Racing",
+   "consola": "Arcade",
+   "anio": "1992",
+   "genero": "Carreras (Fórmula 1)",
+   "desarrolladora": "Sega AM2",
+   "nota": 0,
+   "duracion": "Una carrera dura unos pocos minutos",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Precio no verificado (es una máquina recreativa original; su valor varía mucho según el estado)",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Un juego de carreras de Fórmula 1 en 3D con tres circuitos, uno por dificultad: Big Forest (principiante, con un parque de diversiones), Bay Bridge (intermedio) y Acropolis (experto, con una horquilla muy cerrada). Con el botón V.R. eliges entre cuatro cámaras para ver la carrera, una función que después copiaron casi todos los juegos de carreras. Se fabricó en varios muebles: el Twin para dos jugadores, el Deluxe con pantalla panorámica 16:9 y un asiento con bolsas de aire que simulan la fuerza G, y el vertical. Se podían conectar hasta 8 jugadores.",
+   "curiosidades": [
+    "Fue el primer juego de la placa Sega Model 1. Empezó como una prueba técnica de la placa y gustó tanto que lo convirtieron en un juego completo.",
+    "Lo dirigió Yu Suzuki (Out Run, Shenmue) y lo diseñó Toshihiro Nagoshi, que años después creó Yakuza.",
+    "Fue el primer juego de Sega con \"Virtua\" en el nombre, que después siguieron Virtua Fighter, Virtua Cop y Virtua Tennis.",
+    "En EE. UU. fue el mueble deluxe que más recaudó desde octubre de 1992 hasta agosto de 1993. En 1993 ganó el premio AMOA a la tecnología más innovadora.",
+    "Sega patentó su sistema para cambiar de cámara, pero la patente se anuló después al comprobarse que juegos anteriores ya lo hacían.",
+    "Llegó a casa en Mega Drive (con un chip especial dentro del cartucho), 32X, Saturn, PS2 y, en 2019, a Switch con Sega Ages."
+   ],
+   "notaMundial": "Electronic Gaming Monthly le dio 9/10 y lo llamó una obra maestra de las carreras; Computer and Video Games le dio 90%. En 2015 IGN lo puso tercero entre los juegos de carreras más influyentes. En eBay, un kit de la placa Model 1 de Virtua Racing se ha ofrecido en unos US$1.100.",
+   "halloween": false,
+   "portada": "img/8566bdc1f95a172a.jpg",
+   "contraportada": "img/7c05f60ae2fdedca.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796727902692,
+   "huella": "eea25ff2fbe0fc94",
+   "trucos": [],
+   "secretos": []
+  },
+  {
+   "id": "game:vr-virtua-racing-saturn-1995",
+   "titulo": "Time Warner Interactive's V.R. Virtua Racing",
+   "consola": "Sega Saturn",
+   "anio": "1995",
+   "genero": "Carreras",
+   "desarrolladora": "Time Warner Interactive (con licencia de Sega)",
+   "nota": 0,
+   "duracion": "Aprox. 2–4 horas para completar el Gran Premio (según habilidad)",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Barato",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "La versión de Saturn de Virtua Racing, hecha por Time Warner Interactive y no por Sega. Trae los tres circuitos del arcade más siete nuevos, como Amazon Falls y las Alpines, y cinco vehículos para elegir: el F-1 original, un go-kart, un coupé, el clásico F-160 y un prototipo tipo Le Mans. Además del modo Arcade, tiene un Gran Premio en el que sumas puntos carrera a carrera contra 15 equipos, modo práctica y pantalla dividida para dos jugadores.",
+   "curiosidades": [
+    "Time Warner Interactive no tenía el código original: rehízo el juego observando la versión de arcade.",
+    "Es la versión de Virtua Racing con más contenido, pero llegó tarde: Next Generation y Sega Saturn Magazine dijeron que quedaba opacada por Sega Rally Championship.",
+    "La música está grabada como audio de CD.",
+    "Esconde un auto secreto, el F-200: un F-1 con motor de 14 cilindros que se desbloquea ganando el Gran Premio con todos los vehículos.",
+    "En 2021, Chuck Tolman le contó a Sega Saturn Shiro un código secreto nunca publicado que abre un visor de videos y el F-200."
+   ],
+   "notaMundial": "Electronic Gaming Monthly le dio 8 y 7, Sega Saturn Magazine 77%, Next Generation 3/5 y Maximum 2/5. GamePro dijo que se veía mejor que las versiones de Genesis y 32X, aunque peor que Daytona USA. Según PriceCharting, el disco suelto ronda los US$10–15.",
+   "halloween": false,
+   "portada": "img/3da9a5900cacb259.jpg",
+   "contraportada": "img/61ef7c46f2197628.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796727902692,
+   "huella": "77052d5a90034254",
+   "trucos": [
+    {
+     "nombre": "Carreras de noche",
+     "donde": "Pantalla de carga antes de la carrera",
+     "seq": "Mantener A + X + Y + Z y presionar Start",
+     "efecto": "La carrera se corre de noche. El mismo código lo desactiva.",
+     "fuente": "GameRevolution y Cheat Happens",
+     "conf": true
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Auto secreto F-200",
+     "donde": "Modo Gran Premio",
+     "seq": "",
+     "efecto": "Gana el Gran Premio en primer lugar con cada vehículo y se desbloquea el F-200, un F-1 de 14 cilindros.",
+     "fuente": "Sega Retro",
+     "conf": false
+    }
+   ]
+  },
+  {
+   "id": "game:virtua-racing-deluxe-32x-1994",
+   "titulo": "Virtua Racing Deluxe",
+   "consola": "Sega 32X",
+   "anio": "1994",
+   "genero": "Carreras",
+   "desarrolladora": "Sega AM2 (editado por Sega Sports)",
+   "nota": 0,
+   "duracion": "Aprox. 1–2 horas para ganar los 5 circuitos (según habilidad)",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Barato",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "La versión de 32X del arcade Virtua Racing. Trae los tres circuitos originales más dos nuevos, Highland y Sand Park, y tres autos: el Fórmula 1 de siempre y dos nuevos, el Stock y el Prototype. Corres contra 15 rivales en carreras de cinco vueltas, con cuatro cámaras, cambio automático o manual, y pantalla dividida para dos jugadores.",
+   "curiosidades": [
+    "Fue uno de los juegos de lanzamiento de la 32X en Norteamérica, el 21 de noviembre de 1994.",
+    "Lo hizo Sega AM2, con buena parte del equipo que había llevado Virtua Racing a Mega Drive. Se ve mucho más parecido al arcade que esa versión.",
+    "El Virtua Racing de Mega Drive no funciona conectado a la 32X; se cree que es por el chip especial SVP que traía su cartucho.",
+    "Muchos fans lo consideran la mejor versión de Sega del juego. La de Saturn tiene más contenido, pero peor control.",
+    "La versión japonesa salió después y guarda los tiempos de vuelta con batería."
+   ],
+   "notaMundial": "Computer and Video Games le dio 93%, Ultimate Future Games 89%, Hyper 82%, Edge 8/10 y Next Generation 3/5, que lo llamó una conversión casi perfecta. VideoGames lo eligió el segundo mejor juego de 32X de 1994. Según PriceCharting, el cartucho suelto ronda los US$15, completo unos US$30 y nuevo cerca de US$80.",
+   "halloween": false,
+   "portada": "img/1af31638d880724f.jpg",
+   "contraportada": "img/bdc87cfc3ab95787.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796727902692,
+   "huella": "6933d78a971f8ea4",
+   "trucos": [],
+   "secretos": [
+    {
+     "nombre": "Modo espejo",
+     "donde": "Modo Virtua Racing",
+     "seq": "",
+     "efecto": "Gana en primer lugar todos los circuitos en dificultad normal o más. Cada victoria pone un trofeo en el circuito; con todos, puedes correr las pistas al revés.",
+     "fuente": "Flying Omelette (Rubber Quest)",
+     "conf": false
+    },
+    {
+     "nombre": "Mejor final",
+     "donde": "Cualquier circuito",
+     "seq": "",
+     "efecto": "Gana un circuito en primer lugar en dificultad difícil, con cualquier auto, y aparecen los créditos.",
+     "fuente": "Flying Omelette (Rubber Quest)",
      "conf": false
     }
    ]
