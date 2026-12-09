@@ -1,5 +1,5 @@
 {
- "version": 1796727902692,
+ "version": 1796779052351,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -24355,6 +24355,252 @@
      "conf": false
     }
    ]
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1796779052351,
+   "huella": "5d97abeb954519bc",
+   "trucos": [],
+   "secretos": [],
+   "id": "game:batman-returns-game-gear-1992",
+   "titulo": "Batman Returns",
+   "consola": "Sega Game Gear",
+   "anio": "1992",
+   "genero": "Acción / Plataformas",
+   "desarrolladora": "Aspect (editado por Sega)",
+   "duracion": "Aprox. 30–45 minutos para terminarlo (según habilidad)",
+   "rareza": "Común",
+   "precio": "Barato",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Basado en la película de Tim Burton de 1992. Batman persigue al Pingüino por Ciudad Gótica en cinco niveles: azoteas, alcantarillas y la guarida del Pingüino, enfrentando a la banda del Circo del Triángulo Rojo y a Gatúbela. Antes de cada tramo eliges un camino fácil o uno difícil; el difícil obliga a balancearse con el gancho sobre grandes vacíos. Usa batarangs, el gancho, el Batimóvil y el Batskiboat.",
+   "curiosidades": [
+    "Lo desarrolló Aspect, estudio especialista en juegos de 8 bits de Sega, que también hizo la versión de Master System.",
+    "La música es de Motohiro Kawashima, supervisado por Yuzo Koshiro; fue una de sus primeras bandas sonoras.",
+    "En Japón salió el 23 de octubre de 1992, un mes después que en Norteamérica.",
+    "Electronic Gaming Monthly premió a los juegos de Batman Returns de 1992 como la mejor licencia del año."
+   ],
+   "notaMundial": "GamePro le dio 16,5/20: elogió los gráficos detallados y coloridos, pero dijo que Batman se ve pequeño. Según PriceCharting, el cartucho suelto se vende entre unos US$5 y US$14.",
+   "portada": "img/a4a5d626bdf217e1.jpg",
+   "contraportada": "img/1f415ee2ce80b691.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1796779052351,
+   "huella": "ef277e3ef0f8e7a3",
+   "trucos": [],
+   "secretos": [],
+   "id": "game:ariel-the-little-mermaid-game-gear-1992",
+   "titulo": "Disney's Ariel the Little Mermaid",
+   "consola": "Sega Game Gear",
+   "anio": "1992",
+   "genero": "Acción / Aventura",
+   "desarrolladora": "BlueSky Software y Disney Software (editado por Sega)",
+   "duracion": "Aprox. 30–60 minutos para terminarlo",
+   "rareza": "Común",
+   "precio": "Barato",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Basado en La Sirenita de Disney (1989). Úrsula convirtió a los habitantes de Atlántica en pólipos. Puedes jugar como Ariel, que derrota a los enemigos y rompe los hechizos con su canto, o como el rey Tritón, que lanza bolas de fuego y rayos. En cuatro niveles bajo el mar buscas llaves, tesoros y mapas para liberar a tus amigos, con la ayuda de Sebastián, Flounder y el pez excavador, hasta enfrentar a Úrsula en su guarida.",
+   "curiosidades": [
+    "Lo hizo BlueSky Software, el mismo estudio de Vectorman y Jurassic Park de Genesis.",
+    "La versión de Game Gear simplifica algunos jefes: Glut, el tiburón gigante, se reemplaza por dos tiburones más pequeños, y las tres serpientes de Medusa por una sola.",
+    "Con el dinero que juntas puedes comprar objetos en la tienda de Scuttle.",
+    "No hay que confundirlo con The Little Mermaid de Capcom, que salió solo para consolas de Nintendo."
+   ],
+   "notaMundial": "La crítica fue mixta: Joypad le dio 73%, Sega Pro 71%, Consoles+ 45% y Sega Power 23%. Sega Pro elogió la música alegre, aunque la encontró repetitiva. Según PriceCharting, el cartucho suelto ronda los US$9, completo unos US$53 y nuevo cerca de US$96.",
+   "portada": "img/d630e16741078d56.jpg",
+   "contraportada": "img/42449cbce6d50323.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1796779052351,
+   "huella": "276cbaa89f765a6e",
+   "trucos": [
+    {
+     "nombre": "Saltar niveles",
+     "donde": "Pantalla de título",
+     "seq": "A, B, Derecha, A, C, A, Abajo, A, B, Derecha, A",
+     "efecto": "Se forma la palabra ABRACADABRA y Chuck sonríe si salió bien. Después puedes saltar niveles durante el juego.",
+     "fuente": "Sega Retro y Cyberly",
+     "conf": false
+    }
+   ],
+   "secretos": [],
+   "id": "game:chuck-rock-genesis-1992",
+   "titulo": "Chuck Rock",
+   "consola": "Sega Genesis",
+   "anio": "1992",
+   "genero": "Plataformas",
+   "desarrolladora": "Core Design (editado por Virgin Games)",
+   "duracion": "Aprox. 1–2 horas para terminarlo (según habilidad)",
+   "rareza": "Común",
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Chuck Rock, un cavernícola guitarrista de rock, debe rescatar a su esposa Ophelia, secuestrada por su rival Gary Gritter. Recorre cinco mundos (selva, cuevas, agua, hielo y un cementerio de dinosaurios) peleando con su barriga, sus patadas voladoras y lanzando rocas, que también sirven de escudo o de plataforma. Algunos animales lo ayudan, como un brontosaurio al que monta y un cocodrilo que funciona como balancín.",
+   "curiosidades": [
+    "Chuck fue la mascota de Core Design antes de Lara Croft: el mismo estudio creó Tomb Raider en 1996.",
+    "Salió primero en Amiga y Atari ST en 1991; en Genesis llegó en enero de 1992 en Norteamérica.",
+    "El villano Gary Gritter es un juego de palabras con el nombre del cantante Gary Glitter.",
+    "El dibujante Lee Pullen estudió los dibujos de Tom y Jerry para el humor físico del juego.",
+    "Tuvo una secuela, Chuck Rock II: Son of Chuck (1993), y un spin-off de carreras, BC Racers, diseñado por Toby Gard, el creador de Lara Croft."
+   ],
+   "notaMundial": "Electronic Gaming Monthly le dio 31/40, Mean Machines Sega 91% y Play Time 77%. En Francia, Joypad y Joystick le dieron 92%.",
+   "portada": "img/e8219239be80fa2c.jpg",
+   "contraportada": "img/16f794d743f591bb.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1796779052351,
+   "huella": "f8e9c9ea966ced17",
+   "trucos": [
+    {
+     "nombre": "Opciones extra (selección de etapa)",
+     "donde": "Pantalla de título",
+     "seq": "Mantener A + B + C y presionar Start",
+     "efecto": "Aparece un menú de opciones extra para elegir la etapa.",
+     "fuente": "Cheat Happens, Cyberly y Sega Retro",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "id": "game:outrun-2019-genesis-1993",
+   "titulo": "OutRun 2019",
+   "consola": "Sega Genesis",
+   "anio": "1993",
+   "genero": "Carreras",
+   "desarrolladora": "Hertz (editado por Sega; SIMS en Japón)",
+   "duracion": "Aprox. 30–60 minutos para terminar las 4 etapas",
+   "rareza": "Poco común",
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Una secuela futurista de Out Run ambientada en el año 2019. Manejas un auto con propulsor a cohete en una carrera contra el reloj por cuatro etapas alrededor del mundo, cada una más difícil. Antes de cada punto de control el camino se divide y eliges tu ruta: hay puentes, túneles, cemento mojado y rampas que te lanzan a caminos secretos más rápidos. Cuando se llena la barra de potencia, el cohete se enciende y el auto sale disparado.",
+   "curiosidades": [
+    "No empezó como un Out Run: era Cyber Road, un juego para Mega-CD. Al pasar a Mega Drive se llamó Junker's High, y Sega le dio el nombre OutRun más tarde.",
+    "Lo hizo Hertz, el mismo estudio que había llevado el Out Run original a Mega Drive.",
+    "Un prototipo de Junker's High casi terminado guardaba repeticiones y récords; esa función se eliminó en la versión final.",
+    "En 2005 se relanzó como un juego de TV portátil, Play TV Legends Outrun 2019, con volante incluido."
+   ],
+   "notaMundial": "La crítica de la época fue tibia: MegaTech le dio 59%, Electronic Gaming Monthly 58%, Mega 45% y Sega Power 36%. Sega Retro promedia 57 sobre 30 reseñas. Según Gaming Hell, su precio ha subido bastante en los últimos años.",
+   "portada": "img/d7d0282ab97cdd69.jpg",
+   "contraportada": "img/8128cd76b27177f5.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1796779052351,
+   "huella": "8084e513a83ce8a1",
+   "trucos": [
+    {
+     "nombre": "Opciones extra: vidas y selección de ronda",
+     "donde": "Pantalla de título, con el cursor en OPTIONS",
+     "seq": "Mantener A + B + C + Derecha en el control 2 y presionar Start en el control 1",
+     "efecto": "En el menú de opciones aparecen el número de vidas y la ronda inicial.",
+     "fuente": "The Cutting Room Floor, Sega Retro y CheatCC",
+     "conf": true
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Final malo",
+     "donde": "Ronda 8, frente a Mr. X, en modo de 2 jugadores",
+     "seq": "",
+     "efecto": "Si un jugador acepta la oferta de Mr. X y el otro no, pelean entre ellos. Si al final aceptas ser su mano derecha y lo derrotas, te conviertes en el nuevo jefe del Sindicato.",
+     "fuente": "CheatCC y Streets of Rage Wiki",
+     "conf": true
+    }
+   ],
+   "id": "game:streets-of-rage-genesis-1991",
+   "titulo": "Streets of Rage",
+   "consola": "Sega Genesis",
+   "anio": "1991",
+   "genero": "Beat 'em up",
+   "desarrolladora": "Sega (dirigido por Noriyoshi Ohba)",
+   "duracion": "Aprox. 45–60 minutos para terminarlo",
+   "rareza": "Común",
+   "precio": "Barato",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Wood Oak City cayó en manos del Sindicato de Mr. X. Tres ex policías, Axel Stone, Blaze Fielding y Adam Hunter, salen a limpiar las calles por su cuenta. Son ocho rondas de pelea callejera para uno o dos jugadores, con armas que se recogen del suelo. El ataque especial llama a un patrullero que dispara un bazuca y barre con todos los enemigos de la pantalla.",
+   "curiosidades": [
+    "En Japón se llama Bare Knuckle: Ikari no Tekken (\"Puño de hierro furioso\").",
+    "Se inspiró en Final Fight, Double Dragon y en series policiales como Starsky & Hutch y Los Magníficos (The A-Team). Su nombre de trabajo era DSWAT.",
+    "La música de Yuzo Koshiro, influida por el house y el techno de los clubes, es de las más elogiadas de la consola.",
+    "Si dos jugadores llegan a Mr. X y uno acepta unirse a él, deben pelear entre ellos. Así se consigue el final malo, en el que el ganador se queda a cargo del Sindicato.",
+    "Es el único juego de la saga clásica con el ataque especial del patrullero."
+   ],
+   "notaMundial": "Electronic Gaming Monthly le dio 36/40, MegaTech 92%, Mean Machines Sega 90% y Mega Zone 91/100. Fue número uno en ventas de Mega Drive en el Reino Unido al salir. Según PriceCharting, el cartucho suelto ronda los US$20.",
+   "portada": "img/a642f1ce006aead3.jpg",
+   "contraportada": "img/a0a0f068d539e85d.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1796779052351,
+   "huella": "a1429059349dbcc9",
+   "trucos": [
+    {
+     "nombre": "Opciones extra: Very Easy, Mania, 9 vidas y selección de ronda",
+     "donde": "Menú principal",
+     "seq": "Mantener A + B en el control 2 y elegir OPTIONS",
+     "efecto": "Aparecen las dificultades Very Easy y Mania, hasta 9 vidas y la selección de ronda inicial.",
+     "fuente": "The Cutting Room Floor, Sega Retro y SuperCheats",
+     "conf": true
+    },
+    {
+     "nombre": "Dos jugadores con el mismo personaje",
+     "donde": "Pantalla de título",
+     "seq": "Mantener Derecha + B en el control 1 y Izquierda + A en el control 2, y presionar C en el control 2",
+     "efecto": "Los dos jugadores pueden elegir al mismo luchador.",
+     "fuente": "Sega Retro y Almar's Guides",
+     "conf": true
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Contador de enemigos derrotados",
+     "donde": "Durante el juego",
+     "seq": "Pausar con Start y presionar A",
+     "efecto": "Aparecen números sobre las barras de vida con la cantidad de enemigos que noqueó cada jugador.",
+     "fuente": "Sega Retro",
+     "conf": false
+    }
+   ],
+   "id": "game:streets-of-rage-2-genesis-1992",
+   "titulo": "Streets of Rage 2",
+   "consola": "Sega Genesis",
+   "anio": "1992",
+   "genero": "Beat 'em up",
+   "desarrolladora": "Ancient, Sega y otros estudios (editado por Sega)",
+   "duracion": "Aprox. 1 hora para terminarlo",
+   "rareza": "Común",
+   "precio": "Moderado",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Un año después del primer juego, Mr. X vuelve y secuestra a Adam Hunter. Axel y Blaze se unen a Skate, el hermano menor de Adam, y a Max Thunder, un luchador profesional, para rescatarlo. El viaje va desde Wood Oak City hasta la isla donde se esconde Mr. X con su guardaespaldas Shiva. Cada personaje tiene un ataque Blitz (dos veces una dirección y golpe) y un ataque especial que golpea en todas direcciones a cambio de un poco de energía. Tiene modo cooperativo y un modo Duelo para pelear entre dos.",
+   "curiosidades": [
+    "La diseñadora principal fue Ayano Koshiro, de Ancient, y la música es de su hermano Yuzo Koshiro, con tres temas de Motohiro Kawashima.",
+    "En la oficina de Ancient había un arcade de Street Fighter II, y eso influyó en el sistema de combate.",
+    "Koshiro compuso la música en un computador NEC PC-8801 con un lenguaje de programación propio. Los temas mezclan house, techno y breakbeat, y él llegó a tocarlos como DJ en discotecas.",
+    "Skate se llama Eddie Hunter; en Japón es Sammy Hunter.",
+    "La revista Sega Force lo llamó el primer cartucho de 16 megas.",
+    "Hoy se considera el mejor juego de la saga y uno de los mejores beat 'em up de la historia."
+   ],
+   "notaMundial": "GamePro le dio 5/5, GameFan 386/400, Sega Pro 96%, Computer and Video Games 95%, MegaTech 94% y Mean Machines 92%. Fue número uno en ventas en el Reino Unido en enero de 1993. Según PriceCharting, el cartucho suelto ronda los US$28, completo unos US$65 y nuevo cerca de US$520.",
+   "portada": "img/6d8618f2e3eccd20.jpg",
+   "contraportada": "img/2e593f285537e713.jpg"
   }
  ]
 }
