@@ -1,5 +1,5 @@
 {
- "version": 1796779052351,
+ "version": 1796860192283,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -24601,6 +24601,47 @@
    "notaMundial": "GamePro le dio 5/5, GameFan 386/400, Sega Pro 96%, Computer and Video Games 95%, MegaTech 94% y Mean Machines 92%. Fue número uno en ventas en el Reino Unido en enero de 1993. Según PriceCharting, el cartucho suelto ronda los US$28, completo unos US$65 y nuevo cerca de US$520.",
    "portada": "img/6d8618f2e3eccd20.jpg",
    "contraportada": "img/2e593f285537e713.jpg"
+  },
+  {
+   "id": "game:tiny-toon-adventures-busters-hidden-treasure-genesis-1993",
+   "titulo": "Tiny Toon Adventures: Buster's Hidden Treasure",
+   "consola": "Sega Genesis",
+   "anio": "1993",
+   "genero": "Plataformas",
+   "desarrolladora": "Konami",
+   "nota": 0,
+   "duracion": "Aprox. 2–3 horas para terminarlo (tiene contraseñas para continuar)",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Barato",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Buster Bunny encuentra un mapa del tesoro en el ático de la Acme Looniversity, pero Montana Max se lo roba, esconde el tesoro en una isla misteriosa y secuestra a Babs Bunny y a otros amigos. Guiado por Gogo Dodo, Buster recorre 33 etapas en siete territorios: un bosque encantado, cavernas de lava, mares subterráneos, praderas, una fábrica, una montaña nevada y un barco fantasma. En el camino se enfrenta a Elmyra, Plucky Duck, Hamton, Dizzy Devil, Calamity Coyote y Montana Max con su robot. Con zanahorias o power-ups especiales puede llamar como ayudantes a Little Beeper, Concord Condor y Li'l Sneezer.",
+   "curiosidades": [
+    "Fue el primer juego de Tiny Toon Adventures en Genesis / Mega Drive, hecho por Konami.",
+    "No salió en Japón. En Corea del Sur se vendió solo como Tiny Toon Adventures.",
+    "La música es de Hideto Inoue, Shinji Tasaka y Tsuyoshi Sekito.",
+    "Por su velocidad y su diseño de niveles muchos lo comparan con Sonic.",
+    "Elmyra es un jefe al revés: no hay que pegarle, sino escapar de ella, porque si te toca pierdes una vida.",
+    "Tiene un sistema de contraseñas (el manual trae un \"Password diary\" para anotarlas) en lugar de guardado."
+   ],
+   "notaMundial": "MegaTech elogió sus gráficos, su sonido y la variedad de niveles, y Power Unlimited le dio 90%. Según PriceCharting, el cartucho suelto se vende entre unos US$6 y US$12.",
+   "halloween": false,
+   "portada": "img/4a276b651bdf8c69.jpg",
+   "contraportada": "img/29d78ea1c6009aad.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1796860192283,
+   "huella": "d6651c32842887fd",
+   "trucos": [
+    {
+     "nombre": "Selección de nivel",
+     "donde": "Pantalla de contraseña",
+     "seq": "MQBB NZZQ ZKBB TZZW ZGMZ",
+     "efecto": "Permite elegir el nivel donde empezar.",
+     "fuente": "Cyberly",
+     "conf": false
+    }
+   ],
+   "secretos": []
   }
  ]
 }
