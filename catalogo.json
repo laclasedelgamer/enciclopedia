@@ -1,5 +1,5 @@
 {
- "version": 1797103495016,
+ "version": 1797107791838,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -24777,7 +24777,7 @@
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1797103495016,
+   "actualizado": 1797107791838,
    "huella": "9fe9ac6f33346377",
    "trucos": [
     {
@@ -24825,14 +24825,16 @@
    ],
    "notaMundial": "Según PriceCharting, el cartucho suelto ronda los US$35, completo unos US$144 y nuevo cerca de US$700.",
    "portada": "img/e644c2b9ce6c6277.jpg",
-   "contraportada": "img/6765da101cc37e8e.jpg"
+   "contraportada": "img/6765da101cc37e8e.jpg",
+   "manual": "https://www.videogamemanual.com/snes/Ultimate%20Mortal%20Kombat%203%20(USA).pdf",
+   "manualFuente": "VideoGameManual (inglés)"
   },
   {
    "nota": 0,
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1797103495016,
+   "actualizado": 1797107791838,
    "huella": "2673406476cd402f",
    "trucos": [
     {
@@ -24881,14 +24883,16 @@
    ],
    "notaMundial": "Según PriceCharting, el cartucho suelto ronda los US$29, completo unos US$79 y nuevo cerca de US$469.",
    "portada": "img/96a0505e0645b38a.jpg",
-   "contraportada": "img/2b8993a7ccb1ae44.jpg"
+   "contraportada": "img/2b8993a7ccb1ae44.jpg",
+   "manual": "https://segaretro.org/images/archive/e/ee/20160625095900%21Ultimate_Mortal_Kombat_3_MD_US_Manual.pdf",
+   "manualFuente": "Sega Retro (inglés)"
   },
   {
    "nota": 0,
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1797103495016,
+   "actualizado": 1797107791838,
    "huella": "d1327eae2ed9b56e",
    "trucos": [
     {
@@ -24936,14 +24940,16 @@
    ],
    "notaMundial": "Según PriceCharting, el disco suelto ronda los US$30, completo unos US$70 y nuevo cerca de US$100.",
    "portada": "img/9da46ae0549d6b2e.jpg",
-   "contraportada": "img/2c6852e786e7d25d.jpg"
+   "contraportada": "img/2c6852e786e7d25d.jpg",
+   "manual": "https://segaretro.org/File:Umk3_sat_us_manual.pdf",
+   "manualFuente": "Sega Retro (inglés)"
   },
   {
    "nota": 0,
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1797103495016,
+   "actualizado": 1797107791838,
    "huella": "2eeb566e00b7c5ae",
    "trucos": [],
    "secretos": [],
@@ -24967,7 +24973,9 @@
    ],
    "notaMundial": "Es uno de los Mortal Kombat peor recibidos: tiene 33/100 en Metacritic, con 14 de 16 reseñas negativas. Las críticas apuntan a la inteligencia artificial injusta, los controles poco precisos y los errores. Game Informer resumió que se ve como GBA pero se juega como Game Boy Color.",
    "portada": "img/fc04ce97d1b96810.jpg",
-   "contraportada": "img/00a6dc84f32d480d.jpg"
+   "contraportada": "img/00a6dc84f32d480d.jpg",
+   "manual": "https://www.videogamemanual.com/gba/Mortal%20Kombat%20Advance%20(USA).pdf",
+   "manualFuente": "VideoGameManual (inglés)"
   },
   {
    "nota": 0,
