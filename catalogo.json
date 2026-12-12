@@ -1,5 +1,5 @@
 {
- "version": 1797107791838,
+ "version": 1797108067392,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -23936,7 +23936,7 @@
    "portada": "img/55a5c611c8c0a369.jpg",
    "contraportada": "img/71b1ce10a63d0507.jpg",
    "youtubeUrl": "",
-   "actualizado": 1796585379872,
+   "actualizado": 1797108067392,
    "huella": "5d1b3cc35e888798",
    "trucos": [
     {
@@ -23957,7 +23957,9 @@
      "fuente": "StrategyWiki",
      "conf": false
     }
-   ]
+   ],
+   "manual": "https://archive.org/download/SEGASaturnManuals_201812/Virtua%20Fighter%20%28USA%29_text.pdf",
+   "manualFuente": "Internet Archive (inglés)"
   },
   {
    "id": "game:daytona-usa-championship-circuit-edition-saturn-1996",
@@ -23985,7 +23987,7 @@
    "portada": "img/e33d6bfaf19005c1.jpg",
    "contraportada": "img/ea6693146c41f250.jpg",
    "youtubeUrl": "",
-   "actualizado": 1796585379872,
+   "actualizado": 1797108067392,
    "huella": "c15bb2a7e1b8bc8e",
    "trucos": [
     {
@@ -24038,7 +24040,9 @@
      "fuente": "FAQ de FFOGalvatron (GameFAQs, 2005)",
      "conf": false
     }
-   ]
+   ],
+   "manual": "https://archive.org/details/Daytona_USA_Championship_Circuit_Edition_1996_Sega_Sports_US",
+   "manualFuente": "Internet Archive (inglés)"
   },
   {
    "id": "game:die-hard-arcade-saturn-1997",
@@ -24067,7 +24071,7 @@
    "portada": "img/863403504d9fcbf4.jpg",
    "contraportada": "img/e31d6879e0168450.jpg",
    "youtubeUrl": "",
-   "actualizado": 1796689442983,
+   "actualizado": 1797108067392,
    "huella": "df7f8a1b45c848bd",
    "trucos": [
     {
@@ -24112,7 +24116,9 @@
      "fuente": "Sega Retro y Wikipedia",
      "conf": true
     }
-   ]
+   ],
+   "manual": "https://archive.org/download/SEGASaturnManuals_201812/Die%20Hard%20Arcade%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
   },
   {
    "id": "game:elevator-action-returns-saturn-1997",
@@ -24140,7 +24146,7 @@
    "portada": "img/bcad3604dee46f56.jpg",
    "contraportada": "img/f3007277abbfe6be.jpg",
    "youtubeUrl": "",
-   "actualizado": 1796689442983,
+   "actualizado": 1797108067392,
    "huella": "1e84b339875ba5fe",
    "trucos": [
     {
@@ -24193,7 +24199,9 @@
      "fuente": "GameSpot (trucos de Saturn)",
      "conf": false
     }
-   ]
+   ],
+   "manual": "https://www.gamesdatabase.org/game/sega-saturn/elevator-action-returns",
+   "manualFuente": "Games Database (japonés)"
   },
   {
    "id": "game:ridge-racer-arcade-1993",
@@ -24391,7 +24399,7 @@
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1796779052351,
+   "actualizado": 1797108067392,
    "huella": "ef277e3ef0f8e7a3",
    "trucos": [],
    "secretos": [],
@@ -24414,14 +24422,16 @@
    ],
    "notaMundial": "La crítica fue mixta: Joypad le dio 73%, Sega Pro 71%, Consoles+ 45% y Sega Power 23%. Sega Pro elogió la música alegre, aunque la encontró repetitiva. Según PriceCharting, el cartucho suelto ronda los US$9, completo unos US$53 y nuevo cerca de US$96.",
    "portada": "img/d630e16741078d56.jpg",
-   "contraportada": "img/42449cbce6d50323.jpg"
+   "contraportada": "img/42449cbce6d50323.jpg",
+   "manual": "https://segaretro.org/File:Ariel_gg_us_manual.pdf",
+   "manualFuente": "Sega Retro (inglés)"
   },
   {
    "nota": 0,
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1796779052351,
+   "actualizado": 1797108067392,
    "huella": "276cbaa89f765a6e",
    "trucos": [
     {
@@ -24454,14 +24464,16 @@
    ],
    "notaMundial": "Electronic Gaming Monthly le dio 31/40, Mean Machines Sega 91% y Play Time 77%. En Francia, Joypad y Joystick le dieron 92%.",
    "portada": "img/e8219239be80fa2c.jpg",
-   "contraportada": "img/16f794d743f591bb.jpg"
+   "contraportada": "img/16f794d743f591bb.jpg",
+   "manual": "https://segaretro.org/File:Chuck_Rock_MD_US_Manual.pdf",
+   "manualFuente": "Sega Retro (inglés)"
   },
   {
    "nota": 0,
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1796779052351,
+   "actualizado": 1797108067392,
    "huella": "f8e9c9ea966ced17",
    "trucos": [
     {
@@ -24493,14 +24505,16 @@
    ],
    "notaMundial": "La crítica de la época fue tibia: MegaTech le dio 59%, Electronic Gaming Monthly 58%, Mega 45% y Sega Power 36%. Sega Retro promedia 57 sobre 30 reseñas. Según Gaming Hell, su precio ha subido bastante en los últimos años.",
    "portada": "img/d7d0282ab97cdd69.jpg",
-   "contraportada": "img/8128cd76b27177f5.jpg"
+   "contraportada": "img/8128cd76b27177f5.jpg",
+   "manual": "https://segaretro.org/File:Outrun_2019_MD_US_Manual.pdf",
+   "manualFuente": "Sega Retro (inglés)"
   },
   {
    "nota": 0,
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1796779052351,
+   "actualizado": 1797108067392,
    "huella": "8084e513a83ce8a1",
    "trucos": [
     {
@@ -24542,14 +24556,16 @@
    ],
    "notaMundial": "Electronic Gaming Monthly le dio 36/40, MegaTech 92%, Mean Machines Sega 90% y Mega Zone 91/100. Fue número uno en ventas de Mega Drive en el Reino Unido al salir. Según PriceCharting, el cartucho suelto ronda los US$20.",
    "portada": "img/a642f1ce006aead3.jpg",
-   "contraportada": "img/a0a0f068d539e85d.jpg"
+   "contraportada": "img/a0a0f068d539e85d.jpg",
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Streets%20of%20Rage%20%28World%29%20%28Rev%20A%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
   },
   {
    "nota": 0,
    "dificultad": "",
    "halloween": false,
    "youtubeUrl": "",
-   "actualizado": 1796779052351,
+   "actualizado": 1797108067392,
    "huella": "a1429059349dbcc9",
    "trucos": [
     {
@@ -24600,7 +24616,9 @@
    ],
    "notaMundial": "GamePro le dio 5/5, GameFan 386/400, Sega Pro 96%, Computer and Video Games 95%, MegaTech 94% y Mean Machines 92%. Fue número uno en ventas en el Reino Unido en enero de 1993. Según PriceCharting, el cartucho suelto ronda los US$28, completo unos US$65 y nuevo cerca de US$520.",
    "portada": "img/6d8618f2e3eccd20.jpg",
-   "contraportada": "img/2e593f285537e713.jpg"
+   "contraportada": "img/2e593f285537e713.jpg",
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Streets%20of%20Rage%202%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
   },
   {
    "id": "game:tiny-toon-adventures-busters-hidden-treasure-genesis-1993",
@@ -24629,7 +24647,7 @@
    "portada": "img/4a276b651bdf8c69.jpg",
    "contraportada": "img/29d78ea1c6009aad.jpg",
    "youtubeUrl": "",
-   "actualizado": 1796860192283,
+   "actualizado": 1797108067392,
    "huella": "d6651c32842887fd",
    "trucos": [
     {
@@ -24641,7 +24659,9 @@
      "conf": false
     }
    ],
-   "secretos": []
+   "secretos": [],
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Tiny%20Toon%20Adventures%20-%20Buster%27s%20Hidden%20Treasure%20%28USA%29_text.pdf",
+   "manualFuente": "Internet Archive (inglés)"
   },
   {
    "id": "game:super-punch-out-snes-1994",
@@ -24670,7 +24690,7 @@
    "portada": "img/93deb0a21131d5c6.jpg",
    "contraportada": "img/b6fcca7457b2ff64.jpg",
    "youtubeUrl": "",
-   "actualizado": 1797033964436,
+   "actualizado": 1797108067392,
    "huella": "e46e53f322d01239",
    "trucos": [
     {
@@ -24690,7 +24710,9 @@
      "conf": true
     }
    ],
-   "secretos": []
+   "secretos": [],
+   "manual": "https://archive.org/details/super-punch-out-usa",
+   "manualFuente": "Internet Archive (inglés)"
   },
   {
    "nota": 0,
