@@ -1,5 +1,5 @@
 {
- "version": 1797033964436,
+ "version": 1797103495016,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -24691,6 +24691,354 @@
     }
    ],
    "secretos": []
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797103495016,
+   "huella": "97545f7b1d11c447",
+   "trucos": [
+    {
+     "nombre": "Jugar con Mileena",
+     "donde": "Pantalla Ultimate Kombat Kode (aparece al no continuar tras perder)",
+     "seq": "2 2 2 6 4 – 2 2 2 6 4",
+     "efecto": "Desbloquea a Mileena como personaje jugable.",
+     "fuente": "TRMK, Arcade-History y Mortal Kombat Wiki",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Ermac",
+     "donde": "Pantalla Ultimate Kombat Kode",
+     "seq": "1 2 3 4 4 – 4 4 3 2 1",
+     "efecto": "Desbloquea a Ermac como personaje jugable.",
+     "fuente": "TRMK y Arcade-History",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Sub-Zero clásico",
+     "donde": "Pantalla Ultimate Kombat Kode",
+     "seq": "8 1 8 3 5 – 8 1 8 3 5",
+     "efecto": "Desbloquea al Sub-Zero clásico (con máscara).",
+     "fuente": "TRMK, Arcade-History y Mortal Kombat Wiki",
+     "conf": true
+    },
+    {
+     "nombre": "El ganador pelea con Shao Kahn",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "033-564",
+     "efecto": "El ganador del combate enfrenta a Shao Kahn.",
+     "fuente": "Arcade-History y CheatCC",
+     "conf": true
+    },
+    {
+     "nombre": "El ganador pelea con Motaro",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "969-141",
+     "efecto": "El ganador del combate enfrenta a Motaro.",
+     "fuente": "Arcade-History y CheatCC",
+     "conf": true
+    },
+    {
+     "nombre": "El ganador pelea con Noob Saibot",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "769-342",
+     "efecto": "El ganador del combate enfrenta a Noob Saibot.",
+     "fuente": "Arcade-History y CheatCC",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "genero": "Pelea",
+   "duracion": "Aprox. 30–45 minutos por torre (muy rejugable)",
+   "id": "game:ultimate-mortal-kombat-3-arcade-1995",
+   "titulo": "Ultimate Mortal Kombat 3",
+   "consola": "Arcade",
+   "anio": "1995",
+   "desarrolladora": "Midway (Ed Boon y John Tobias)",
+   "rareza": "Raro",
+   "disponibilidad": "Difícil de conseguir",
+   "precio": "Precio no verificado (es una máquina recreativa original; su valor varía mucho según el estado)",
+   "historia": "Shao Kahn invadió la Tierra y se llevó casi todas las almas del planeta. Raiden reúne a los pocos guerreros que sobrevivieron para enfrentar a su ejército en torneos a muerte, con Sheeva y Motaro como subjefes y Shao Kahn como jefe final. Es una versión ampliada de Mortal Kombat 3: vuelven Scorpion, Kitana, Jade y Reptile, y se suman combos, Fatalities, Friendships, Babalities y Animalities. Corre en la placa Midway Wolf Unit y trae modo de 2 contra 2 y torneo de 8 peleadores.",
+   "curiosidades": [
+    "Salió en noviembre de 1995 como un kit de conversión: los dueños de un Mortal Kombat 3 podían actualizar su máquina gratis.",
+    "El folleto de Midway lo presentaba como la continuación del juego de pelea más vendido de la historia, con 16 personajes y 4 nuevos escenarios: desierto, caverna, infierno y costanera.",
+    "Mileena, Ermac y el Sub-Zero clásico son personajes secretos que se desbloquean con los Ultimate Kombat Kodes.",
+    "En 2016, más de 20 años después, se descubrió un menú oculto (el 'Ultimate EJB Menu') con demostraciones de Fatalities y un minijuego parecido a Galaga, casi imposible de ganar.",
+    "En 1996 se amplió para consolas como Mortal Kombat Trilogy."
+   ],
+   "notaMundial": "Se considera uno de los puntos más altos de la saga y una de sus entregas más competitivas. La compilación Mortal Kombat: Legacy Kollection (2025) lo volvió a publicar.",
+   "portada": "img/2c721acc140f4437.jpg",
+   "contraportada": "img/6a1650fc7a565ae1.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797103495016,
+   "huella": "9fe9ac6f33346377",
+   "trucos": [
+    {
+     "nombre": "El ganador pelea con Shao Kahn",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "033-564",
+     "efecto": "El ganador del combate enfrenta a Shao Kahn.",
+     "fuente": "Kombat Kodes del arcade (Sega Retro confirma que la versión de 16 bits tiene Kombat Kodes); por confirmar en SNES",
+     "conf": false
+    },
+    {
+     "nombre": "El ganador pelea con Motaro",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "969-141",
+     "efecto": "El ganador del combate enfrenta a Motaro.",
+     "fuente": "Kombat Kodes del arcade (Sega Retro confirma que la versión de 16 bits tiene Kombat Kodes); por confirmar en SNES",
+     "conf": false
+    },
+    {
+     "nombre": "El ganador pelea con Noob Saibot",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "769-342",
+     "efecto": "El ganador del combate enfrenta a Noob Saibot.",
+     "fuente": "Kombat Kodes del arcade (Sega Retro confirma que la versión de 16 bits tiene Kombat Kodes); por confirmar en SNES",
+     "conf": false
+    }
+   ],
+   "secretos": [],
+   "genero": "Pelea",
+   "duracion": "Aprox. 30–45 minutos por torre (muy rejugable)",
+   "id": "game:ultimate-mortal-kombat-3-snes-1996",
+   "titulo": "Ultimate Mortal Kombat 3",
+   "consola": "SNES",
+   "anio": "1996",
+   "desarrolladora": "Avalanche Software (editado por Williams Entertainment)",
+   "rareza": "Poco común",
+   "precio": "Moderado",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Shao Kahn invadió la Tierra y se llevó casi todas las almas del planeta. Raiden reúne a los pocos guerreros que sobrevivieron para enfrentar a su ejército en torneos a muerte, con Sheeva y Motaro como subjefes y Shao Kahn como jefe final. Es una versión ampliada de Mortal Kombat 3: vuelven Scorpion, Kitana, Jade y Reptile, y se suman combos, Fatalities, Friendships, Babalities y Animalities. En esta versión hay 23 peleadores disponibles desde el inicio, más 2 jefes.",
+   "curiosidades": [
+    "Salió en octubre de 1996, el mismo mes que Mortal Kombat Trilogy, y por eso incluye las Brutalities, remates de 11 botones que venían de Trilogy.",
+    "Mileena, Ermac y el Sub-Zero clásico no son secretos: se pueden elegir desde el principio.",
+    "Para caber en un cartucho de 16 bits perdió las voces de los personajes, a Sheeva, las Animalities y los escenarios de MK3.",
+    "La revista EGM lo dejó segundo como Juego del Año de SNES según los lectores (1997)."
+   ],
+   "notaMundial": "Según PriceCharting, el cartucho suelto ronda los US$35, completo unos US$144 y nuevo cerca de US$700.",
+   "portada": "img/e644c2b9ce6c6277.jpg",
+   "contraportada": "img/6765da101cc37e8e.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797103495016,
+   "huella": "2673406476cd402f",
+   "trucos": [
+    {
+     "nombre": "El ganador pelea con Shao Kahn",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "033-564",
+     "efecto": "El ganador del combate enfrenta a Shao Kahn.",
+     "fuente": "Kombat Kodes del arcade (Sega Retro confirma que la versión de Mega Drive tiene Kombat Kodes); por confirmar en Genesis",
+     "conf": false
+    },
+    {
+     "nombre": "El ganador pelea con Motaro",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "969-141",
+     "efecto": "El ganador del combate enfrenta a Motaro.",
+     "fuente": "Kombat Kodes del arcade (Sega Retro confirma que la versión de Mega Drive tiene Kombat Kodes); por confirmar en Genesis",
+     "conf": false
+    },
+    {
+     "nombre": "El ganador pelea con Noob Saibot",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "769-342",
+     "efecto": "El ganador del combate enfrenta a Noob Saibot.",
+     "fuente": "Kombat Kodes del arcade (Sega Retro confirma que la versión de Mega Drive tiene Kombat Kodes); por confirmar en Genesis",
+     "conf": false
+    }
+   ],
+   "secretos": [],
+   "genero": "Pelea",
+   "duracion": "Aprox. 30–45 minutos por torre (muy rejugable)",
+   "id": "game:ultimate-mortal-kombat-3-genesis-1996",
+   "titulo": "Ultimate Mortal Kombat 3",
+   "consola": "Sega Genesis",
+   "anio": "1996",
+   "desarrolladora": "Avalanche Software (editado por Williams Entertainment)",
+   "rareza": "Poco común",
+   "precio": "Moderado",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Shao Kahn invadió la Tierra y se llevó casi todas las almas del planeta. Raiden reúne a los pocos guerreros que sobrevivieron para enfrentar a su ejército en torneos a muerte, con Sheeva y Motaro como subjefes y Shao Kahn como jefe final. Es una versión ampliada de Mortal Kombat 3: vuelven Scorpion, Kitana, Jade y Reptile, y se suman combos, Fatalities, Friendships, Babalities y Animalities. En esta versión hay 23 peleadores disponibles desde el inicio, más 2 jefes.",
+   "curiosidades": [
+    "Salió en octubre de 1996, el mismo mes que Mortal Kombat Trilogy, e incluye las Brutalities de ese juego.",
+    "Se eliminaron todas las Animalities excepto la de Kabal.",
+    "En el código quedan restos de Sheeva, Motaro y Shao Kahn como personajes elegibles. Al activarlos, el juego se cuelga.",
+    "Tiene un menú de trucos con Sound Test, combates de resistencia y una 'Supreme Demonstration' donde la CPU muestra casi todas las Fatalities.",
+    "La revista EGM lo dejó segundo como Juego del Año de Genesis según los lectores (1997)."
+   ],
+   "notaMundial": "Según PriceCharting, el cartucho suelto ronda los US$29, completo unos US$79 y nuevo cerca de US$469.",
+   "portada": "img/96a0505e0645b38a.jpg",
+   "contraportada": "img/2b8993a7ccb1ae44.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797103495016,
+   "huella": "d1327eae2ed9b56e",
+   "trucos": [
+    {
+     "nombre": "Jugar con Mileena",
+     "donde": "Pantalla Ultimate Kombat Kode (aparece al no continuar tras perder)",
+     "seq": "2 2 2 6 4 – 2 2 2 6 4",
+     "efecto": "Desbloquea a Mileena como personaje jugable.",
+     "fuente": "Ultimate Kombat Kodes del arcade (Sega Retro confirma que la versión de Saturn tiene Kombat Kodes); por confirmar en Saturn",
+     "conf": false
+    },
+    {
+     "nombre": "Jugar con Ermac",
+     "donde": "Pantalla Ultimate Kombat Kode",
+     "seq": "1 2 3 4 4 – 4 4 3 2 1",
+     "efecto": "Desbloquea a Ermac como personaje jugable.",
+     "fuente": "Ultimate Kombat Kodes del arcade (Sega Retro confirma que la versión de Saturn tiene Kombat Kodes); por confirmar en Saturn",
+     "conf": false
+    },
+    {
+     "nombre": "Jugar con Sub-Zero clásico",
+     "donde": "Pantalla Ultimate Kombat Kode",
+     "seq": "8 1 8 3 5 – 8 1 8 3 5",
+     "efecto": "Desbloquea al Sub-Zero clásico (con máscara).",
+     "fuente": "Ultimate Kombat Kodes del arcade (Sega Retro confirma que la versión de Saturn tiene Kombat Kodes); por confirmar en Saturn",
+     "conf": false
+    }
+   ],
+   "secretos": [],
+   "genero": "Pelea",
+   "duracion": "Aprox. 30–45 minutos por torre (muy rejugable)",
+   "id": "game:ultimate-mortal-kombat-3-saturn-1996",
+   "titulo": "Ultimate Mortal Kombat 3",
+   "consola": "Sega Saturn",
+   "anio": "1996",
+   "desarrolladora": "Eurocom (editado por Williams Entertainment)",
+   "rareza": "Poco común",
+   "precio": "Moderado",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Shao Kahn invadió la Tierra y se llevó casi todas las almas del planeta. Raiden reúne a los pocos guerreros que sobrevivieron para enfrentar a su ejército en torneos a muerte, con Sheeva y Motaro como subjefes y Shao Kahn como jefe final. Es una versión ampliada de Mortal Kombat 3: vuelven Scorpion, Kitana, Jade y Reptile, y se suman combos, Fatalities, Friendships, Babalities y Animalities. En esta versión hay 19 peleadores disponibles desde el inicio, más 2 jefes, con Animalities y sonido de CD.",
+   "curiosidades": [
+    "Ninguna versión casera era idéntica al arcade, pero la de Saturn fue la que más se acercó.",
+    "Sony compró la exclusividad de Mortal Kombat 3 para consolas de 32 bits. Sega respondió comprando la exclusiva de Ultimate Mortal Kombat 3.",
+    "Por dentro está basada en el Mortal Kombat 3 de PlayStation. Por eso Noob Saibot sigue siendo una silueta negra de Kano, como en MK3.",
+    "La revista EGM lo nombró Juego del Mes en junio de 1996."
+   ],
+   "notaMundial": "Según PriceCharting, el disco suelto ronda los US$30, completo unos US$70 y nuevo cerca de US$100.",
+   "portada": "img/9da46ae0549d6b2e.jpg",
+   "contraportada": "img/2c6852e786e7d25d.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797103495016,
+   "huella": "2eeb566e00b7c5ae",
+   "trucos": [],
+   "secretos": [],
+   "genero": "Pelea",
+   "duracion": "Aprox. 30–45 minutos por torre (muy rejugable)",
+   "id": "game:mortal-kombat-advance-gba-2001",
+   "titulo": "Mortal Kombat Advance",
+   "consola": "Game Boy Advance",
+   "anio": "2001",
+   "desarrolladora": "Virtucraft (editado por Midway)",
+   "rareza": "Común",
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Shao Kahn invadió la Tierra y se llevó casi todas las almas del planeta. Raiden reúne a los pocos guerreros que sobrevivieron para enfrentar a su ejército en torneos a muerte, con Sheeva y Motaro como subjefes y Shao Kahn como jefe final. Es una versión ampliada de Mortal Kombat 3: vuelven Scorpion, Kitana, Jade y Reptile, y se suman combos, Fatalities, Friendships, Babalities y Animalities. Es la versión portátil de Ultimate Mortal Kombat 3, con más de 20 personajes y modos 1 contra 1 y 2 contra 2 por cable Link.",
+   "curiosidades": [
+    "Lo hizo Virtucraft, un estudio independiente de Lancashire (Inglaterra) especializado en Game Boy Color y Game Boy Advance.",
+    "Según Giant Bomb, se desarrolló en solo tres meses.",
+    "Antes del anuncio, Ed Boon preguntó en su sitio web qué personajes y qué Mortal Kombat querían los fans en Game Boy Advance.",
+    "GameSpot lo nombró el peor juego de Game Boy Advance de 2002, y GamesRadar+ lo puso en su lista de los peores juegos de la historia.",
+    "En 2025 se volvió a publicar en la compilación Mortal Kombat: Legacy Kollection."
+   ],
+   "notaMundial": "Es uno de los Mortal Kombat peor recibidos: tiene 33/100 en Metacritic, con 14 de 16 reseñas negativas. Las críticas apuntan a la inteligencia artificial injusta, los controles poco precisos y los errores. Game Informer resumió que se ve como GBA pero se juega como Game Boy Color.",
+   "portada": "img/fc04ce97d1b96810.jpg",
+   "contraportada": "img/00a6dc84f32d480d.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797103495016,
+   "huella": "01ac1c8d15671825",
+   "trucos": [
+    {
+     "nombre": "Jugar con Mileena",
+     "donde": "Pantalla Ultimate Kombat Kode (aparece al no continuar tras perder)",
+     "seq": "2 2 2 6 4 – 2 2 2 6 4",
+     "efecto": "Desbloquea a Mileena como personaje jugable.",
+     "fuente": "Almar's Guides y CheatCC",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Ermac",
+     "donde": "Pantalla Ultimate Kombat Kode",
+     "seq": "1 2 3 4 4 – 4 4 3 2 1",
+     "efecto": "Desbloquea a Ermac como personaje jugable.",
+     "fuente": "Almar's Guides y CheatCC",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Sub-Zero clásico",
+     "donde": "Pantalla Ultimate Kombat Kode",
+     "seq": "8 1 8 3 5 – 8 1 8 3 5",
+     "efecto": "Desbloquea al Sub-Zero clásico (con máscara).",
+     "fuente": "Almar's Guides y CheatCC",
+     "conf": true
+    },
+    {
+     "nombre": "El ganador pelea con Motaro",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "969-141",
+     "efecto": "El ganador del combate enfrenta a Motaro.",
+     "fuente": "Almar's Guides",
+     "conf": true
+    },
+    {
+     "nombre": "El ganador pelea con Shao Kahn",
+     "donde": "Pantalla VS en modo 2 jugadores (Kombat Kode)",
+     "seq": "033-564",
+     "efecto": "El ganador del combate enfrenta a Shao Kahn.",
+     "fuente": "Almar's Guides",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "genero": "Pelea",
+   "duracion": "Aprox. 30–45 minutos por torre (muy rejugable)",
+   "id": "game:ultimate-mortal-kombat-ds-2007",
+   "titulo": "Ultimate Mortal Kombat",
+   "consola": "Nintendo DS",
+   "anio": "2007",
+   "desarrolladora": "Other Ocean Interactive (editado por Midway)",
+   "rareza": "Común",
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Shao Kahn invadió la Tierra y se llevó casi todas las almas del planeta. Raiden reúne a los pocos guerreros que sobrevivieron para enfrentar a su ejército en torneos a muerte, con Sheeva y Motaro como subjefes y Shao Kahn como jefe final. Es una versión ampliada de Mortal Kombat 3: vuelven Scorpion, Kitana, Jade y Reptile, y se suman combos, Fatalities, Friendships, Babalities y Animalities. Esta versión recrea fielmente Ultimate Mortal Kombat 3, con más de 20 personajes y más de 15 escenarios. Además incluye Puzzle Kombat, el juego de bloques al estilo Super Puzzle Fighter que debutó en Mortal Kombat: Deception.",
+   "curiosidades": [
+    "Salió en Norteamérica el 12 de noviembre de 2007 y en Europa el 7 de diciembre de 2007.",
+    "Tenía combates en línea con la Nintendo Wi-Fi Connection, con ranking y registro de victorias. Ese servicio ya no existe.",
+    "Con Descarga DS se puede pelear contra un amigo que no tenga el juego.",
+    "Lo hizo Other Ocean Interactive (antes Backbone Charlottetown), que también hizo la versión de Xbox Live Arcade de Castlevania: Symphony of the Night."
+   ],
+   "notaMundial": "Tiene 73/100 en Metacritic. GamesRadar dijo que era incluso mejor que el arcade y la mejor versión disponible; la Official Nintendo Magazine UK le dio 83. Nintendo World Report le dio 7 y criticó la inteligencia artificial injusta.",
+   "portada": "img/3e6a9c74838cffdc.jpg",
+   "contraportada": "img/95d6d9e0166a2dee.jpg"
   }
  ]
 }
