@@ -1,5 +1,5 @@
 {
- "version": 1796860192283,
+ "version": 1797033964436,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -24639,6 +24639,55 @@
      "efecto": "Permite elegir el nivel donde empezar.",
      "fuente": "Cyberly",
      "conf": false
+    }
+   ],
+   "secretos": []
+  },
+  {
+   "id": "game:super-punch-out-snes-1994",
+   "titulo": "Super Punch-Out!!",
+   "consola": "SNES",
+   "anio": "1994",
+   "genero": "Deportes / Boxeo",
+   "desarrolladora": "Nintendo IRD (R&D3), producido por Genyo Takeda",
+   "nota": 0,
+   "duracion": "Aprox. 2–4 horas para pasar los cuatro circuitos",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Moderado",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Little Mac, el boxeador del jugador, quiere ser campeón de la Asociación de Boxeo de Video de Nintendo. Para eso pelea contra 16 rivales repartidos en los circuitos Menor, Mayor y Mundial, y al final llega al Circuito Especial. La cámara se ubica detrás de él, que aparece semitransparente para que veas al rival. Puede tirar golpes con la izquierda y la derecha, golpes al cuerpo y a la cara, esquivar y cubrirse. Si llena la barra de poder, desata golpes especiales. Vuelven caras conocidas, como Bald Bull, Piston Hurricane, Mr. Sandman, Bear Hugger y Super Macho Man, junto a personajes nuevos como Gabby Jay, Masked Muscle, Nick Bruiser y su hermano Rick.",
+   "curiosidades": [
+    "Es el cuarto juego de la saga Punch-Out!!. Toma el nombre del arcade Super Punch-Out!! de 1984, pero no es una conversión directa.",
+    "En la portada aparecen, de izquierda a derecha, Mr. Sandman, Bald Bull y Super Macho Man, los tres primeros campeones del juego.",
+    "La memoria con batería guarda los mejores tiempos de nocaut de hasta ocho jugadores.",
+    "En Japón no se vendió en cartucho normal en 1994: salió en 1998 para descargarlo con el servicio Nintendo Power.",
+    "Lo desarrolló el mismo equipo de Nintendo IRD que hizo StarTropics II, y ambos juegos se hicieron al mismo tiempo.",
+    "En 2022, casi 28 años después, la cuenta Unlisted Cheats descubrió un modo secreto de 2 jugadores en el que el segundo controla al rival."
+   ],
+   "notaMundial": "GamePro le dio una reseña entusiasta por sus controles, su animación y su sonido. Famitsu le puso 26/40 y GameRankings lo promedia en 84%. Según PriceCharting, el cartucho suelto ronda los US$29, completo unos US$90 y nuevo cerca de US$288.",
+   "halloween": false,
+   "portada": "img/93deb0a21131d5c6.jpg",
+   "contraportada": "img/b6fcca7457b2ff64.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1797033964436,
+   "huella": "e46e53f322d01239",
+   "trucos": [
+    {
+     "nombre": "Combate libre (Free Match)",
+     "donde": "Pantalla de título",
+     "seq": "Mantener Y + R en el control 2 y presionar A o Start en el control 1",
+     "efecto": "Desbloquea un modo para elegir directamente contra qué boxeador pelear.",
+     "fuente": "Unlisted Cheats (2022), Time Extension, Nintendo Life y GameSpot",
+     "conf": true
+    },
+    {
+     "nombre": "Modo secreto de 2 jugadores",
+     "donde": "Pantalla de información del rival (dentro del combate libre)",
+     "seq": "Mantener B + Y en el control 2 y presionar A o Start en el control 1",
+     "efecto": "El jugador 2 controla al rival de Little Mac con su propio set de golpes.",
+     "fuente": "Unlisted Cheats (2022), Time Extension, Nintendo Life y GameSpot",
+     "conf": true
     }
    ],
    "secretos": []
