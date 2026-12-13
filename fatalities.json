@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "juegos": {
   "game:mortal-kombat-arcade-1992": {
    "carpeta": "img/fatality/mk1-arcade/",
@@ -1500,6 +1500,95 @@
      ],
      "dato": "Funciona en los 3 escenarios (Subway, Bell Tower y The Pit 3) con el mismo comando, que cambia según el luchador. Siempre pegado al rival: Cyrax RN BL RN · Jax ↓ → ↓ LP · Kabal BL BL HK · Kano ↑ ↑ ← LK · Kung Lao ↓ ↓ → → LK · Liu Kang RN BL BL LK · Nightwolf RN RN BL · Sektor RN RN RN ↓ · Shang Tsung ↑ ↑ ← LP · Sheeva ↓ → ↓ → LP · Sindel ↓ ↓ ↓ LP · Smoke → → ↓ LK · Sonya → → ↓ HP · Stryker → ↑ ↑ HK · Sub-Zero ← ↓ → → HK. En el GIF lo hace Kabal.",
      "escenario": true
+    }
+   ]
+  },
+  "game:mortal-kombat-game-gear-1993": {
+   "carpeta": "img/fatality/mk1-gamegear/",
+   "intro": "La versión de Game Gear, hecha por Probe Software: 6 luchadores (Kano no está) y Fatalities censuradas, salvo que actives el código de sangre. Compara la versión con sangre y la censurada, y califica.",
+   "botones": "Controles de Game Gear: 1 = Golpe · 2 = Patada · START = Bloqueo. Código de sangre: en la pantalla Code of Honor presiona 2, 1, 2, ↓, ↑. Las flechas asumen que miras hacia la derecha.",
+   "lista": [
+    {
+     "id": "johnny-cage",
+     "personaje": "Johnny Cage",
+     "nombre": "Uppercut decapitador",
+     "seq": "→ → → 1",
+     "distancia": "Pegado al rival",
+     "descripcion": "Con sangre, Cage le arranca la cabeza al rival de un uppercut. Sin el código, solo le da una patada de sombra que lo bota.",
+     "fuente": "MKKomplete (lista de Game Gear) · código de sangre según Sega Retro",
+     "fatality": [
+      "img/fatality/mk1-gamegear/johnny-cage-sangre.webp",
+      "img/fatality/mk1-gamegear/johnny-cage-censurado.webp"
+     ],
+     "dato": "Izquierda: con el código de sangre. Derecha: versión censurada (sin el código). En Game Boy Johnny Cage no aparece; en Game Gear sí."
+    },
+    {
+     "id": "liu-kang",
+     "personaje": "Liu Kang",
+     "nombre": "Patada mariposa y uppercut",
+     "seq": "\"Mantén START\" → ↓ ← ↑ \"Suelta START\" →",
+     "distancia": "Desde cualquier distancia",
+     "descripcion": "Liu Kang da una voltereta con patada y remata con un uppercut. Es la misma Fatality con o sin sangre.",
+     "fuente": "MKKomplete (lista de Game Gear) · código de sangre según Sega Retro",
+     "fatality": [
+      "img/fatality/mk1-gamegear/liu-kang-sangre.webp",
+      "img/fatality/mk1-gamegear/liu-kang-censurado.webp"
+     ],
+     "dato": "Izquierda: con el código de sangre. Derecha: versión censurada (sin el código)."
+    },
+    {
+     "id": "raiden",
+     "personaje": "Raiden",
+     "nombre": "Electrocución",
+     "seq": "→ ← ← ← 1",
+     "distancia": "Pegado al rival",
+     "descripcion": "Raiden electrocuta al rival con sus manos. Con sangre la descarga termina en decapitación; sin el código, el rival solo cae al suelo.",
+     "fuente": "MKKomplete (lista de Game Gear) · código de sangre según Sega Retro",
+     "fatality": [
+      "img/fatality/mk1-gamegear/raiden-sangre.webp",
+      "img/fatality/mk1-gamegear/raiden-censurado.webp"
+     ],
+     "dato": "Izquierda: con el código de sangre. Derecha: versión censurada (sin el código)."
+    },
+    {
+     "id": "scorpion",
+     "personaje": "Scorpion",
+     "nombre": "Toasty!",
+     "seq": "\"Mantén START\" ↑ ↑",
+     "distancia": "A distancia de barrida",
+     "descripcion": "Se quita la máscara, revela su calavera y quema al rival con fuego hasta dejarlo en esqueleto.",
+     "fuente": "MKKomplete (lista de Game Gear) · código de sangre según Sega Retro",
+     "fatality": [
+      "img/fatality/mk1-gamegear/scorpion-sangre.webp"
+     ],
+     "dato": "El GIF es con el código de sangre."
+    },
+    {
+     "id": "sonya",
+     "personaje": "Sonya",
+     "nombre": "Beso de fuego",
+     "seq": "→ → ← ← START",
+     "distancia": "Desde cualquier distancia",
+     "descripcion": "Le lanza un beso de fuego al rival, que arde hasta quedar hecho cenizas.",
+     "fuente": "MKKomplete (lista de Game Gear) · código de sangre según Sega Retro",
+     "fatality": [
+      "img/fatality/mk1-gamegear/sonya.webp"
+     ],
+     "dato": "Es la misma Fatality con o sin el código de sangre."
+    },
+    {
+     "id": "sub-zero",
+     "personaje": "Sub-Zero",
+     "nombre": "Arranca la columna",
+     "seq": "→ ↓ → 1",
+     "distancia": "A distancia de barrida",
+     "descripcion": "Con sangre, Sub-Zero le arranca la cabeza al rival con la columna incluida. Sin el código, lo remata con un súper uppercut.",
+     "fuente": "MKKomplete (lista de Game Gear) · código de sangre según Sega Retro",
+     "fatality": [
+      "img/fatality/mk1-gamegear/sub-zero-sangre.webp",
+      "img/fatality/mk1-gamegear/sub-zero-censurado.webp"
+     ],
+     "dato": "Izquierda: con el código de sangre. Derecha: versión censurada (sin el código)."
     }
    ]
   }
