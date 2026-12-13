@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "juegos": {
   "game:mortal-kombat-arcade-1992": {
    "carpeta": "img/fatality/mk1-arcade/",
@@ -1090,6 +1090,266 @@
      "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
      "fatality": [
       "img/fatality/mk3-arcade/kung-lao-fr.gif"
+     ],
+     "tipo": "friendship",
+     "dato": "Friendship: no presiones BL (bloqueo) en el último round."
+    },
+    {
+     "id": "nightwolf-f1",
+     "personaje": "Nightwolf",
+     "nombre": "Rayo del cielo",
+     "seq": "\"Mantén BL\" ↑ ↑ ← → \"Suelta BL\" BL",
+     "distancia": "Pegado al rival",
+     "descripcion": "Levanta los brazos y un rayo de luz cae desde el cielo sobre el rival y lo desintegra.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/nightwolf-f1.gif"
+     ]
+    },
+    {
+     "id": "nightwolf-f2",
+     "personaje": "Nightwolf",
+     "nombre": "Hacha eléctrica",
+     "seq": "← ← ↓ HP",
+     "distancia": "A media pantalla",
+     "descripcion": "Carga su hacha con un rayo y lanza una descarga que electrocuta al rival hasta hacerlo explotar.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/nightwolf-f2.gif"
+     ]
+    },
+    {
+     "id": "nightwolf-an",
+     "personaje": "Nightwolf",
+     "nombre": "Lobo",
+     "seq": "→ → ↓ ↓",
+     "distancia": "Pegado al rival",
+     "descripcion": "Se transforma en lobo y despedaza al rival.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/nightwolf-an.gif"
+     ],
+     "tipo": "animality",
+     "dato": "Animality: primero haz Mercy en el 3er round (mantén RN, ↓ ↓ ↓, suelta RN, justo fuera de la distancia de barrida). El rival recupera un poco de energía; vuelve a ganarle y, cuando aparezca FINISH HIM, haz la Animality."
+    },
+    {
+     "id": "nightwolf-fr",
+     "personaje": "Nightwolf",
+     "nombre": "Transformación",
+     "seq": "RN RN RN ↓",
+     "distancia": "De media pantalla a pantalla completa",
+     "descripcion": "Nightwolf se transforma en Raiden, que no aparece en MK3, junto a una máquina arcade de Mortal Kombat 3.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/nightwolf-fr.gif"
+     ],
+     "tipo": "friendship",
+     "dato": "Friendship: no presiones BL (bloqueo) en el último round."
+    },
+    {
+     "id": "sektor-f1",
+     "personaje": "Sektor",
+     "nombre": "Trituradora",
+     "seq": "LP RN RN BL",
+     "distancia": "A distancia de barrida",
+     "descripcion": "De su pecho sale una prensa metálica que aplasta al rival.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sektor-f1.gif"
+     ]
+    },
+    {
+     "id": "sektor-f2",
+     "personaje": "Sektor",
+     "nombre": "Lanzallamas",
+     "seq": "→ → → ← BL",
+     "distancia": "A media pantalla",
+     "descripcion": "Saca un lanzallamas y quema al rival hasta dejarlo en huesos.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sektor-f2.gif"
+     ]
+    },
+    {
+     "id": "sektor-an",
+     "personaje": "Sektor",
+     "nombre": "Murciélago",
+     "seq": "→ → ↓ ↑",
+     "distancia": "Pegado al rival",
+     "descripcion": "Se transforma en murciélago y le arranca la cabeza al rival.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sektor-an.gif"
+     ],
+     "tipo": "animality",
+     "dato": "Animality: primero haz Mercy en el 3er round (mantén RN, ↓ ↓ ↓, suelta RN, justo fuera de la distancia de barrida). El rival recupera un poco de energía; vuelve a ganarle y, cuando aparezca FINISH HIM, haz la Animality."
+    },
+    {
+     "id": "sektor-fr",
+     "personaje": "Sektor",
+     "nombre": "Martillo de feria",
+     "seq": "RN RN RN RN ↓",
+     "distancia": "De media pantalla a pantalla completa",
+     "descripcion": "Sektor golpea con un martillo el juego de fuerza de las ferias y hace subir la pesa.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sektor-fr.gif"
+     ],
+     "tipo": "friendship",
+     "dato": "Friendship: no presiones BL (bloqueo) en el último round."
+    },
+    {
+     "id": "shang-tsung-f1",
+     "personaje": "Shang Tsung",
+     "nombre": "Cama de clavos",
+     "seq": "\"Mantén LP\" ↓ → → ↓ \"Suelta LP\"",
+     "distancia": "Pegado al rival",
+     "descripcion": "Hace aparecer una cama de clavos del suelo y estrella al rival contra ella.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/shang-tsung-f1.gif"
+     ]
+    },
+    {
+     "id": "shang-tsung-f2",
+     "personaje": "Shang Tsung",
+     "nombre": "Robo del alma",
+     "seq": "\"Mantén LP\" RN BL RN BL \"Suelta LP\"",
+     "distancia": "Pegado al rival",
+     "descripcion": "Le arranca el alma al rival, que se derrite hasta quedar en un charco.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/shang-tsung-f2.gif"
+     ]
+    },
+    {
+     "id": "shang-tsung-an",
+     "personaje": "Shang Tsung",
+     "nombre": "Cobra",
+     "seq": "\"Mantén HP\" RN RN RN \"Suelta HP\"",
+     "distancia": "A distancia de barrida",
+     "descripcion": "Se transforma en una cobra gigante y se traga al rival.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/shang-tsung-an.gif"
+     ],
+     "tipo": "animality",
+     "dato": "Animality: primero haz Mercy en el 3er round (mantén RN, ↓ ↓ ↓, suelta RN, justo fuera de la distancia de barrida). El rival recupera un poco de energía; vuelve a ganarle y, cuando aparezca FINISH HIM, haz la Animality."
+    },
+    {
+     "id": "shang-tsung-fr",
+     "personaje": "Shang Tsung",
+     "nombre": "Joust",
+     "seq": "LK RN RN ↓",
+     "distancia": "Desde cualquier distancia",
+     "descripcion": "Shang Tsung se transforma en el caballero montado en avestruz del clásico arcade Joust.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/shang-tsung-fr.gif"
+     ],
+     "tipo": "friendship",
+     "dato": "Friendship: no presiones BL (bloqueo) en el último round."
+    },
+    {
+     "id": "sheeva-f1",
+     "personaje": "Sheeva",
+     "nombre": "Martillazo",
+     "seq": "→ ↓ ↓ → LP",
+     "distancia": "Pegado al rival",
+     "descripcion": "Golpea al rival en la cabeza una y otra vez hasta hundirlo en el suelo como un clavo.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sheeva-f1.gif"
+     ]
+    },
+    {
+     "id": "sheeva-f2",
+     "personaje": "Sheeva",
+     "nombre": "Arranca la piel",
+     "seq": "\"Mantén HK\" ← → → \"Suelta HK\"",
+     "distancia": "Pegado al rival",
+     "descripcion": "Le arranca la piel al rival de un tirón y lo deja en carne viva.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sheeva-f2.gif"
+     ]
+    },
+    {
+     "id": "sheeva-an",
+     "personaje": "Sheeva",
+     "nombre": "Escorpión",
+     "seq": "RN BL BL BL BL",
+     "distancia": "Pegado al rival",
+     "descripcion": "Se transforma en un escorpión gigante, atrapa al rival con sus tenazas y lo parte en dos.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sheeva-an.gif"
+     ],
+     "tipo": "animality",
+     "dato": "Animality: primero haz Mercy en el 3er round (mantén RN, ↓ ↓ ↓, suelta RN, justo fuera de la distancia de barrida). El rival recupera un poco de energía; vuelve a ganarle y, cuando aparezca FINISH HIM, haz la Animality."
+    },
+    {
+     "id": "sheeva-fr",
+     "personaje": "Sheeva",
+     "nombre": "Platos giratorios",
+     "seq": "→ → ↓ → HP",
+     "distancia": "Desde cualquier distancia",
+     "descripcion": "Sheeva hace girar platos sobre varillas con sus cuatro brazos, como en un circo.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sheeva-fr.gif"
+     ],
+     "tipo": "friendship",
+     "dato": "Friendship: no presiones BL (bloqueo) en el último round."
+    },
+    {
+     "id": "sindel-f1",
+     "personaje": "Sindel",
+     "nombre": "Remolino de pelo",
+     "seq": "RN RN BL RN BL",
+     "distancia": "A distancia de barrida",
+     "descripcion": "Envuelve al rival con su pelo y lo hace girar hasta despedazarlo.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sindel-f1.gif"
+     ]
+    },
+    {
+     "id": "sindel-f2",
+     "personaje": "Sindel",
+     "nombre": "Grito mortal",
+     "seq": "RN BL BL BL + RN",
+     "distancia": "Pegado al rival",
+     "descripcion": "Lanza un grito tan potente que le arranca la piel al rival.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sindel-f2.gif"
+     ]
+    },
+    {
+     "id": "sindel-an",
+     "personaje": "Sindel",
+     "nombre": "Abeja",
+     "seq": "→ → ↑ + HP",
+     "distancia": "A distancia de barrida",
+     "descripcion": "Se transforma en una abeja gigante que pica al rival.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sindel-an.gif"
+     ],
+     "tipo": "animality",
+     "dato": "Animality: primero haz Mercy en el 3er round (mantén RN, ↓ ↓ ↓, suelta RN, justo fuera de la distancia de barrida). El rival recupera un poco de energía; vuelve a ganarle y, cuando aparezca FINISH HIM, haz la Animality."
+    },
+    {
+     "id": "sindel-fr",
+     "personaje": "Sindel",
+     "nombre": "Fútbol americano",
+     "seq": "RN RN RN RN RN ↑",
+     "distancia": "Desde cualquier distancia",
+     "descripcion": "Sindel patea una pelota de fútbol americano y celebra.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sindel-fr.gif"
      ],
      "tipo": "friendship",
      "dato": "Friendship: no presiones BL (bloqueo) en el último round."
