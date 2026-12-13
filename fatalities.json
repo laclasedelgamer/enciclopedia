@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "juegos": {
   "game:mortal-kombat-arcade-1992": {
    "carpeta": "img/fatality/mk1-arcade/",
@@ -831,7 +831,7 @@
   },
   "game:mortal-kombat-3-arcade-1995": {
    "carpeta": "img/fatality/mk3-arcade/",
-   "intro": "Mortal Kombat 3: cada luchador tiene 2 Fatalities, un Friendship y la gran novedad del juego, las Animalities, en que el luchador se transforma en animal para rematar al rival. Califica todos.",
+   "intro": "Mortal Kombat 3: cada luchador tiene 2 Fatalities, un Friendship y la gran novedad del juego, las Animalities, en que el luchador se transforma en animal para rematar al rival. Además hay 3 Fatalities de escenario. Califica todos.",
    "botones": "HP = Golpe alto · LP = Golpe bajo · HK = Patada alta · LK = Patada baja · BL = Bloqueo · RN = Correr. Las flechas asumen que miras hacia la derecha.",
    "lista": [
     {
@@ -1353,6 +1353,153 @@
      ],
      "tipo": "friendship",
      "dato": "Friendship: no presiones BL (bloqueo) en el último round."
+    },
+    {
+     "id": "sonya-f1",
+     "personaje": "Sonya",
+     "nombre": "Beso de fuego",
+     "seq": "← → ↓ ↓ RN",
+     "distancia": "Desde cualquier distancia",
+     "descripcion": "Le lanza un beso de fuego al rival, que arde hasta quedar en cenizas.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sonya-f1.gif"
+     ]
+    },
+    {
+     "id": "sonya-f2",
+     "personaje": "Sonya",
+     "nombre": "Anillos púrpura",
+     "seq": "\"Mantén BL + RN\" ↑ ↑ ← ↓",
+     "distancia": "De media pantalla a pantalla completa",
+     "descripcion": "Lanza anillos de energía púrpura que encierran al rival y lo aplastan hasta hacerlo pedazos.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sonya-f2.webp"
+     ],
+     "dato": "Este GIF es de una versión casera, no del arcade; la animación es la misma."
+    },
+    {
+     "id": "sonya-an",
+     "personaje": "Sonya",
+     "nombre": "Halcón",
+     "seq": "\"Mantén LP\" ← → ↓ → \"Suelta LP\"",
+     "distancia": "Pegado al rival",
+     "descripcion": "Se transforma en halcón, toma al rival con sus garras y lo despedaza en el aire.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sonya-an.gif"
+     ],
+     "tipo": "animality",
+     "dato": "Animality: primero haz Mercy en el 3er round (mantén RN, ↓ ↓ ↓, suelta RN, justo fuera de la distancia de barrida). El rival recupera un poco de energía; vuelve a ganarle y, cuando aparezca FINISH HIM, haz la Animality."
+    },
+    {
+     "id": "sonya-fr",
+     "personaje": "Sonya",
+     "nombre": "Baile de brazos",
+     "seq": "← → ← ↓ + RN",
+     "distancia": "Desde cualquier distancia",
+     "descripcion": "Sonya se pone a mover los brazos al ritmo de la música.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/sonya-fr.gif"
+     ],
+     "tipo": "friendship",
+     "dato": "Friendship: no presiones BL (bloqueo) en el último round."
+    },
+    {
+     "id": "stryker-f1",
+     "personaje": "Stryker",
+     "nombre": "Explosivos",
+     "seq": "↓ → ↓ → BL",
+     "distancia": "Pegado al rival",
+     "descripcion": "Le pone una bomba al rival, se aleja tapándose los oídos y el rival explota.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/stryker-f1.gif"
+     ]
+    },
+    {
+     "id": "stryker-f2",
+     "personaje": "Stryker",
+     "nombre": "Táser",
+     "seq": "→ → → LK",
+     "distancia": "A pantalla completa",
+     "descripcion": "Le dispara un táser que electrocuta al rival hasta hacerlo explotar.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/stryker-f2.gif"
+     ]
+    },
+    {
+     "id": "stryker-an",
+     "personaje": "Stryker",
+     "nombre": "T-Rex",
+     "seq": "RN RN RN BL",
+     "distancia": "A distancia de barrida",
+     "descripcion": "Se transforma en un tiranosaurio y se come al rival.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/stryker-an.gif"
+     ],
+     "tipo": "animality",
+     "dato": "Animality: primero haz Mercy en el 3er round (mantén RN, ↓ ↓ ↓, suelta RN, justo fuera de la distancia de barrida). El rival recupera un poco de energía; vuelve a ganarle y, cuando aparezca FINISH HIM, haz la Animality."
+    },
+    {
+     "id": "stryker-fr",
+     "personaje": "Stryker",
+     "nombre": "Guardia de cruce",
+     "seq": "LP RN RN LP",
+     "distancia": "Desde cualquier distancia",
+     "descripcion": "Stryker hace de inspector de tránsito y deja pasar a los demás luchadores corriendo por la pantalla.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/stryker-fr.gif"
+     ],
+     "tipo": "friendship",
+     "dato": "Friendship: no presiones BL (bloqueo) en el último round."
+    },
+    {
+     "id": "stage-subway",
+     "personaje": "The Subway (El Metro)",
+     "nombre": "Arrollado por el tren",
+     "seq": "RN RN BL",
+     "distancia": "Pegado al rival",
+     "descripcion": "Un uppercut lanza al rival a las vías y pasa el tren por encima.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/stage-subway.gif"
+     ],
+     "dato": "Funciona en los 3 escenarios (Subway, Bell Tower y The Pit 3) con el mismo comando, que cambia según el luchador. Siempre pegado al rival: Cyrax RN BL RN · Jax ↓ → ↓ LP · Kabal BL BL HK · Kano ↑ ↑ ← LK · Kung Lao ↓ ↓ → → LK · Liu Kang RN BL BL LK · Nightwolf RN RN BL · Sektor RN RN RN ↓ · Shang Tsung ↑ ↑ ← LP · Sheeva ↓ → ↓ → LP · Sindel ↓ ↓ ↓ LP · Smoke → → ↓ LK · Sonya → → ↓ HP · Stryker → ↑ ↑ HK · Sub-Zero ← ↓ → → HK. En el GIF lo hace Nightwolf.",
+     "escenario": true
+    },
+    {
+     "id": "stage-bell-tower",
+     "personaje": "Bell Tower (El Campanario)",
+     "nombre": "Caída desde la torre",
+     "seq": "RN RN BL",
+     "distancia": "Pegado al rival",
+     "descripcion": "Un uppercut lanza al rival desde lo alto de la torre y cae sobre una reja de pinchos.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/stage-bell-tower.gif"
+     ],
+     "dato": "Funciona en los 3 escenarios (Subway, Bell Tower y The Pit 3) con el mismo comando, que cambia según el luchador. Siempre pegado al rival: Cyrax RN BL RN · Jax ↓ → ↓ LP · Kabal BL BL HK · Kano ↑ ↑ ← LK · Kung Lao ↓ ↓ → → LK · Liu Kang RN BL BL LK · Nightwolf RN RN BL · Sektor RN RN RN ↓ · Shang Tsung ↑ ↑ ← LP · Sheeva ↓ → ↓ → LP · Sindel ↓ ↓ ↓ LP · Smoke → → ↓ LK · Sonya → → ↓ HP · Stryker → ↑ ↑ HK · Sub-Zero ← ↓ → → HK. En el GIF lo hace Nightwolf.",
+     "escenario": true
+    },
+    {
+     "id": "stage-pit-3",
+     "personaje": "The Pit 3 (El Puente)",
+     "nombre": "Caída a los pinchos",
+     "seq": "BL BL HK",
+     "distancia": "Pegado al rival",
+     "descripcion": "Un uppercut lanza al rival desde el puente y cae sobre los pinchos del fondo.",
+     "fuente": "MKKomplete (MK3 arcade) · nombres según StrategyWiki",
+     "fatality": [
+      "img/fatality/mk3-arcade/stage-pit-3.gif"
+     ],
+     "dato": "Funciona en los 3 escenarios (Subway, Bell Tower y The Pit 3) con el mismo comando, que cambia según el luchador. Siempre pegado al rival: Cyrax RN BL RN · Jax ↓ → ↓ LP · Kabal BL BL HK · Kano ↑ ↑ ← LK · Kung Lao ↓ ↓ → → LK · Liu Kang RN BL BL LK · Nightwolf RN RN BL · Sektor RN RN RN ↓ · Shang Tsung ↑ ↑ ← LP · Sheeva ↓ → ↓ → LP · Sindel ↓ ↓ ↓ LP · Smoke → → ↓ LK · Sonya → → ↓ HP · Stryker → ↑ ↑ HK · Sub-Zero ← ↓ → → HK. En el GIF lo hace Kabal.",
+     "escenario": true
     }
    ]
   }
