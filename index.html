@@ -261,6 +261,7 @@ h2.sec{margin:0 0 10px;font-family:var(--f-pixel);font-size:11px;color:var(--gol
 .fatlist{display:grid;gap:10px}
 .trick.fat .tag{background:var(--red);color:#fff}
 .trick.fat.fr .tag{background:#2f9e48;color:#fff}
+.trick.fat.an .tag{background:#d9731a;color:#fff}
 .trick.fat .tn small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
 .fbadge{flex:0 0 auto;font-size:12px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
 .fsub{font-family:var(--f-pixel);font-size:8px;letter-spacing:.06em;color:var(--gold);margin-top:4px}
@@ -892,8 +893,8 @@ function fatImgs(f,x,tipo){
 function fatHtml(g){
   var f=fatOf(g);if(!f)return '';
   var cards=f.lista.map(function(x){var k=fatKey(g,x);
-    return '<details class="trick fat'+(x.tipo==='friendship'?' fr':'')+'" data-fk="'+esc(k)+'"><summary><h3><span class="tag">'+(x.tipo==='friendship'?'FRIENDSHIP':x.escenario?'ESCENARIO':'FATALITY')+'</span><span class="tn">'+esc(x.personaje)+'<small>'+esc(x.nombre||'')+'</small></span></h3><span class="fbadge" data-fbadge></span><span class="chev" aria-hidden="true">▾</span></summary><div class="tbody">'+
-      '<span class="fsub">'+(x.tipo==='friendship'?'🤝 EL FRIENDSHIP':'☠ EL FATALITY')+'</span>'+fatImgs(f,x,'fatality')+
+    return '<details class="trick fat'+(x.tipo==='friendship'?' fr':x.tipo==='animality'?' an':'')+'" data-fk="'+esc(k)+'"><summary><h3><span class="tag">'+(x.tipo==='friendship'?'FRIENDSHIP':x.tipo==='animality'?'ANIMALITY':x.escenario?'ESCENARIO':'FATALITY')+'</span><span class="tn">'+esc(x.personaje)+'<small>'+esc(x.nombre||'')+'</small></span></h3><span class="fbadge" data-fbadge></span><span class="chev" aria-hidden="true">▾</span></summary><div class="tbody">'+
+      '<span class="fsub">'+(x.tipo==='friendship'?'🤝 EL FRIENDSHIP':x.tipo==='animality'?'🐾 LA ANIMALITY':'☠ EL FATALITY')+'</span>'+fatImgs(f,x,'fatality')+
       '<span class="fsub">🕹 CÓMO SE HACE</span>'+
       (x.distancia?'<span class="where">📍 '+esc(x.distancia)+'</span>':'')+seqHtml(x.seq,g.consola)+
       fatImgs(f,x,'comando')+
@@ -905,7 +906,7 @@ function fatHtml(g){
     '</div></details>'}).join('');
   return '<section class="fatsec" id="fatBox"><h2 class="sec">☠ FATALITY</h2>'+
     (f.intro?'<p class="fat-intro">'+esc(f.intro)+'</p>':'')+
-    '<p class="fat-intro">Toca un luchador para ver cómo se hace y califica su Fatality de <b>1 (pésimo)</b> a <b>7 (excelente)</b> en 4 parámetros. Tu nota se suma a la de la comunidad.'+(f.lista.some(function(x){return x.tipo==='friendship'})?' En los <b>Friendships</b>, Brutalidad se cambia por <b>Humor</b>.':'')+'</p>'+
+    '<p class="fat-intro">Toca un luchador para ver cómo se hace y califica su Fatality de <b>1 (pésimo)</b> a <b>7 (excelente)</b> en 4 parámetros. Tu nota se suma a la de la comunidad.'+(f.lista.some(function(x){return x.tipo==='friendship'})?' En los <b>Friendships</b>, Brutalidad se cambia por <b>Humor</b>.':'')+(f.lista.some(function(x){return x.tipo==='animality'})?' Las <b>Animalities</b> se califican con los mismos 4 parámetros que las Fatalities.':'')+'</p>'+
     (f.botones?'<div class="fat-keys">🎮 '+esc(f.botones)+'</div>':'')+
     '<div class="fat-top" id="fatTop" hidden></div><div class="fatlist">'+cards+'</div></section>';
 }
