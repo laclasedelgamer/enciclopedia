@@ -1,5 +1,5 @@
 {
- "version": 1797464584679,
+ "version": 1797558403623,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -25295,6 +25295,253 @@
    "contraportada": "img/7692423d8a220e00.jpg",
    "manual": "https://segaretro.org/File:Xenon_2_(Virgin)_SMS_EU_Manual.pdf",
    "manualFuente": "Sega Retro (inglés)"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797558403623,
+   "huella": "a82a7a854d39e333",
+   "trucos": [
+    {
+     "nombre": "Abrir todas las puertas",
+     "donde": "Pantalla de contraseña",
+     "seq": "HPKKEITH",
+     "efecto": "Abre todas las puertas del juego.",
+     "fuente": "Sega Retro",
+     "conf": false
+    },
+    {
+     "nombre": "Contraseña TRACY",
+     "donde": "Pantalla de contraseña",
+     "seq": "TRACY",
+     "efecto": "Mensaje oculto. Según Sega Retro también abre todas las puertas. Probablemente es un guiño a Tracey Ullman, en cuyo programa nacieron Los Simpson.",
+     "fuente": "Sega Retro",
+     "conf": false
+    }
+   ],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:krustys-fun-house-master-system-1993",
+   "titulo": "Krusty's Fun House",
+   "consola": "Sega Master System",
+   "anio": "1993",
+   "genero": "Puzzle / Plataformas",
+   "desarrolladora": "Audiogenic Software (editado por Flying Edge, sello de Acclaim)",
+   "duracion": "Aprox. 2–3 horas (tiene contraseñas)",
+   "rareza": "Poco común",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "La casa de la diversión de Krusty el Payaso, de Los Simpson, se llenó de ratas. Krusty debe guiar a las ratas moradas, que caminan solas, moviendo y poniendo bloques para llevarlas hasta las trampas. Ahí Bart, Homero y otros personajes de la serie manejan las máquinas que acaban con ellas. En el camino Krusty se defiende con pasteles de crema.",
+   "curiosidades": [
+    "Funciona como Lemmings: las ratas caminan solas y tú les armas el camino.",
+    "Audiogenic estaba haciendo un juego propio muy parecido. Se lo ofreció a Acclaim, que le puso la licencia de Los Simpson.",
+    "En Sega salió con el sello Flying Edge de Acclaim. En SNES y Mega Drive se llama Krusty's Super Fun House.",
+    "Los niveles son más grandes de lo necesario porque esconden objetos y 'bloques mágicos' que llevan a niveles secretos.",
+    "La caja dice © 1992, pero en Europa salió en mayo de 1993.",
+    "Fue uno de los primeros juegos de Los Simpson (1992). Por eso Krusty aparece como un payaso feliz, sin el lado oscuro que tuvo después en la serie."
+   ],
+   "notaMundial": "Sega Retro promedia la versión de Master System en 80 sobre 14 reseñas.",
+   "portada": "img/a1bb4f44201a0952.jpg",
+   "contraportada": "img/da1be3184e34c071.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797558403623,
+   "huella": "737ee9d2cf19f76d",
+   "trucos": [],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:yogi-bears-gold-rush-game-boy-1994",
+   "titulo": "Yogi Bear's Gold Rush",
+   "consola": "Game Boy",
+   "anio": "1994",
+   "genero": "Plataformas",
+   "desarrolladora": "Twilight (editado por GameTek)",
+   "duracion": "Aprox. 1–2 horas para terminarlo",
+   "rareza": "Poco común",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "El malvado Jake se robó todo el dinero del Parque Jellystone y, si no aparece, el parque cerrará. El Oso Yogui debe recorrer seis zonas del parque (un bosque encantado, una cueva subterránea, un barco pirata, calles de la ciudad y un pueblo del Viejo Oeste), encontrar las 12 cajas fuertes secretas y derrotar a Jake. Dentro de cada caja fuerte hay que juntar 25 monedas para conseguir un lingote de oro.",
+   "curiosidades": [
+    "Lo hizo el estudio británico Twilight.",
+    "En Europa se llamó Yogi Bear in Yogi Bear's Goldrush.",
+    "Se preparó una versión para Game Gear, pero nunca salió a la venta.",
+    "Salió casi al mismo tiempo que Adventures of Yogi Bear de SNES, que es otro juego distinto."
+   ],
+   "notaMundial": "Electronic Gaming Monthly lo dividió: sus cuatro críticos le dieron entre 3 y 8 de 10, con un promedio de 5,5. Power Unlimited le dio 75%. AllGame le puso 2,5/5 y lo consideró un plataformas estándar muy inspirado en Super Mario Bros.",
+   "portada": "img/be0e3f149a0e47d0.jpg",
+   "contraportada": "img/a1807362f0788936.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797558403623,
+   "huella": "6790f23be123e3e3",
+   "trucos": [
+    {
+     "nombre": "Todo (armas, munición, llaves, vida y armadura)",
+     "donde": "Con el juego en pausa (control de 6 botones)",
+     "seq": "Mantén A + C + MODE + ↑",
+     "efecto": "Vida y armadura al máximo, las tres tarjetas y todas las armas con munición completa.",
+     "fuente": "Sega Retro y DoomWiki",
+     "conf": true
+    },
+    {
+     "nombre": "Modo Dios",
+     "donde": "Con el juego en pausa (control de 6 botones)",
+     "seq": "Mantén X + Z + MODE + ↑",
+     "efecto": "Te vuelves invencible.",
+     "fuente": "Sega Retro y DoomWiki",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:doom-32x-1994",
+   "titulo": "Doom",
+   "consola": "Sega 32X",
+   "anio": "1994",
+   "genero": "Disparos en primera persona (FPS)",
+   "desarrolladora": "Sega of America, con ayuda de id Software (John Carmack)",
+   "duracion": "Aprox. 2–3 horas para terminarlo",
+   "rareza": "Común",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Demonios de otra dimensión invaden una base espacial en las lunas de Marte. Eres un marine solitario que debe abrirse paso a balazos por pasillos y salas, buscando tarjetas de color para abrir puertas, con escopeta, motosierra y lanzacohetes.",
+   "curiosidades": [
+    "Salió el 21 de noviembre de 1994, como juego de lanzamiento del 32X.",
+    "John Carmack, de id Software, ayudó en persona a Sega a sacar adelante la conversión.",
+    "Fue la primera versión de Doom para consola en llegar a las tiendas, incluso antes que la de Atari Jaguar.",
+    "Para llegar a tiempo se recortó todo el tercer episodio y varios niveles. Es la versión de consola con menos niveles de su época, y no tiene al Cyberdemon ni a la Spider Mastermind.",
+    "No tiene multijugador, no se juega a pantalla completa y los monstruos solo tienen sprites de frente.",
+    "Si usas trucos o el selector de niveles, al terminar el nivel 15 no ves el final verdadero: aparece una falsa pantalla de DOS.",
+    "Su música, hecha con el chip de sonido de la Genesis, es famosa por sonar muy mal."
+   ],
+   "notaMundial": "Suele considerarse la peor versión de consola de Doom de los 90, por apurada e incompleta. Sega-16 recuerda que salió un mes después de la versión de Jaguar, que es muy superior.",
+   "portada": "img/c87f2e26dd47a0f3.jpg",
+   "contraportada": "img/c0a668e7d4954498.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797558403623,
+   "huella": "50d76b750abd65e6",
+   "trucos": [],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:skeleton-krew-genesis-1995",
+   "titulo": "Skeleton Krew",
+   "consola": "Sega Genesis",
+   "anio": "1995",
+   "genero": "Run 'n gun isométrico",
+   "desarrolladora": "Core Design (distribuido por Front Street Publishing en EE.UU.)",
+   "duracion": "Aprox. 1–2 horas para terminarlo",
+   "rareza": "Raro",
+   "disponibilidad": "Difícil de conseguir",
+   "historia": "Año 2062. El villano Moribund Kadaver toma una planta de criogenia cerca de Monstro City y crea monstruos. Los tres mercenarios de la Skeleton Krew (Spine, Joint y Rib) deben perseguirlo por cuatro planetas infestados en una vista isométrica, para uno o dos jugadores, con contraseñas para continuar.",
+   "curiosidades": [
+    "Lo hizo Core Design, el estudio británico que después crearía Tomb Raider.",
+    "Tiene tres niveles de dificultad y se puede jugar de a dos en cooperativo.",
+    "La música, de Nathan McCree, es electrónica oscura y experimental. McCree después compuso la música de Tomb Raider.",
+    "También salió en Amiga y Amiga CD32. Se anunció una versión para Sega CD que nunca salió.",
+    "Es un hijo de la época 'oscura y ruda' de los cómics de los 90, con nombres como Moribund Kadaver."
+   ],
+   "notaMundial": "Sega Retro lo promedia en 77 sobre 31 reseñas. Sega Pro le dio 91, Mega y Mean Machines Sega 83, y Game Informer 58. Hoy el cartucho americano se vende caro: en eBay hay copias sobre los US$100.",
+   "portada": "img/ef1be42ee0b98c04.jpg",
+   "contraportada": "img/6a456f7fe1f88876.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797558403623,
+   "huella": "44b6ff7fb588e3b9",
+   "trucos": [
+    {
+     "nombre": "Blue Sphere (minijuego secreto)",
+     "donde": "Conecta el Sonic original (u otro juego de Genesis) en la ranura Lock-On",
+     "seq": "En la pantalla 'No Way!': A + B + C al mismo tiempo",
+     "efecto": "Con el Sonic original se abre el juego completo Blue Sphere. Con otros cartuchos sale una sola etapa al azar.",
+     "fuente": "Wikipedia, Giant Bomb y Sonic Retro",
+     "conf": true
+    },
+    {
+     "nombre": "Knuckles en Sonic 2",
+     "donde": "Conecta Sonic 2 en la ranura Lock-On",
+     "seq": "Enciende la consola",
+     "efecto": "Juegas Sonic 2 completo con Knuckles y sus habilidades.",
+     "fuente": "Wikipedia y Sonic Retro",
+     "conf": true
+    },
+    {
+     "nombre": "Sonic 3 & Knuckles",
+     "donde": "Conecta Sonic 3 en la ranura Lock-On",
+     "seq": "Enciende la consola",
+     "efecto": "Ambos juegos se unen en uno solo, con guardado de partida y nuevas opciones de personajes.",
+     "fuente": "Wikipedia y Sonic Retro",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:sonic-knuckles-genesis-1994",
+   "titulo": "Sonic & Knuckles",
+   "consola": "Sega Genesis",
+   "anio": "1994",
+   "genero": "Plataformas",
+   "desarrolladora": "Sega Technical Institute",
+   "duracion": "Aprox. 2–3 horas para terminarlo",
+   "rareza": "Común",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Es la continuación directa de Sonic 3, en Angel Island. Juegas con Sonic, que quiere impedir que el Dr. Robotnik vuelva a lanzar su arma orbital, el Death Egg, o con Knuckles, que puede planear y trepar paredes y se enfrenta al EggRobo, un robot de Robotnik. Al final, ambos unen fuerzas contra Robotnik.",
+   "curiosidades": [
+    "Sonic 3 y Sonic & Knuckles iban a ser un solo juego. Se dividió por falta de tiempo y por lo caro que salía el cartucho.",
+    "Su cartucho tiene la 'tecnología Lock-On': una tapa arriba donde se conecta otro cartucho.",
+    "Conectado a Sonic 3 se forma Sonic 3 & Knuckles, el juego completo, con guardado de partida y la opción de jugar todo con Knuckles o con Tails.",
+    "Conectado a Sonic 2 se puede jugar Sonic 2 con Knuckles.",
+    "Conectado al Sonic original (o a casi cualquier juego de Genesis anterior) aparece la pantalla 'No Way!' y el minijuego secreto Blue Sphere.",
+    "Salió el 18 de octubre de 1994, ocho meses después de Sonic 3."
+   ],
+   "notaMundial": "Recibió críticas positivas. La prensa destacó lo rejugable que es y la tecnología Lock-On, aunque se parece mucho a Sonic 3.",
+   "portada": "img/0359ff1f0c9a5ea2.jpg",
+   "contraportada": "img/a9f510411db1f59a.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797558403623,
+   "huella": "164a0d4cce64681c",
+   "trucos": [],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:dirt-trax-fx-snes-1995",
+   "titulo": "Dirt Trax FX",
+   "consola": "SNES",
+   "anio": "1995",
+   "genero": "Carreras (motocross 3D)",
+   "desarrolladora": "Sculptured Software (editado por Acclaim)",
+   "duracion": "Aprox. 3–5 horas para completar los campeonatos",
+   "rareza": "Poco común",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Motocross en 3D con 22 pistas llenas de saltos dobles y triples, 'whoops' y mesetas. Tiene un modo Entrenamiento para practicar en barro y hielo, y un modo Tag para dos jugadores en pantalla dividida.",
+   "curiosidades": [
+    "Usa el chip Super FX (GSU-1) dentro del cartucho para mostrar gráficos 3D con polígonos, como Star Fox y Stunt Race FX.",
+    "Es uno de los pocos juegos 3D de SNES que permite dos jugadores al mismo tiempo, aunque con bajones de velocidad.",
+    "Lo criticaron por su animación algo lenta comparada con juegos de carreras 2D como Super Mario Kart.",
+    "En 2018 la empresa canadiense Liquid Media Group compró sus derechos, junto con otros juegos de Acclaim."
+   ],
+   "notaMundial": "En general la crítica lo recibió bien. Video Games (Alemania) le dio 78%, Fun Generation 8/10 y VideoGames 7/10.",
+   "portada": "img/235ae58ef5e72748.jpg",
+   "contraportada": "img/507395db0a92d6f6.jpg"
   }
  ]
 }
