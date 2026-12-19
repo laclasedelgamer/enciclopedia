@@ -1,5 +1,5 @@
 {
- "version": 1797558403623,
+ "version": 1797695536498,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -25542,6 +25542,250 @@
    "notaMundial": "En general la crítica lo recibió bien. Video Games (Alemania) le dio 78%, Fun Generation 8/10 y VideoGames 7/10.",
    "portada": "img/235ae58ef5e72748.jpg",
    "contraportada": "img/507395db0a92d6f6.jpg"
+  },
+  {
+   "genero": "Pelea",
+   "nota": 0,
+   "duracion": "Aprox. 30–60 minutos por torneo",
+   "dificultad": "",
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797695536498,
+   "huella": "7185aa5bd5ff64f9",
+   "secretos": [],
+   "historia": "El emperador Shao Kahn hace su último intento por conquistar la Tierra. Esta versión reúne en un solo juego a casi todos los luchadores y escenarios de Mortal Kombat 1, Mortal Kombat II, Mortal Kombat 3 y Ultimate Mortal Kombat 3. Trae Fatalities, Friendships, Babalities, Animalities, Brutalities y 7 Stage Fatalities.",
+   "id": "game:mortal-kombat-trilogy-n64-1996",
+   "titulo": "Mortal Kombat Trilogy",
+   "consola": "N64",
+   "anio": "1996",
+   "desarrolladora": "Williams Entertainment / Midway",
+   "rareza": "Común",
+   "disponibilidad": "Fácil de conseguir",
+   "curiosidades": [
+    "Es la segunda y última actualización de Mortal Kombat 3, después de Ultimate Mortal Kombat 3.",
+    "Fue el primer Mortal Kombat que salió solo para consolas, sin versión arcade.",
+    "Estrenó la barra Aggressor: se llena mientras peleas y, al completarse, tu luchador se vuelve más rápido y fuerte por un rato.",
+    "Por primera vez en la saga se puede jugar con los jefes, Goro, Kintaro, Motaro y Shao Kahn.",
+    "Todos los personajes tienen Brutality, incluso los clásicos que no estaban en Mortal Kombat 3.",
+    "Fue el último Mortal Kombat 2D con gráficos digitalizados. El siguiente, Mortal Kombat 4 (1997), ya fue en 3D.",
+    "Salió en Norteamérica el 11 de noviembre de 1996.",
+    "Tiene 26 personajes disponibles desde el inicio más 4 ocultos.",
+    "Es la única versión con Khameleon, una ninja mujer de color gris que cambia de técnicas. En PlayStation y Saturn está Chameleon, un ninja hombre.",
+    "No tiene los escenarios Kahn's Arena (de MKII) ni The Bank (de MK3), pero sí The Hidden Portal y Noob's Dorfen, que faltan en PlayStation y Saturn.",
+    "Por ser cartucho, casi no tiene tiempos de carga, aunque la música y el sonido son de menor calidad que en las versiones en CD.",
+    "Permite torneos de hasta 8 jugadores, que se turnan de a dos."
+   ],
+   "notaMundial": "GameSpot le criticó los gráficos y el sonido frente a la versión de PlayStation. MobyGames promedia el juego en 72% considerando todas las versiones.",
+   "portada": "img/a3d2b68d63a61284.jpg",
+   "contraportada": "img/14f3ddd39470ba14.jpg",
+   "trucos": [
+    {
+     "nombre": "Jugar con Khameleon",
+     "donde": "Pantalla de la historia (modo demostración)",
+     "seq": "C-Derecha, C-Arriba, A, B, C-Abajo, C-Arriba, C-Derecha",
+     "efecto": "Shao Kahn dice 'Khameleon' y ella aparece en la selección de personajes.",
+     "fuente": "GameRevolution, CheatCC y The Realm of Mortal Kombat",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Shao Kahn",
+     "donde": "Elige un luchador y pelea en The Rooftop, Pit III o Kahn's Cave",
+     "seq": "Antes de que empiece el round, mantén ↓ + HP + LP",
+     "efecto": "Tu personaje se transforma en Shao Kahn durante esa pelea.",
+     "fuente": "CheatCC y la guía de UMBC",
+     "conf": true
+    },
+    {
+     "nombre": "Pelear contra Shao Kahn",
+     "donde": "Pantalla de Kombat Kode antes de una pelea de 2 jugadores",
+     "seq": "969-141",
+     "efecto": "El ganador pelea contra Shao Kahn.",
+     "fuente": "SuperCheats",
+     "conf": false
+    },
+    {
+     "nombre": "Pelear contra Motaro",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "033-564",
+     "efecto": "El ganador pelea contra Motaro.",
+     "fuente": "SuperCheats",
+     "conf": false
+    },
+    {
+     "nombre": "Randper Kombat",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "444-444",
+     "efecto": "Los personajes cambian al azar durante la pelea.",
+     "fuente": "SuperCheats",
+     "conf": false
+    },
+    {
+     "nombre": "Psycho Kombat",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "985-125",
+     "efecto": "Activa el modo Psycho Kombat.",
+     "fuente": "SuperCheats",
+     "conf": false
+    }
+   ]
+  },
+  {
+   "genero": "Pelea",
+   "nota": 0,
+   "duracion": "Aprox. 30–60 minutos por torneo",
+   "dificultad": "",
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797695536498,
+   "huella": "818f68b8cfd46aba",
+   "secretos": [],
+   "historia": "El emperador Shao Kahn hace su último intento por conquistar la Tierra. Esta versión reúne en un solo juego a casi todos los luchadores y escenarios de Mortal Kombat 1, Mortal Kombat II, Mortal Kombat 3 y Ultimate Mortal Kombat 3. Trae Fatalities, Friendships, Babalities, Animalities, Brutalities y 7 Stage Fatalities.",
+   "id": "game:mortal-kombat-trilogy-playstation-1996",
+   "titulo": "Mortal Kombat Trilogy",
+   "consola": "PlayStation",
+   "anio": "1996",
+   "desarrolladora": "Avalanche Software (editado por Midway)",
+   "rareza": "Común",
+   "disponibilidad": "Fácil de conseguir",
+   "curiosidades": [
+    "Es la segunda y última actualización de Mortal Kombat 3, después de Ultimate Mortal Kombat 3.",
+    "Fue el primer Mortal Kombat que salió solo para consolas, sin versión arcade.",
+    "Estrenó la barra Aggressor: se llena mientras peleas y, al completarse, tu luchador se vuelve más rápido y fuerte por un rato.",
+    "Por primera vez en la saga se puede jugar con los jefes, Goro, Kintaro, Motaro y Shao Kahn.",
+    "Todos los personajes tienen Brutality, incluso los clásicos que no estaban en Mortal Kombat 3.",
+    "Fue el último Mortal Kombat 2D con gráficos digitalizados. El siguiente, Mortal Kombat 4 (1997), ya fue en 3D.",
+    "Salió en Norteamérica el 10 de octubre de 1996. Fue la primera versión en salir.",
+    "Tiene 32 personajes disponibles desde el inicio más 4 clásicos (Raiden, Jax, Kung Lao y Kano de MK1).",
+    "Trae a Chameleon, un ninja secreto que va cambiando entre los poderes de todos los ninjas.",
+    "No tiene los escenarios The Hidden Portal ni Noob's Dorfen de MK3.",
+    "Tuvo al menos tres revisiones. La última es la de Greatest Hits en EE.UU. y Platinum en Europa.",
+    "Al pasar la música a calidad CD, algunas canciones quedaron un poco más lentas y graves que las originales."
+   ],
+   "notaMundial": "Se considera la versión más completa en personajes de las de consola. Se le critican los tiempos de carga. MobyGames promedia el juego en 72% considerando todas las versiones.",
+   "portada": "img/f04b192b22202789.jpg",
+   "contraportada": "img/7bbad395342b00da.jpg",
+   "trucos": [
+    {
+     "nombre": "Créditos infinitos (Freeplay)",
+     "donde": "Pantalla de la historia",
+     "seq": "↓, ↓, ↑, ↑, →, →, ←, ←",
+     "efecto": "Se escucha un sonido y los créditos cambian a 'Freeplay'.",
+     "fuente": "CheatCC y Cheat Happens",
+     "conf": true
+    },
+    {
+     "nombre": "Versiones clásicas de MK1",
+     "donde": "Selección de personajes",
+     "seq": "Presiona SELECT sobre Rayden, Jax, Kung Lao o Kano",
+     "efecto": "Eliges la versión clásica de Mortal Kombat 1 de ese luchador.",
+     "fuente": "CheatCC",
+     "conf": false
+    },
+    {
+     "nombre": "Pelear contra Shao Kahn",
+     "donde": "Pantalla de Kombat Kode antes de una pelea de 2 jugadores",
+     "seq": "969-141",
+     "efecto": "El ganador pelea contra Shao Kahn.",
+     "fuente": "CheatCC, Cheat Happens y CheatCodes.com",
+     "conf": true
+    },
+    {
+     "nombre": "Pelear contra Motaro",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "033-564",
+     "efecto": "El ganador pelea contra Motaro.",
+     "fuente": "CheatCC, Cheat Happens y CheatCodes.com",
+     "conf": true
+    },
+    {
+     "nombre": "Randper Kombat",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "444-444",
+     "efecto": "Los personajes cambian al azar durante la pelea.",
+     "fuente": "CheatCC, Cheat Happens y CheatCodes.com",
+     "conf": true
+    },
+    {
+     "nombre": "Psycho Kombat",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "985-125",
+     "efecto": "Activa el modo Psycho Kombat.",
+     "fuente": "CheatCC, Cheat Happens y CheatCodes.com",
+     "conf": true
+    }
+   ]
+  },
+  {
+   "genero": "Pelea",
+   "nota": 0,
+   "duracion": "Aprox. 30–60 minutos por torneo",
+   "dificultad": "",
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797695536498,
+   "huella": "6b9c859bb6c3e9d6",
+   "secretos": [],
+   "historia": "El emperador Shao Kahn hace su último intento por conquistar la Tierra. Esta versión reúne en un solo juego a casi todos los luchadores y escenarios de Mortal Kombat 1, Mortal Kombat II, Mortal Kombat 3 y Ultimate Mortal Kombat 3. Trae Fatalities, Friendships, Babalities, Animalities, Brutalities y 7 Stage Fatalities.",
+   "id": "game:mortal-kombat-trilogy-saturn-1997",
+   "titulo": "Mortal Kombat Trilogy",
+   "consola": "Sega Saturn",
+   "anio": "1997",
+   "desarrolladora": "Point of View (editado por Midway)",
+   "rareza": "Poco común",
+   "disponibilidad": "Moderadamente difícil",
+   "curiosidades": [
+    "Es la segunda y última actualización de Mortal Kombat 3, después de Ultimate Mortal Kombat 3.",
+    "Fue el primer Mortal Kombat que salió solo para consolas, sin versión arcade.",
+    "Estrenó la barra Aggressor: se llena mientras peleas y, al completarse, tu luchador se vuelve más rápido y fuerte por un rato.",
+    "Por primera vez en la saga se puede jugar con los jefes, Goro, Kintaro, Motaro y Shao Kahn.",
+    "Todos los personajes tienen Brutality, incluso los clásicos que no estaban en Mortal Kombat 3.",
+    "Fue el último Mortal Kombat 2D con gráficos digitalizados. El siguiente, Mortal Kombat 4 (1997), ya fue en 3D.",
+    "Salió en Norteamérica el 8 de agosto de 1997, casi un año después que la de PlayStation.",
+    "Según GameSpot, es una conversión casi idéntica a la versión de PlayStation, con lo bueno y lo malo.",
+    "Tiene 32 personajes disponibles desde el inicio más 4 clásicos.",
+    "Igual que en PlayStation, no tiene los escenarios The Hidden Portal ni Noob's Dorfen.",
+    "Muchos jugadores la prefieren por el control de Saturn, que es mejor para juegos de pelea."
+   ],
+   "notaMundial": "GameFan le dio 71. GameSpot la consideró casi igual a la de PlayStation, pero llegó un año tarde.",
+   "portada": "img/3cfcd2fe8587b078.jpg",
+   "contraportada": "img/a1195613991b2bfe.jpg",
+   "trucos": [
+    {
+     "nombre": "Pelear contra Shao Kahn",
+     "donde": "Pantalla de Kombat Kode antes de una pelea de 2 jugadores",
+     "seq": "969-141",
+     "efecto": "El ganador pelea contra Shao Kahn.",
+     "fuente": "Códigos de la versión PlayStation (la de Saturn es casi idéntica). No verificados en Saturn",
+     "conf": false
+    },
+    {
+     "nombre": "Pelear contra Motaro",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "033-564",
+     "efecto": "El ganador pelea contra Motaro.",
+     "fuente": "Códigos de la versión PlayStation (la de Saturn es casi idéntica). No verificados en Saturn",
+     "conf": false
+    },
+    {
+     "nombre": "Randper Kombat",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "444-444",
+     "efecto": "Los personajes cambian al azar durante la pelea.",
+     "fuente": "Códigos de la versión PlayStation (la de Saturn es casi idéntica). No verificados en Saturn",
+     "conf": false
+    },
+    {
+     "nombre": "Psycho Kombat",
+     "donde": "Pantalla de Kombat Kode",
+     "seq": "985-125",
+     "efecto": "Activa el modo Psycho Kombat.",
+     "fuente": "Códigos de la versión PlayStation (la de Saturn es casi idéntica). No verificados en Saturn",
+     "conf": false
+    }
+   ]
   }
  ]
 }
