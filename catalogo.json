@@ -1,5 +1,5 @@
 {
- "version": 1797768698574,
+ "version": 1797798403647,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -26016,6 +26016,80 @@
    "notaMundial": "Hoy es muy cotizado por coleccionistas. En PriceCharting hay ventas recientes del cartucho suelto entre US$300 y US$350.",
    "portada": "img/1a38c70846fc2505.jpg",
    "contraportada": "img/6a4e47fa11572005.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797798403647,
+   "huella": "2e4d922d442ec7f8",
+   "trucos": [
+    {
+     "nombre": "Truco de la granada con pausa",
+     "donde": "Jefes de las áreas 2, 4, 6 y 7 (a pie)",
+     "seq": "Lanza una granada al jefe y, mientras explota y le hace daño, pon PAUSA. Espera unos 15–30 segundos y quita la pausa",
+     "efecto": "El jefe sigue recibiendo daño durante la pausa y, al volver al juego, está derrotado. Cuidado: el mismo truco te puede matar a ti.",
+     "fuente": "Wikipedia, StrategyWiki y TASVideos",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:blaster-master-nes-1988",
+   "titulo": "Blaster Master",
+   "consola": "NES",
+   "anio": "1988",
+   "genero": "Plataformas / Run and gun / Metroidvania",
+   "desarrolladora": "Sunsoft",
+   "duracion": "Aprox. 2–3 horas (no tiene contraseñas ni guardado)",
+   "rareza": "Común",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Jason persigue a su rana mascota, Fred, que toca unos desechos radiactivos, crece hasta un tamaño gigante y se escapa por un agujero. Jason la sigue bajo tierra, encuentra el tanque SOPHIA THE 3RD y debe enfrentar a las criaturas mutantes del malvado Plutonium Boss. Se juega en dos modos: con el tanque, en pantallas laterales, y a pie, en mazmorras con vista desde arriba.",
+   "curiosidades": [
+    "En Japón se llamó 'Chō Wakusei Senki MetaFight' y salió el 17 de junio de 1988, con una historia de ciencia ficción totalmente distinta. La historia de la rana se inventó para la versión americana.",
+    "En Norteamérica salió en noviembre de 1988. A Europa llegó recién el 25 de abril de 1991.",
+    "La música es de Naoki Kodaka.",
+    "Funciona como un 'Metroidvania': cada mejora del tanque, como trepar paredes o flotar, abre nuevas zonas.",
+    "Se convirtió en saga: Blaster Master 2, Blaster Master Boy, Enemy Below y la trilogía Blaster Master Zero de Inti Creates (2017–2021).",
+    "Peter Lerangis lo convirtió en novela para la colección 'Worlds of Power' de Scholastic.",
+    "Tiene fama de ser uno de los juegos más difíciles de NES, sobre todo porque no se puede guardar."
+   ],
+   "notaMundial": "Es considerado un clásico de la NES y uno de los mejores juegos de Sunsoft. Ha vuelto a salir en Wii, 3DS, Wii U y Nintendo Switch Online.",
+   "portada": "img/6f8fbcd1f0b429f1.jpg",
+   "contraportada": "img/7c9ceb17bc9a9a84.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1797798403647,
+   "huella": "668f32196fa19743",
+   "trucos": [],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:city-connection-nes-1988",
+   "titulo": "City Connection",
+   "consola": "NES",
+   "anio": "1988",
+   "genero": "Plataformas / Laberinto",
+   "desarrolladora": "Jaleco (conversión hecha por TOSE)",
+   "duracion": "Partidas cortas, estilo arcade sin final fijo",
+   "rareza": "Común",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Manejas un pequeño auto por carreteras de tres niveles que conectan ciudades del mundo, de Nueva York a Tokio, pasando por Londres o la India. Tienes que recorrer todos los tramos de la carretera para pintarlos y pasar a la siguiente ciudad, mientras te persigue la policía. Puedes aturdir a los patrulleros lanzándoles latas de aceite.",
+   "curiosidades": [
+    "Es la conversión del arcade de Jaleco de 1985. En Norteamérica el arcade se vendió como 'Cruisin''.",
+    "Fue el primer juego de Jaleco en Norteamérica para la NES, en mayo de 1988.",
+    "En el original japonés la protagonista es Clarice, una chica que maneja su 'Clarice Car' (un Honda City) y recorre el mundo buscando al hombre ideal. Es una de las primeras protagonistas mujeres de un juego de consola.",
+    "En la versión de NES fuera de Japón, a Clarice la reemplaza un conductor hombre sin nombre.",
+    "Su diseño se inspiró en juegos de laberinto como Pac-Man y Make Trax.",
+    "En Japón es un clásico. Cuando Jaleco cerró, la empresa que se quedó con sus juegos tomó el nombre 'City Connection'."
+   ],
+   "notaMundial": "En Japón es un clásico muy querido. En occidente fue menos valorado: Nintendo Life calificó la versión de NES como una conversión floja, con controles duros.",
+   "portada": "img/cb2cb263fbe782a7.jpg",
+   "contraportada": "img/aa13109cec792b26.jpg"
   }
  ]
 }
