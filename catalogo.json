@@ -1,5 +1,5 @@
 {
- "version": 1797798403647,
+ "version": 1797798793238,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -26090,6 +26090,38 @@
    "notaMundial": "En Japón es un clásico muy querido. En occidente fue menos valorado: Nintendo Life calificó la versión de NES como una conversión floja, con controles duros.",
    "portada": "img/cb2cb263fbe782a7.jpg",
    "contraportada": "img/aa13109cec792b26.jpg"
+  },
+  {
+   "id": "game:legend-playstation-1998",
+   "titulo": "Legend",
+   "consola": "PlayStation",
+   "anio": "1998",
+   "genero": "Beat 'em up medieval (3D)",
+   "desarrolladora": "Toka (editado por Funsoft)",
+   "nota": 0,
+   "duracion": "Aprox. 1–2 horas para terminarlo",
+   "dificultad": "",
+   "rareza": "Raro",
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "disponibilidad": "Difícil de conseguir",
+   "historia": "Morlock, el Ladrón de Almas, aliado del malvado hermano del Rey, ha secuestrado al Rey del Reino de Tokavia. Axel, Tara y Karo, los guardaespaldas del Rey, salen a rescatarlo para devolver la paz al reino. Se juega solo o de a dos, peleando con espadas y hachas contra soldados, gárgolas y hasta un dragón gigante.",
+   "curiosidades": [
+    "Es una nueva versión (remake) en 3D del Legend de SNES (1994).",
+    "Lo hizo Toka, el estudio francés que fundaron Carlo Perconti y Lyes Belaidouni, los mismos creadores del Legend original en Arcade Zone.",
+    "Aunque tiene gráficos 3D, se juega como un beat 'em up clásico de avance lateral, de izquierda a derecha, no en escenarios 3D abiertos como Fighting Force.",
+    "Salió solo en Europa (PAL), con el código SLES-00730. Nunca salió en Norteamérica ni en Japón.",
+    "Toka también hizo el juego de carreras Burning Road para PlayStation.",
+    "Hoy está disponible en el servicio Antstream Arcade."
+   ],
+   "notaMundial": "Pasó casi inadvertido en su época y hoy se considera una rareza poco conocida de PlayStation.",
+   "halloween": false,
+   "portada": "img/68545df0f4bf5500.jpg",
+   "contraportada": "img/e242e83b2c591d8a.jpg",
+   "youtubeUrl": "",
+   "actualizado": 1797798793238,
+   "huella": "d5b6d2ce23573c06",
+   "trucos": [],
+   "secretos": []
   }
  ]
 }
