@@ -1,5 +1,5 @@
 {
- "version": 1797891950227,
+ "version": 1798106923434,
  "juegos": [
   {
    "id": "game:bubsy-snes-1993",
@@ -26731,6 +26731,112 @@
    "notaMundial": "Sega Retro lo promedia en 68 sobre 7 reseñas. Consoles+ le dio 85%, aunque se quejó de las ralentizaciones. Según PriceCharting, vale alrededor de US$6.",
    "portada": "img/9b67e761215c8487.jpg",
    "contraportada": "img/b572d7e5ee72cde5.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": true,
+   "youtubeUrl": "",
+   "actualizado": 1798106923434,
+   "huella": "8a2f95710c25c685",
+   "trucos": [],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:alone-in-the-dark-the-new-nightmare-game-boy-color-2001",
+   "titulo": "Alone in the Dark: The New Nightmare",
+   "consola": "Game Boy Color",
+   "anio": "2001",
+   "genero": "Survival horror",
+   "desarrolladora": "Pocket Studios (editado por Infogrames)",
+   "duracion": "Aprox. 3–5 horas",
+   "rareza": "Poco común",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "El investigador de lo paranormal Edward Carnby llega a Shadow Island para vengar la muerte de su amigo Charles Fiske. Descubre que una fuerza oscura se apoderó de la isla y debe recuperar una antigua estatua que desató el mal, recorriendo una mansión llena de criaturas de la oscuridad.",
+   "curiosidades": [
+    "Es la versión de bolsillo del cuarto Alone in the Dark (2001), el primer 'reinicio' de la saga que inventó el survival horror.",
+    "La hizo el estudio británico Pocket Studios. La versión de consolas y PC fue obra de Darkworks.",
+    "Como la Game Boy Color no podía con el 3D, se reemplazó por fondos prerenderizados y sprites 2D, imitando las cámaras fijas del original.",
+    "Solo funciona en Game Boy Color, no en el Game Boy clásico.",
+    "Salió en Europa el 18 de mayo de 2001, junto a las versiones de consola, y en EE.UU. en junio de 2001.",
+    "El 8 de febrero de 2023 fue uno de los primeros juegos de Game Boy en Nintendo Switch Online."
+   ],
+   "notaMundial": "Se considera una proeza técnica para la Game Boy Color por sus gráficos, aunque el control es más limitado. Nintendo Life lo describió como una rareza que vale la pena jugar al menos una vez.",
+   "portada": "img/ee8269e4d709e3f5.jpg",
+   "contraportada": "img/a456ad089e57ed1f.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1798106923434,
+   "huella": "c784c12c39251f4b",
+   "trucos": [
+    {
+     "nombre": "Continuar (ABBA)",
+     "donde": "Pantalla de Game Over",
+     "seq": "A, B, B, A",
+     "efecto": "Continúas en el mismo punto en vez de empezar de nuevo.",
+     "fuente": "AtariAge, Take on the NES Library y Game Genie Codes",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "precio": "Precio no verificado (no encontré el valor actual en PriceCharting)",
+   "id": "game:ikari-warriors-nes-1987",
+   "titulo": "Ikari Warriors",
+   "consola": "NES",
+   "anio": "1987",
+   "genero": "Run and gun (vista desde arriba)",
+   "desarrolladora": "Micronics (editado por SNK)",
+   "duracion": "Aprox. 1–2 horas (muy difícil)",
+   "rareza": "Común",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Dos soldados, Paul y Vince (Ralf y Clark en Japón), tienen órdenes secretas de invadir una nación enemiga. Avanzan por la selva enfrentando oleadas de soldados, se suben a tanques y deben llegar a la base del general para rescatarlo. Se juega solo o de a dos al mismo tiempo.",
+   "curiosidades": [
+    "Es la versión del arcade de SNK de 1986, llamado simplemente 'Ikari' ('Furia') en Japón.",
+    "El arcade se hizo famoso por su joystick giratorio, que permitía caminar en una dirección y disparar en otra. En NES se perdió eso y el control es mucho más rígido.",
+    "La conversión la hizo Micronics, un estudio con fama de hacer ports flojos.",
+    "En Japón salió el 26 de noviembre de 1986. En EE.UU. llegó en mayo de 1987.",
+    "Ralf y Clark, los protagonistas, después aparecieron en The King of Fighters y en Metal Slug 6 y 7.",
+    "Tuvo dos secuelas en NES: Victory Road e Ikari III: The Rescue."
+   ],
+   "notaMundial": "Es considerado uno de los juegos más difíciles de NES. La crítica lo vio como un port inferior al arcade, sobre todo por el control.",
+   "portada": "img/faa083c31c741920.jpg",
+   "contraportada": "img/44430a108138fec4.jpg"
+  },
+  {
+   "nota": 0,
+   "dificultad": "",
+   "halloween": false,
+   "youtubeUrl": "",
+   "actualizado": 1798106923434,
+   "huella": "baa15f7eceaa3228",
+   "trucos": [],
+   "secretos": [],
+   "precio": "Caro",
+   "id": "game:contra-hard-corps-genesis-1994",
+   "titulo": "Contra: Hard Corps",
+   "consola": "Sega Genesis",
+   "anio": "1994",
+   "genero": "Run and gun",
+   "desarrolladora": "Konami",
+   "duracion": "Aprox. 40–60 minutos por recorrido (6 finales)",
+   "rareza": "Raro",
+   "disponibilidad": "Difícil de conseguir",
+   "historia": "Cinco años después de la guerra contra los alienígenas, un grupo de cyborgs causa estragos y se forma la fuerza especial Hard Corps. Eliges entre cuatro personajes: Ray, Sheena, Brad Fang (un hombre lobo cyborg) y Browny (un pequeño robot), cada uno con sus propias armas. En varios momentos debes elegir qué camino seguir, y eso cambia la historia y el final.",
+   "curiosidades": [
+    "Fue el primer Contra en una consola Sega.",
+    "En Europa y Australia se llamó 'Probotector', con robots en vez de humanos, igual que los Contra de NES allá.",
+    "Lo dirigió y escribió Nobuya Nakazato, figura clave de la saga.",
+    "Tiene 6 finales distintos, incluido un final secreto en tono de broma.",
+    "El nombre 'Hard Corps' es un juego de palabras con 'hardcore', por lo difícil que es.",
+    "La versión japonesa es más fácil: tiene barra de vida. En occidente mueres de un solo golpe.",
+    "Volvió en Contra Anniversary Collection (2019) y en la Sega Genesis Mini."
+   ],
+   "notaMundial": "Es considerado uno de los mejores juegos de acción de la Genesis. Next Generation lo calificó como 'el shooter lateral definitivo'. Hoy el cartucho es caro y buscado por coleccionistas.",
+   "portada": "img/2634db6fcb3fd320.jpg",
+   "contraportada": "img/36a8a203b596a193.jpg"
   }
  ]
 }
