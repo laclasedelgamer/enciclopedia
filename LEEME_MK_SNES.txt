@@ -1,0 +1,5 @@
+MORTAL KOMBAT (Super Nintendo) - caja 3D americana y japonesa
+
+1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia
+   (acepta combinar img y reemplazar portadas.json).
+2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.

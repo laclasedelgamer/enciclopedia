@@ -129,6 +129,20 @@
     "lomo": "img/cajas/mk-legacy-kollection-switch2-deluxe-lomo.jpg",
     "color": "#1c0208"
    }
+  },
+  "game:mortal-kombat-snes-1993": {
+   "americana": {
+    "portada": "img/cajas/mk1-snes-us.jpg",
+    "lomo": "img/cajas/mk1-snes-us-lomo.jpg",
+    "color": "#0d0c14"
+   },
+   "japon": {
+    "titulo": "Mortal Kombat: Shinken Kōrin Densetsu (モータルコンバット 神拳降臨伝説)",
+    "portada": "img/cajas/mk1-snes-jp.jpg",
+    "contraportada": "img/cajas/mk1-snes-jp-contra.jpg",
+    "lomo": "img/cajas/mk1-snes-jp-lomo.jpg",
+    "color": "#141a2c"
+   }
   }
  }
 }
