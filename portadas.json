@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "nota": "Cajas 3D por region. Archivo aparte: el panel no lo pisa. Cada juego usa su id de catalogo.json. La portada americana es la del catalogo.",
+ "juegos": {
+  "game:contra-iii-the-alien-wars-snes-1992": {
+   "americana": {
+    "lomo": "img/japon/contra-iii-snes-lomo-us.jpg",
+    "color": "#0b0b0b"
+   },
+   "japon": {
+    "titulo": "Contra Spirits (魂斗羅スピリッツ)",
+    "portada": "img/japon/contra-iii-snes-portada.jpg",
+    "contraportada": "img/japon/contra-iii-snes-contraportada.jpg",
+    "lomo": "img/japon/contra-iii-snes-lomo.jpg",
+    "color": "#5c1018"
+   }
+  }
+ }
+}

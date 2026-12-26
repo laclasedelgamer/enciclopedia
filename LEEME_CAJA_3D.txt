@@ -1,0 +1,8 @@
+﻿CAJA 3D CON PORTADA JAPONESA - prueba con Contra III (SNES)
+
+COMO SUBIR
+1. Descomprime el zip.
+2. Copia index.html, portadas.json y la carpeta img dentro de Documentos\GitHub\enciclopedia.
+   Si Windows pregunta, acepta combinar la carpeta img y reemplazar index.html. No borres tu carpeta img.
+3. En GitHub Desktop: Commit to main y luego Push origin.
+No hay que actualizar Firebase.
