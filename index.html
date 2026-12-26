@@ -358,10 +358,20 @@ function stars(n){var s='';for(var i=1;i<=7;i++){s+= n>=i?'★':(n>=i-.5?'⯪':'
 function toast(msg){var t=$('toast');t.textContent=msg;t.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(function(){t.hidden=true},2600)}
 
 /* ---------- carga del catálogo ---------- */
+/* Manuales extra (manuales.json): archivo aparte, el panel no lo pisa. Solo rellena los que faltan o los marcados "reemplaza". */
+var MAN_URL='manuales.json';
+function addManuals(data,m){
+  var x=m&&m.juegos;if(!x)return;
+  (Array.isArray(data)?data:(data.juegos||[])).forEach(function(g){
+    var e=x[g.id];if(e&&e.manual&&(!g.manual||e.reemplaza)){g.manual=e.manual;g.manualFuente=e.manualFuente||''}
+  });
+}
 function load(manual){
   $('refreshBtn').disabled=true;
+  var mans=fetch(MAN_URL+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   return fetch(CATALOG_URL+'?t='+Date.now(),{cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(function(data){return mans.then(function(m){addManuals(data,m);return data})})
     .then(function(data){apply(data);lsSet('cache',data);if(manual)toast('Catálogo al día: '+state.games.length+' juegos')})
     .catch(function(){
       var c=lsGet('cache',null);

@@ -1,0 +1,949 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-25",
+ "nota": "Manuales agregados aparte del panel. Se usan cuando el juego no trae manual en catalogo.json, o cuando dice reemplaza:true.",
+ "juegos": {
+  "game:ball-game-and-watch-1980": {
+   "manual": "https://archive.org/download/retrokit-manuals/gameandwatch/gameandwatch-original.zip/gnw_ball%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:donkey-kong-game-and-watch-1982": {
+   "manual": "https://archive.org/download/retrokit-manuals/gameandwatch/gameandwatch-original.zip/gnw_dkong%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:donkey-kong-jr-panorama-game-and-watch-1983": {
+   "manual": "https://archive.org/download/retrokit-manuals/gameandwatch/gameandwatch-original.zip/gnw_dkjrp%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:fire-game-and-watch-1980": {
+   "manual": "https://archive.org/download/retrokit-manuals/gameandwatch/gameandwatch-original.zip/gnw_fire%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:mario-bros-game-and-watch-1983": {
+   "manual": "https://archive.org/download/retrokit-manuals/gameandwatch/gameandwatch-original.zip/gnw_mario%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:octopus-game-and-watch-1981": {
+   "manual": "https://archive.org/download/retrokit-manuals/gameandwatch/gameandwatch-original.zip/gnw_octopus%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:popeye-game-and-watch-1981": {
+   "manual": "https://archive.org/download/retrokit-manuals/gameandwatch/gameandwatch-original.zip/gnw_popeye%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:zelda-game-and-watch-1989": {
+   "manual": "https://archive.org/download/retrokit-manuals/gameandwatch/gameandwatch-original.zip/gnw_zelda%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:goldeneye-tiger-lcd-1995": {
+   "manual": "https://www.manualslib.com/manual/65770/Tiger-Electronics-007-Golden-Eye.html",
+   "manualFuente": "ManualsLib (inglés)"
+  },
+  "game:altered-beast-tiger-lcd-1990": {
+   "manual": "https://www.manualslib.com/manual/65841/Tiger-Electronics-Altered-Beast-7-831.html",
+   "manualFuente": "ManualsLib (inglés)"
+  },
+  "game:batman-tiger-lcd-1989": {
+   "manual": "https://www.manualslib.com/manual/580505/Tiger-Electronics-Batman-7-799.html",
+   "manualFuente": "ManualsLib (inglés)"
+  },
+  "game:5-in-one-fun-pak-game-gear-1994": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/5%20in%20One%20FunPak%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:aerial-assault-game-gear-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Aerial%20Assault%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:alien-3-game-gear-1993": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Alien%203%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:alien-syndrome-game-gear-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Alien%20Syndrome%20%28en-gb%2Cde%2Ces%2Cfi%2Cfr%2Cit%2Cnl%2Csv%29.pdf",
+   "manualFuente": "Internet Archive (multilingüe, incluye español)"
+  },
+  "game:andre-agassi-tennis-game-gear-1993": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Andre%20Agassi%20Tennis%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:arcade-classics-game-gear-1996": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Arcade%20Classics%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:arch-rivals-game-gear-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Arch%20Rivals%20-%20The%20Arcade%20Game%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:arena-maze-of-death-game-gear-1995": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Arena%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:asterix-and-the-great-rescue-game-gear-1994": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Asterix%20and%20the%20Great%20Rescue%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:ax-battler-a-legend-of-golden-axe-game-gear-1991": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Ax%20Battler%20-%20A%20Legend%20of%20Golden%20Axe%20%28en-gb%2Cde%2Ces%2Cfi%2Cfr%2Cit%2Cnl%2Csv%29.pdf",
+   "manualFuente": "Internet Archive (multilingüe, incluye español)"
+  },
+  "game:ayrton-sennas-super-monaco-gp-ii-game-gear-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Ayrton%20Senna%27s%20Super%20Monaco%20GP%20II%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:baku-baku-game-gear-1996": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Baku%20Baku%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:batman-forever-game-gear-1995": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Batman%20Forever%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:batman-returns-game-gear-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Batman%20Returns%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:batter-up-game-gear-1991": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Batter%20Up%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:battleship-game-gear-1993": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Battleship%20-%20The%20Classic%20Naval%20Combat%20Game%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:battletoads-game-gear-1993": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Battletoads%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:defenders-of-oasis-game-gear-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Defenders%20of%20Oasis%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:beavis-and-butt-head-game-gear-1994": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Beavis%20and%20Butt-Head%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:nba-jam-game-gear-1994": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/NBA%20Jam%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:bonkers-wax-up-game-gear-1995": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Bonkers%20Wax%20Up%21%20%28fr%29.pdf",
+   "manualFuente": "Internet Archive (francés)"
+  },
+  "game:asterix-and-the-secret-mission-game-gear-1993": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Asterix%20and%20the%20Secret%20Mission%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés) · versión Master System"
+  },
+  "game:mortal-kombat-3-game-gear-1995": {
+   "manual": "https://archive.org/details/Mortal_Kombat_3_1996_Br",
+   "manualFuente": "Internet Archive (portugués) · versión Master System"
+  },
+  "game:aerial-assault-master-system-1990": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Aerial%20Assault%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:after-burner-master-system-1987": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/After%20Burner%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:air-rescue-master-system-1992": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Air%20Rescue%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:alex-kidd-in-miracle-world-master-system-1986": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Alex%20Kidd%20in%20Miracle%20World%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:alex-kidd-in-shinobi-world-master-system-1990": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Alex%20Kidd%20in%20Shinobi%20World%20%28USA%2C%20Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:alex-kidd-high-tech-world-master-system-1989": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Alex%20Kidd%20-%20High-Tech%20World%20%28USA%2C%20Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:alex-kidd-the-lost-stars-master-system-1988": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Alex%20Kidd%20-%20The%20Lost%20Stars%20%28World%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:alien-syndrome-master-system-1988": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Alien%20Syndrome%20%28USA%2C%20Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:altered-beast-master-system-1989": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Altered%20Beast%20%28USA%2C%20Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:arcade-smash-hits-master-system-1992": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Arcade%20Smash%20Hits%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:asterix-master-system-1991": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Asterix%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:asterix-and-the-great-rescue-master-system-1994": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Asterix%20and%20the%20Great%20Rescue%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:asterix-and-the-secret-mission-master-system-1993": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Asterix%20and%20the%20Secret%20Mission%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:james-bond-007-the-duel-master-system-1993": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/James%20Bond%20007%20-%20The%20Duel%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:krustys-fun-house-master-system-1993": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Krusty%27s%20Fun%20House%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:argos-no-juujiken-master-system-1988": {
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Argos%20no%20Juujiken%20%28Japan%29.pdf",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:alien-storm-master-system-1991": {
+   "manual": "https://archive.org/details/Alien_Storm_199x_Br",
+   "manualFuente": "Internet Archive (portugués)"
+  },
+  "game:predator-2-master-system-1992": {
+   "manual": "https://archive.org/details/Predator_2_1992_Br",
+   "manualFuente": "Internet Archive (portugués)"
+  },
+  "game:renegade-master-system-1993": {
+   "manual": "https://archive.org/details/Renegade_1993_Br",
+   "manualFuente": "Internet Archive (portugués)"
+  },
+  "game:mortal-kombat-3-master-system-1996": {
+   "manual": "https://archive.org/details/Mortal_Kombat_3_1996_Br",
+   "manualFuente": "Internet Archive (portugués)"
+  },
+  "game:andre-agassi-tennis-master-system-1993": {
+   "manual": "https://archive.org/download/retrokit-manuals/gamegear/gamegear-original.zip/Andre%20Agassi%20Tennis%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés) · versión Game Gear"
+  },
+  "game:contra-hard-corps-genesis-1994": {
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Contra%20-%20Hard%20Corps%20%28USA%2C%20Korea%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:cyborg-justice-genesis-1993": {
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Cyborg%20Justice%20%28USA%2C%20Europe%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:mortal-kombat-3-genesis-1995": {
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Mortal%20Kombat%203%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:nba-jam-genesis-1994": {
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/NBA%20Jam%20%28USA%2C%20Europe%29%20%28v1.1%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:nba-jam-tournament-edition-genesis-1995": {
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/NBA%20Jam%20Tournament%20Edition%20%28World%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:sonic-knuckles-genesis-1994": {
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Sonic%20%26%20Knuckles%20%28World%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:virtua-racing-genesis-1994": {
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Virtua%20Racing%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:cool-spot-genesis-1993": {
+   "manual": "https://archive.org/download/retrokit-manuals/megadrive/megadrive-original.zip/Cool%20Spot%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:jungle-strike-genesis-1993": {
+   "manual": "https://archive.org/download/retrokit-manuals/megadrive/megadrive-original.zip/Jungle%20Strike%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:shadow-of-the-beast-ii-genesis-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/megadrive/megadrive-original.zip/Shadow%20of%20the%20Beast%20II%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:the-lawnmower-man-genesis-1994": {
+   "manual": "https://archive.org/download/retrokit-manuals/megadrive/megadrive-original.zip/Lawnmower%20Man%2C%20The%20%28en%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:splatterhouse-2-genesis-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/megadrive/megadrive-original.zip/Splatterhouse%202%20%28en-gb%2Cde%2Ces%2Cfi%2Cfr%2Cit%2Cnl%2Csv%29.pdf",
+   "manualFuente": "Internet Archive (multilingüe, incluye español)"
+  },
+  "game:rolo-to-the-rescue-genesis-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/megadrive/megadrive-original.zip/Rolo%20to%20the%20Rescue%20%28pt%29.pdf",
+   "manualFuente": "Internet Archive (portugués)"
+  },
+  "game:super-kick-off-genesis-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/megadrive/megadrive-original.zip/Super%20Kick%20Off%20%28fr%29.pdf",
+   "manualFuente": "Internet Archive (francés)"
+  },
+  "game:universal-soldier-genesis-1992": {
+   "manual": "https://archive.org/download/retrokit-manuals/megadrive/megadrive-original.zip/Universal%20Soldier%20%28fr%29.pdf",
+   "manualFuente": "Internet Archive (francés)"
+  },
+  "game:chiki-chiki-boys-genesis-1992": {
+   "manual": "https://archive.org/details/06918c17",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:mick-and-mack-global-gladiators-genesis-1992": {
+   "manual": "https://archive.org/details/mick-mack-as-the-global-gladiators-gen-manual",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:skeleton-krew-genesis-1995": {
+   "manual": "https://archive.org/details/Skeleton_Krew_1995_Core",
+   "manualFuente": "Internet Archive (inglés) · versión Amiga CD32"
+  },
+  "game:final-fight-cd-sega-cd-1993": {
+   "manual": "https://archive.org/download/SEGACDManuals/Final%20Fight%20CD%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:megarace-sega-cd-1994": {
+   "manual": "https://archive.org/download/SEGACDManuals/MegaRace%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:the-lawnmower-man-sega-cd-1994": {
+   "manual": "https://archive.org/download/SEGACDManuals/Lawnmower%20Man%2C%20The%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:doom-32x-1994": {
+   "manual": "https://archive.org/download/SEGA32XManuals_201812/Doom%20%28Japan%2C%20USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:virtua-racing-deluxe-32x-1994": {
+   "manual": "https://archive.org/download/SEGA32XManuals_201812/Virtua%20Racing%20Deluxe%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:mortal-kombat-trilogy-saturn-1997": {
+   "manual": "https://archive.org/download/SEGASaturnManuals_201812/Mortal%20Kombat%20Trilogy%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:vr-virtua-racing-saturn-1995": {
+   "manual": "https://archive.org/details/V._R._Virtua_Racing_1995_Time_Warner_Interactive_US",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:mortal-kombat-trilogy-playstation-1996": {
+   "manual": "https://archive.org/details/Mortal_Kombat_Trilogy_English",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:kasumi-ninja-atari-jaguar-1994": {
+   "manual": "https://archive.org/details/Kasumi_Ninja_1994_Atari",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:mortal-kombat-arcade-1992": {
+   "manual": "https://archive.org/details/arcademanual_Mortal_Kombat_1_1640025101_July_1992",
+   "manualFuente": "Internet Archive (inglés) · manual del operador de la máquina"
+  },
+  "game:mortal-kombat-ii-arcade-1993": {
+   "manual": "https://archive.org/details/ArcadeGameManualMortalkombat2",
+   "manualFuente": "Internet Archive (inglés) · manual del operador de la máquina"
+  },
+  "game:mortal-kombat-3-arcade-1995": {
+   "manual": "https://archive.org/details/arcademanual_Mortal_Kombat_3_Operation",
+   "manualFuente": "Internet Archive (inglés) · manual del operador de la máquina"
+  },
+  "game:cruis-n-usa-arcade-1994": {
+   "manual": "https://archive.org/details/arcademanual_Cruisn_USA_Single_Sitdown",
+   "manualFuente": "Internet Archive (inglés) · manual del operador de la máquina"
+  },
+  "game:ridge-racer-arcade-1993": {
+   "manual": "https://archive.org/details/ridge_racer_sitdown_ptm",
+   "manualFuente": "Internet Archive (inglés) · manual del operador de la máquina"
+  },
+  "game:alien3-nes-1993": {
+   "manual": "https://archive.org/download/nes-manual-archive/Alien%203.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:bugs-bunny-crazy-castle-nes-1989": {
+   "manual": "https://archive.org/download/nes-manual-archive/Bugs%20Bunny%20Crazy%20Castle.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:battletoads-double-dragon-nes-1993": {
+   "manual": "https://archive.org/download/nes-manual-archive/Battletoads%20%26%20Double%20Dragon.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:blaster-master-nes-1988": {
+   "manual": "https://archive.org/download/nes-manual-archive/Blaster%20Master.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:chip-n-dale-rescue-rangers-nes-1990": {
+   "manual": "https://archive.org/download/nes-manual-archive/Disney%20Chip%20%27n%20Dale%20Rescue%20Rangers.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:chip-n-dale-rescue-rangers-2-nes-1993": {
+   "manual": "https://archive.org/download/nes-manual-archive/Disney%20Chip%20%27n%20Dale%20Rescue%20Rangers%202.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:city-connection-nes-1988": {
+   "manual": "https://archive.org/download/nes-manual-archive/City%20Connection.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "fantasyzone": {
+   "manual": "https://archive.org/download/nes-manual-archive/Fantasy%20Zone.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:ferrari-grand-prix-challenge-nes-1992": {
+   "manual": "https://archive.org/download/nes-manual-archive/Ferrari%20Grand%20Prix%20Challenge.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:ikari-warriors-nes-1987": {
+   "manual": "https://archive.org/download/nes-manual-archive/Ikari%20Warriors.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:ninja-crusaders-nes-1990": {
+   "manual": "https://archive.org/download/nes-manual-archive/Ninja%20Crusaders.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:crash-dummies-nes-1994": {
+   "manual": "https://archive.org/download/nes-manual-archive/Incredible%20Crash%20Dummies.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:the-ultimate-stuntman-nes-1990": {
+   "manual": "https://archive.org/download/nes-manual-archive/Ultimate%20Stuntman.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:vice-project-doom-nes-1991": {
+   "manual": "https://archive.org/download/nes-manual-archive/Vice%20-%20Project%20Doom.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:zen-intergalactic-ninja-nes-1993": {
+   "manual": "https://archive.org/download/nes-manual-archive/Zen%20Intergalactic%20Ninja.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:armadillo-fc-1991": {
+   "manual": "https://archive.org/details/armadillo-igs-9-t-fc-jp-manual-600-dpi",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:bio-miracle-upa-fc-1993": {
+   "manual": "https://archive.org/details/bio-miracle-bokutte-upa-kds-bok-fds-jp-manual-600-dpi",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:cat-ninden-teyandee-fc-1991": {
+   "manual": "https://archive.org/details/cat-ninden-teyandee-tcf-y-8-fc-jp-manual-600-dpi",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "greatbattlecyber": {
+   "manual": "https://archive.org/details/great-battle-cyber-bap-gc-fc-jp-manual-600-dpi",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:splatterhouse-wanpaku-graffiti-fc-1989": {
+   "manual": "https://archive.org/details/splatterhouse-wanpaku-graffiti-nam-fsh-fc-jp-manual-600-dpi",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:super-mario-bros-the-lost-levels-nes-1986": {
+   "manual": "https://archive.org/details/super-mario-bros.-2-fmc-smb-fds-jp-manual-600-dpi",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:super-mario-bros-2-fds-1986": {
+   "manual": "https://archive.org/details/super-mario-bros.-2-fmc-smb-fds-jp-manual-600-dpi",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:akuu-senki-raijin-fds-1988": {
+   "manual": "https://archive.org/details/akuu-senki-raijin-sqf-rjn-fds-jp-manual-diskwriter-1-600-dpi",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:cacoma-knight-in-bizyland-snes-1993": {
+   "manual": "https://archive.org/details/snes_Cacoma_Knight_in_Bizyland_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:choplifter-iii-snes-1994": {
+   "manual": "https://archive.org/details/snes_Choplifter_III_Rescue-Survive_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:daffy-duck-the-marvin-missions-snes-1993": {
+   "manual": "https://archive.org/details/snes_Daffy_Duck_The_Marvin_Missions_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:dirt-trax-fx-snes-1995": {
+   "manual": "https://archive.org/details/snes_Dirt_Trax_FX_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:legend-snes-1994": {
+   "manual": "https://archive.org/details/snes_Legend_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:mortal-kombat-3-snes-1995": {
+   "manual": "https://archive.org/details/snes_Mortal_Kombat_3_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:operation-logic-bomb-snes-1993": {
+   "manual": "https://archive.org/details/snes_Operation_Logic_Bomb_The_Ultimate_Search_Destroy_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:stunt-race-fx-snes-1994": {
+   "manual": "https://archive.org/details/snes_Stunt_Race_FX_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:super-chase-hq-snes-1993": {
+   "manual": "https://archive.org/details/snes_Super_Chase_H.Q._USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:super-off-road-snes-1991": {
+   "manual": "https://archive.org/details/snes_Super_Off_Road_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:super-off-road-the-baja-snes-1993": {
+   "manual": "https://archive.org/details/snes_Super_Off_Road_The_Baja_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:adventures-of-dr-franken-snes-1993": {
+   "manual": "https://archive.org/details/snes_Adventures_of_Dr._Franken_The_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:the-lawnmower-man-snes-1993": {
+   "manual": "https://archive.org/details/snes_Lawnmower_Man_The_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:the-peace-keepers-snes-1994": {
+   "manual": "https://archive.org/details/snes_Peace_Keepers_The_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:tin-star-snes-1994": {
+   "manual": "https://archive.org/details/snes_Tin_Star_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:tuff-e-nuff-snes-1993": {
+   "manual": "https://archive.org/details/snes_Tuff_E_Nuff_USA",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:clock-tower-sfc-1995": {
+   "manual": "https://archive.org/details/clock-tower-jpn",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:dragon-ball-z-la-legende-saien-snes-1994": {
+   "manual": "https://archive.org/details/instrucciones-dragon-ball-z-la-legende-saien-sfra",
+   "manualFuente": "Internet Archive (español)"
+  },
+  "game:mortal-kombat-game-boy-1993": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/mortal-kombat.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:mortal-kombat-ii-game-boy-1994": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/mortal-kombat-ii.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:mortal-kombat-3-game-boy-1995": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/mortal-kombat-3.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:nba-jam-gb-1994": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/nba-jam.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:raging-fighter-gb-1993": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/raging-fighter.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:super-mario-land-gb-1989": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/super-mario-land.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:super-mario-land-2-gb-1992": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/super-mario-land-2-6-golden-coins.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:the-lawnmower-man-game-boy-1994": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/lawnmower-man.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:the-simpsons-bart-and-the-beanstalk-game-boy-1994": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/simpsons-bart-the-beanstalk.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:tiny-toon-adventures-2-gb-1993": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/tiny-toon-adventures-2-montanas-movie-madness.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:yoshis-cookie-gb-1993": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/yoshis-cookie.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch)"
+  },
+  "game:baby-t-rex-gb-1993": {
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/were-back-a-dinosaur-story.pdf",
+   "manualFuente": "Archivo de manuales Game Boy (kleemans.ch) · manual de We're Back!, el mismo juego en EE. UU."
+  },
+  "game:beetle-adventure-racing-n64-1999": {
+   "manual": "https://archive.org/download/N64Manuals/Beetle%20Adventure%20Racing%21.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:extreme-g-xg2-n64-1998": {
+   "manual": "https://archive.org/download/N64Manuals/Extreme-G%20XG2.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:mortal-kombat-trilogy-n64-1996": {
+   "manual": "https://archive.org/download/N64Manuals/Mortal%20Kombat%20Trilogy.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:ridge-racer-64-n64-2000": {
+   "manual": "https://archive.org/download/N64Manuals/Ridge%20Racer%2064.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:007-everything-or-nothing-gamecube-2004": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/007%20-%20Everything%20or%20Nothing%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:aggressive-inline-gamecube-2002": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Aggressive%20Inline%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:all-star-baseball-2002-gamecube-2001": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/All-Star%20Baseball%202002%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:amazing-island-gamecube-2004": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Amazing%20Island%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:backyard-baseball-gamecube-2003": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Backyard%20Baseball%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:backyard-football-gamecube-2002": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Backyard%20Football%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:batman-vengeance-gamecube-2001": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Batman%20-%20Vengeance%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:beach-spikers-gamecube-2002": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Beach%20Spikers%20-%20Virtua%20Beach%20Volleyball%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:beyond-good-and-evil-gamecube-2003": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Beyond%20Good%20%26%20Evil%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:billy-hatcher-and-the-giant-egg-gamecube-2003": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Billy%20Hatcher%20and%20the%20Giant%20Egg%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:bionicle-heroes-gamecube-2006": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Bionicle%20Heroes%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:black-and-bruised-gamecube-2003": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Black%20%26%20Bruised%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:bloodrayne-gamecube-2002": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/BloodRayne%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:bloody-roar-primal-fury-gamecube-2002": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Bloody%20Roar%20-%20Primal%20Fury%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:blowout-gamecube-2003": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Blowout%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:buffy-the-vampire-slayer-chaos-bleeds-gamecube-2003": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Buffy%20the%20Vampire%20Slayer%20-%20Chaos%20Bleeds%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:burnout-2-point-of-impact-gamecube-2003": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Burnout%202%20-%20Point%20of%20Impact%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:cabelas-dangerous-hunts-2-gamecube-2005": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Cabela%27s%20Dangerous%20Hunts%202%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:call-of-duty-2-big-red-one-gamecube-2005": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Call%20of%20Duty%202%20-%20Big%20Red%20One%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:carmen-sandiego-secret-of-the-stolen-drums-gamecube-2004": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Carmen%20Sandiego%20-%20The%20Secret%20of%20the%20Stolen%20Drums%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:cubivore-gamecube-2002": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Cubivore%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:dance-dance-revolution-mario-mix-gamecube-2005": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Dance%20Dance%20Revolution%20-%20Mario%20Mix%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:dave-mirra-freestyle-bmx-2-gamecube-2001": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Dave%20Mirra%20Freestyle%20BMX%202%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:defender-gamecube-2002": {
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Defender%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:barnyard-gamecube-2006": {
+   "manual": "https://archive.org/details/nickelodeon-barnyard-usa-game-cube-manual",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:baten-kaitos-origins-gamecube-2006": {
+   "manual": "https://archive.org/details/img-20230223-0001",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:beyblade-vforce-super-tournament-battle-gamecube-2003": {
+   "manual": "https://archive.org/details/beyblade-v-force-super-tournament-battle-manual",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:bomberman-generation-gamecube-2002": {
+   "manual": "https://archive.org/details/bombermangenerationde",
+   "manualFuente": "Internet Archive (alemán)"
+  },
+  "game:bomberman-jetters-gamecube-2004": {
+   "manual": "https://archive.org/details/img-20230418-0001",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:darkened-skye-gamecube-2002": {
+   "manual": "https://archive.org/details/darkened-skye-usa",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:all-star-baseball-2003-gamecube-2002": {
+   "manual": "https://archive.org/details/ps2_All-Star_Baseball_2003_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:all-star-baseball-2004-gamecube-2003": {
+   "manual": "https://archive.org/details/ps2_All-Star_Baseball_2004_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:american-chopper-2-full-throttle-gamecube-2005": {
+   "manual": "https://archive.org/details/ps2_American_Chopper_2-_Full_Throttle_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:asterix-obelix-xxl-gamecube-2004": {
+   "manual": "https://archive.org/details/ps2_Asterix_Obelix-_Kick_Buttix_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:auto-modellista-gamecube-2003": {
+   "manual": "https://archive.org/details/ps2_Auto_Modellista_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:avatar-the-last-airbender-gamecube-2006": {
+   "manual": "https://archive.org/details/ps2_Avatar-_The_Last_Airbender_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:bmx-xxx-gamecube-2002": {
+   "manual": "https://archive.org/details/ps2_BMX_XXX_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:bad-boys-miami-takedown-gamecube-2004": {
+   "manual": "https://archive.org/details/ps2_Bad_Boys-_Miami_Takedown_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:baldurs-gate-dark-alliance-gamecube-2002": {
+   "manual": "https://archive.org/details/ps2_Baldurs_Gate-_Dark_Alliance_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:batman-begins-gamecube-2005": {
+   "manual": "https://archive.org/details/ps2_Batman_Begins_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:bionicle-gamecube-2003": {
+   "manual": "https://archive.org/details/ps2_Bionicle_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:bratz-forever-diamondz-gamecube-2006": {
+   "manual": "https://archive.org/details/ps2_Bratz-_Forever_Diamondz_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:bratz-rock-angelz-gamecube-2005": {
+   "manual": "https://archive.org/details/ps2_Bratz-_Rock_Angelz_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:butt-ugly-martians-zoom-or-doom-gamecube-2003": {
+   "manual": "https://archive.org/details/ps2_Butt_Ugly_Martians-_Zoom_or_Doom_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:cabelas-big-game-hunter-2005-adventures-gamecube-2004": {
+   "manual": "https://archive.org/details/ps2_Cabelas_Big_Game_Hunter-_2005_Adventures_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:cabelas-outdoor-adventures-gamecube-2005": {
+   "manual": "https://archive.org/details/ps2_Cabelas_Outdoor_Adventures_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:casper-spirit-dimensions-gamecube-2002": {
+   "manual": "https://archive.org/details/ps2_Casper-_Spirit_Dimensions_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:charlie-and-the-chocolate-factory-gamecube-2005": {
+   "manual": "https://archive.org/details/ps2_Charlie_and_the_Chocolate_Factory_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:codename-kids-next-door-operation-videogame-gamecube-2005": {
+   "manual": "https://archive.org/details/ps2_Codename-_Kids_Next_Door-_Operation_VIDEOGAME_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:conflict-desert-storm-gamecube-2003": {
+   "manual": "https://archive.org/details/ps2_Conflict-_Desert_Storm_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:conflict-desert-storm-ii-gamecube-2004": {
+   "manual": "https://archive.org/details/ps2_Conflict-_Desert_Storm_II-_Back_to_Baghdad_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:dark-summit-gamecube-2002": {
+   "manual": "https://archive.org/details/ps2_Dark_Summit_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:dead-to-rights-gamecube-2002": {
+   "manual": "https://archive.org/details/ps2_Dead_to_Rights_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:def-jam-fight-for-ny-gamecube-2004": {
+   "manual": "https://archive.org/details/ps2_Def_Jam-_Fight_for_NY_USA",
+   "manualFuente": "Internet Archive (inglés) · versión PS2, los botones cambian"
+  },
+  "game:2-disney-games-skateboarding-football-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Disney%20Sports%20-%20Skateboarding%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Disney Sports - Skateboarding», incluido en este cartucho"
+  },
+  "game:2-disney-games-lilo-stitch-2-peter-pan-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Lilo%20%26%20Stitch%202%20-%20Haemsterviel%20Havoc%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Lilo & Stitch 2 - Haemsterviel Havoc», incluido en este cartucho"
+  },
+  "game:2-games-in-1-finding-nemo-monsters-inc-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Finding%20Nemo%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Finding Nemo», incluido en este cartucho"
+  },
+  "game:2-games-in-1-power-rangers-ninja-storm-time-force-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Power%20Rangers%20-%20Ninja%20Storm%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Power Rangers - Ninja Storm», incluido en este cartucho"
+  },
+  "game:2-games-in-1-scooby-doo-scooby-doo-2-gba-2006": {
+   "manual": "https://www.videogamemanual.com/gba/Scooby-Doo%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Scooby-Doo», incluido en este cartucho"
+  },
+  "game:2-games-in-1-spongebob-bfbb-nicktoons-freeze-frame-frenzy-gba": {
+   "manual": "https://www.videogamemanual.com/gba/SpongeBob%20SquarePants%20-%20Battle%20for%20Bikini%20Bottom%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - Battle for Bikini Bottom», incluido en este cartucho"
+  },
+  "game:2-games-in-1-brother-bear-disney-princess-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Brother%20Bear%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Brother Bear», incluido en este cartucho"
+  },
+  "game:2-games-in-1-brother-bear-lion-king-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Brother%20Bear%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Brother Bear», incluido en este cartucho"
+  },
+  "game:2-games-in-1-columns-crown-chuchu-rocket-gba": {
+   "manual": "https://www.videogamemanual.com/gba/Columns%20Crown%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Columns Crown», incluido en este cartucho"
+  },
+  "game:2-games-in-1-disney-princess-lion-king-gba-2004": {
+   "manual": "https://www.videogamemanual.com/gba/Disney%20Princess%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Disney Princess», incluido en este cartucho"
+  },
+  "game:dragon-ball-z-buus-fury-dragon-ball-gt-transformation-gba-2006": {
+   "manual": "https://www.videogamemanual.com/gba/Dragon%20Ball%20Z%20-%20Buu%27s%20Fury%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Dragon Ball Z - Buu's Fury», incluido en este cartucho"
+  },
+  "game:2-games-in-1-finding-nemo-continuing-adventures-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Finding%20Nemo%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Finding Nemo», incluido en este cartucho"
+  },
+  "game:2-games-in-1-gt-advance-3-motogp-gba-2004": {
+   "manual": "https://www.videogamemanual.com/gba/GT%20Advance%203%20-%20Pro%20Concept%20Racing%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «GT Advance 3 - Pro Concept Racing», incluido en este cartucho"
+  },
+  "game:2-games-in-1-bionicle-knights-kingdom-gba": {
+   "manual": "https://www.videogamemanual.com/gba/Knights%27%20Kingdom%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Knights' Kingdom», incluido en este cartucho"
+  },
+  "game:2-games-in-1-lizzie-mcguire-disney-princess-gba": {
+   "manual": "https://www.videogamemanual.com/gba/Disney%20Princess%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Disney Princess», incluido en este cartucho"
+  },
+  "game:2-games-in-1-sonic-advance-chuchu-rocket-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Sonic%20Advance%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Sonic Advance», incluido en este cartucho"
+  },
+  "game:2-games-in-1-sonic-advance-sonic-battle-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Sonic%20Advance%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Sonic Advance», incluido en este cartucho"
+  },
+  "game:2-games-in-1-sonic-battle-chuchu-rocket-gba": {
+   "manual": "https://www.videogamemanual.com/gba/Sonic%20Battle%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Sonic Battle», incluido en este cartucho"
+  },
+  "game:2-games-in-1-sonic-pinball-party-columns-crown-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Columns%20Crown%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Columns Crown», incluido en este cartucho"
+  },
+  "game:2-games-in-1-sonic-pinball-party-sonic-battle-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Sonic%20Battle%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Sonic Battle», incluido en este cartucho"
+  },
+  "game:2-games-in-1-spongebob-bfbb-jimmy-neutron-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/SpongeBob%20SquarePants%20-%20Battle%20for%20Bikini%20Bottom%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - Battle for Bikini Bottom», incluido en este cartucho"
+  },
+  "game:2-games-in-1-spongebob-supersponge-bfbb-gba": {
+   "manual": "https://www.videogamemanual.com/gba/SpongeBob%20SquarePants%20-%20SuperSponge%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - SuperSponge», incluido en este cartucho"
+  },
+  "game:2-games-in-1-spongebob-supersponge-rugrats-go-wild-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/SpongeBob%20SquarePants%20-%20SuperSponge%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - SuperSponge», incluido en este cartucho"
+  },
+  "game:2-in-1-game-pack-spider-man-spider-man-2-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Spider-Man%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Spider-Man», incluido en este cartucho"
+  },
+  "game:2-in-1-game-pack-spider-man-mysterios-menace-x2-wolverines-revenge-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Spider-Man%20-%20Mysterio%27s%20Menace%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Spider-Man - Mysterio's Menace», incluido en este cartucho"
+  },
+  "game:2-in-1-game-pack-tony-hawks-underground-kelly-slaters-pro-surfer-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Tony%20Hawk%27s%20Underground%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Tony Hawk's Underground», incluido en este cartucho"
+  },
+  "game:2-in-1-fun-pack-madagascar-shrek-2-gba-2006": {
+   "manual": "https://www.videogamemanual.com/gba/Madagascar%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Madagascar», incluido en este cartucho"
+  },
+  "game:2-in-1-fun-pack-madagascar-operation-penguin-shrek-2-gba-2006": {
+   "manual": "https://www.videogamemanual.com/gba/Madagascar%20-%20Operation%20Penguin%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Madagascar - Operation Penguin», incluido en este cartucho"
+  },
+  "game:3-games-in-1-rugrats-supersponge-tak-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/SpongeBob%20SquarePants%20-%20SuperSponge%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - SuperSponge», incluido en este cartucho"
+  },
+  "game:dragon-ball-z-legacy-of-goku-i-ii-gba-2005": {
+   "manual": "https://www.videogamemanual.com/gba/Dragon%20Ball%20Z%20-%20The%20Legacy%20of%20Goku%20%28USA%29.pdf",
+   "manualFuente": "VideoGameManual.com (inglés) · manual de «Dragon Ball Z - The Legacy of Goku», incluido en este cartucho"
+  },
+  "game:advance-guardian-heroes-gba-2004": {
+   "manual": "https://archive.org/details/advance-guardian-heroes-jp-manual",
+   "manualFuente": "Internet Archive (japonés)"
+  },
+  "game:new-super-mario-bros-2-3ds-2012": {
+   "manual": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/new_super_mario_bros__2/ElectronicManual_Nintendo3DS_NewSuperMarioBros2_ES.pdf",
+   "manualFuente": "Nintendo España, oficial (español)"
+  },
+  "game:super-mario-3d-land-3ds-2011": {
+   "manual": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/super_mario_3d_land/ElectronicManual_Nintendo3DS_SUPERMARIO3DLAND_ES.pdf",
+   "manualFuente": "Nintendo España, oficial (español)"
+  },
+  "game:inazuma-eleven-2-tormenta-de-fuego-nintendo-ds-2012": {
+   "manual": "https://archive.org/details/inazuma-eleven-2-tormenta-de-fuego-manual-de-instrucciones",
+   "manualFuente": "Internet Archive (español)"
+  },
+  "game:super-mario-galaxy-wii-2007": {
+   "manual": "https://archive.org/details/super-mario-galaxy-wii-manual",
+   "manualFuente": "Internet Archive (inglés)"
+  },
+  "game:animal-crossing-gamecube-2002": {
+   "manual": "https://archive.org/details/animal-crossing-gamecube-mexico-manual",
+   "manualFuente": "Internet Archive (español, Nintendo México)",
+   "reemplaza": true
+  },
+  "game:advance-wars-2-black-hole-rising-gba-2003": {
+   "manual": "https://archive.org/download/retrokit-manuals/gba/gba-original.zip/Advance%20Wars%202%20-%20Black%20Hole%20Rising%20%28en-gb%2Cde%2Ces%2Cfr%2Cit%29.pdf",
+   "manualFuente": "Internet Archive (multilingüe, incluye español)",
+   "reemplaza": true
+  }
+ }
+}

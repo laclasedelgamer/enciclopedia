@@ -1,0 +1,133 @@
+﻿MANUALES - 25-dic-2026
+
+COMO SUBIR
+1. Descomprime el zip.
+2. Copia index.html y manuales.json dentro de la carpeta Documentos\GitHub\enciclopedia (reemplaza index.html).
+3. En GitHub Desktop: Commit to main y luego Push origin.
+No hay que actualizar Firebase.
+
+Los manuales nuevos van en manuales.json, aparte del panel: cuando publiques desde el panel no se borran.
+
+SIN MANUAL TODAVIA (56)
+- Arcade: Ultimate Mortal Kombat 3
+- Arcade: Virtua Racing
+- GAME&WATCH: Back to the Future (Tiger Electronics)
+- GAME&WATCH: Batman: The Animated Series (Tiger Electronics)
+- GAME&WATCH: Contra (Konami LCD)
+- GAME&WATCH: Independence Day (Tiger Electronics)
+- GAME&WATCH: Mortal Kombat (Tiger Electronics)
+- GAME&WATCH: Street Fighter II (Tiger Electronics)
+- Game Boy: ROAD RASH
+- Game Boy: SUPER JAMES POND
+- Game Boy: Yogi Bear's Gold Rush
+- Game Boy: Zen: Intergalactic Ninja
+- Game Boy Advance: 007: Nightfire
+- Game Boy Advance: 2 in 1: Astérix & Obélix Bash Them All! + Astérix & Obélix XXL
+- Game Boy Advance: 2 in 1: V-Rally 3 + Stuntman
+- Game Boy Advance: 4 Games on One Game Pak: Nickelodeon Movies
+- Game Boy Advance: Ace Combat Advance
+- Game Boy Advance: Ace Lightning
+- Game Boy Advance: Action Man: Robot Atak
+- Game Boy Advance: Connect Four + Perfection + Trouble
+- Game Boy Advance: Risk + Battleship + Clue
+- Game Boy Color: Alone in the Dark: The New Nightmare
+- GameCube: Animaniacs: The Great Edgar Hunt
+- GameCube: Aquaman: Battle for Atlantis
+- GameCube: Army Men: Air Combat – The Elite Missions
+- GameCube: Army Men: Sarge's War
+- GameCube: Backyard Sports: Baseball 2007
+- GameCube: Bust-A-Move 3000
+- GameCube: Chaos Field
+- GameCube: Charlie's Angels
+- GameCube: City Racer
+- GameCube: Cocoto Funfair
+- GameCube: Cocoto Kart Racer
+- GameCube: Cocoto Platform Jumper
+- GameCube: Conan
+- GameCube: Dakar 2: The World's Ultimate Rally
+- N64: Centre Court Tennis
+- N64: F-1 World Grand Prix II
+- N64: F1 Racing Championship
+- NES: Spartan X 2
+- Nintendo DS: Ultimate Mortal Kombat
+- PlayStation: Legend
+- PlayStation: Mortal Kombat 3
+- Sega Game Gear: Barbie Super Model
+- Sega Genesis: Muhammad Ali Heavyweight Boxing
+- Sega Master System: Assault City
+- Switch: Onimusha: Warlords
+- Switch: Oxide Room 104
+- Switch 2: Clive Barker's Hellraiser: Revival
+- Switch 2: Lies of P: Complete Edition
+- Switch 2: Mortal Kombat: Legacy Kollection
+- Switch 2: Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park
+- Wii: Calling
+- Wii: Cursed Mountain
+- Wii: Ju-On: The Grudge – Haunted House Simulator
+- Wii U: Slender: The Arrival
+
+MANUAL DE OTRA VERSION O PARCIAL (64) - la ficha lo avisa
+- Arcade: Cruis'n USA -> Internet Archive (inglés) · manual del operador de la máquina
+- Arcade: Mortal Kombat -> Internet Archive (inglés) · manual del operador de la máquina
+- Arcade: Mortal Kombat 3 -> Internet Archive (inglés) · manual del operador de la máquina
+- Arcade: Mortal Kombat II -> Internet Archive (inglés) · manual del operador de la máquina
+- Arcade: Ridge Racer -> Internet Archive (inglés) · manual del operador de la máquina
+- Game Boy: BABY T-REX -> Archivo de manuales Game Boy (kleemans.ch) · manual de We're Back!, el mismo juego en EE. UU.
+- Game Boy Advance: 2 Disney Games: Disney Sports Skateboarding + Disney Sports Football -> VideoGameManual.com (inglés) · manual de «Disney Sports - Skateboarding», incluido en este cartucho
+- Game Boy Advance: 2 Disney Games: Lilo & Stitch 2 + Peter Pan: Return to Never Land -> VideoGameManual.com (inglés) · manual de «Lilo & Stitch 2 - Haemsterviel Havoc», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1 Double Pack: Finding Nemo + Monsters, Inc. -> VideoGameManual.com (inglés) · manual de «Finding Nemo», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1 Double Pack: Power Rangers Ninja Storm + Power Rangers Time Force -> VideoGameManual.com (inglés) · manual de «Power Rangers - Ninja Storm», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1 Double Pack: Scooby-Doo + Scooby-Doo 2: Monsters Unleashed -> VideoGameManual.com (inglés) · manual de «Scooby-Doo», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1 Double Pack: SpongeBob SquarePants Battle for Bikini Bottom + Nicktoons Freeze Frame Frenzy -> VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - Battle for Bikini Bottom», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Brother Bear + Disney Princess -> VideoGameManual.com (inglés) · manual de «Brother Bear», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Brother Bear + The Lion King -> VideoGameManual.com (inglés) · manual de «Brother Bear», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Columns Crown + ChuChu Rocket! -> VideoGameManual.com (inglés) · manual de «Columns Crown», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Disney Princess + The Lion King -> VideoGameManual.com (inglés) · manual de «Disney Princess», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Dragon Ball Z Buu's Fury + Dragon Ball GT Transformation -> VideoGameManual.com (inglés) · manual de «Dragon Ball Z - Buu's Fury», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Finding Nemo + Finding Nemo: The Continuing Adventures -> VideoGameManual.com (inglés) · manual de «Finding Nemo», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: GT Advance 3 Pro Concept Racing + MotoGP -> VideoGameManual.com (inglés) · manual de «GT Advance 3 - Pro Concept Racing», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: LEGO Knights' Kingdom + LEGO Bionicle -> VideoGameManual.com (inglés) · manual de «Knights' Kingdom», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Lizzie McGuire + Disney Princess -> VideoGameManual.com (inglés) · manual de «Disney Princess», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Sonic Advance + ChuChu Rocket! -> VideoGameManual.com (inglés) · manual de «Sonic Advance», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Sonic Advance + Sonic Battle -> VideoGameManual.com (inglés) · manual de «Sonic Advance», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Sonic Battle + ChuChu Rocket! -> VideoGameManual.com (inglés) · manual de «Sonic Battle», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Sonic Pinball Party + Columns Crown -> VideoGameManual.com (inglés) · manual de «Columns Crown», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: Sonic Pinball Party + Sonic Battle -> VideoGameManual.com (inglés) · manual de «Sonic Battle», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: SpongeBob SquarePants Battle for Bikini Bottom + Jimmy Neutron Boy Genius -> VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - Battle for Bikini Bottom», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: SpongeBob SquarePants SuperSponge + Battle for Bikini Bottom -> VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - SuperSponge», incluido en este cartucho
+- Game Boy Advance: 2 Games in 1: SpongeBob SquarePants SuperSponge + Rugrats Go Wild -> VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - SuperSponge», incluido en este cartucho
+- Game Boy Advance: 2 in 1 Game Pack: Spider-Man + Spider-Man 2 -> VideoGameManual.com (inglés) · manual de «Spider-Man», incluido en este cartucho
+- Game Boy Advance: 2 in 1 Game Pack: Spider-Man Mysterio's Menace + X2 Wolverine's Revenge -> VideoGameManual.com (inglés) · manual de «Spider-Man - Mysterio's Menace», incluido en este cartucho
+- Game Boy Advance: 2 in 1 Game Pack: Tony Hawk's Underground + Kelly Slater's Pro Surfer -> VideoGameManual.com (inglés) · manual de «Tony Hawk's Underground», incluido en este cartucho
+- Game Boy Advance: 2-in-1 Fun Pack: Madagascar + Shrek 2 -> VideoGameManual.com (inglés) · manual de «Madagascar», incluido en este cartucho
+- Game Boy Advance: 2-in-1 Fun Pack: Madagascar Operation Penguin + Shrek 2 -> VideoGameManual.com (inglés) · manual de «Madagascar - Operation Penguin», incluido en este cartucho
+- Game Boy Advance: 3 Games in 1: Rugrats I Gotta Go Party + SpongeBob SuperSponge + Tak and the Power of Juju -> VideoGameManual.com (inglés) · manual de «SpongeBob SquarePants - SuperSponge», incluido en este cartucho
+- Game Boy Advance: Dragon Ball Z: The Legacy of Goku I & II -> VideoGameManual.com (inglés) · manual de «Dragon Ball Z - The Legacy of Goku», incluido en este cartucho
+- GameCube: All-Star Baseball 2003 -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: All-Star Baseball 2004 -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: American Chopper 2: Full Throttle -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Astérix & Obélix XXL -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Auto Modellista -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Avatar: The Last Airbender -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: BMX XXX -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Bad Boys: Miami Takedown -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Baldur's Gate: Dark Alliance -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Batman Begins -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Bionicle -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Bratz: Forever Diamondz -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Bratz: Rock Angelz -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Butt-Ugly Martians: Zoom or Doom! -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Cabela's Big Game Hunter 2005 Adventures -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Cabela's Outdoor Adventures -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Casper: Spirit Dimensions -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Charlie and the Chocolate Factory -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Codename: Kids Next Door – Operation: V.I.D.E.O.G.A.M.E. -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Conflict: Desert Storm -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Conflict: Desert Storm II – Back to Baghdad -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Dark Summit -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Dead to Rights -> Internet Archive (inglés) · versión PS2, los botones cambian
+- GameCube: Def Jam: Fight for NY -> Internet Archive (inglés) · versión PS2, los botones cambian
+- Sega Game Gear: Astérix and the Secret Mission -> Internet Archive (inglés) · versión Master System
+- Sega Game Gear: Mortal Kombat 3 -> Internet Archive (portugués) · versión Master System
+- Sega Genesis: Skeleton Krew -> Internet Archive (inglés) · versión Amiga CD32
+- Sega Master System: Andre Agassi Tennis -> Internet Archive (inglés) · versión Game Gear
