@@ -1,6 +1,6 @@
 {
  "version": 1,
- "nota": "Cajas 3D. Archivo aparte: el panel no lo pisa. Cada juego usa su id de catalogo.json. Con americana y japon se puede cambiar de version; con una sola, la caja solo gira. Si falta portada o contraportada se usa la del catalogo.",
+ "nota": "Cajas 3D. Archivo aparte: el panel no lo pisa. Cada juego usa su id. Versiones posibles: americana, europa y japon. Con dos o mas se puede elegir; con una sola, la caja solo gira. Si falta portada o contraportada se usa la del catalogo.",
  "juegos": {
   "game:contra-iii-the-alien-wars-snes-1992": {
    "americana": {
@@ -77,6 +77,21 @@
     "lomo": "img/cajas/armadillo-nes-lomo-jp.jpg",
     "lomo2": "img/cajas/armadillo-nes-lomo2-jp.jpg",
     "color": "#e4e0d6"
+   }
+  },
+  "game:mortal-kombat-special-forces-playstation-2000": {
+   "americana": {
+    "portada": "img/cajas/mk-special-forces-ps1-us.jpg",
+    "contraportada": "img/cajas/mk-special-forces-ps1-us-contra.jpg",
+    "lomo": "img/cajas/mk-special-forces-ps1-us-lomo.jpg",
+    "color": "#6b6f71"
+   },
+   "europa": {
+    "titulo": "Mortal Kombat: Special Forces",
+    "portada": "img/cajas/mk-special-forces-ps1-eu.jpg",
+    "contraportada": "img/cajas/mk-special-forces-ps1-eu-contra.jpg",
+    "lomo": "img/cajas/mk-special-forces-ps1-eu-lomo.jpg",
+    "color": "#38393b"
    }
   }
  }

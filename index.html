@@ -226,7 +226,7 @@ h2.sec{margin:0 0 10px;font-family:var(--f-pixel);font-size:11px;color:var(--gol
 .world .veil{position:absolute;inset:0;display:grid;place-items:center;background:repeating-linear-gradient(45deg,var(--surface2) 0 10px,#1E1914 10px 20px);border:0;width:100%;cursor:pointer;font-family:var(--f-pixel);font-size:10px;color:var(--gold);padding:16px;line-height:1.8}
 .foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:12px}
 
-.regsel{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:var(--surface2)}
+.regsel{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:4px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:var(--surface2)}
 .regsel button{min-height:44px;border:0;border-radius:7px;background:none;color:var(--muted);font:inherit;font-weight:700;font-size:14px;cursor:pointer}
 .regsel button[aria-pressed=true]{background:#F2B632;color:#1c1712}
 .c3-nom{margin:0;text-align:center;font-size:13px;color:var(--muted)}
@@ -379,12 +379,20 @@ function addManuals(data,m){
     var e=x[g.id];if(e&&e.manual&&(!g.manual||e.reemplaza)){g.manual=e.manual;g.manualFuente=e.manualFuente||''}
   });
 }
+/* Juegos extra (juegos-extra.json): archivo aparte, el panel no lo pisa. Si el juego ya viene en catalogo.json, manda el catálogo. */
+function addExtras(data,x){
+  if(!x||!x.juegos)return;
+  var l=Array.isArray(data)?data:(data.juegos||(data.juegos=[])),hay={};l.forEach(function(g){hay[g.id]=1});
+  x.juegos.forEach(function(g){if(!hay[g.id])l.push(g)});
+}
 function load(manual){
   $('refreshBtn').disabled=true;
   var mans=fetch(MAN_URL+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   var regs=fetch('portadas.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
+  var exs=fetch('juegos-extra.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   return fetch(CATALOG_URL+'?t='+Date.now(),{cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(function(data){return exs.then(function(x){addExtras(data,x);return data})})
     .then(function(data){return mans.then(function(m){addManuals(data,m);return data})})
     .then(function(data){return regs.then(function(x){REG=(x&&x.juegos)||lsGet('portadas',{});if(x)lsSet('portadas',REG);return data})})
     .then(function(data){apply(data);lsSet('cache',data);if(manual)toast('Catálogo al día: '+state.games.length+' juegos')})
@@ -495,15 +503,18 @@ function render(){
 }
 $('grid').addEventListener('click',function(e){var c=e.target.closest('.card');if(c)open(c.dataset.id,true)});
 
-/* ---------- caja 3D con versión americana y japonesa (portadas.json) ---------- */
-var REG={};
+/* ---------- caja 3D con versión americana, europea y japonesa (portadas.json) ---------- */
+var REG={},VERS=[['us','americana','Americana','En América: '],['eu','europa','Europea','En Europa: '],['jp','japon','Japonesa','En Japón: ']];
+function versDe(id){var x=REG[id]||{};return VERS.filter(function(v){return x[v[1]]})}
 function caja3d(g,host){
-  var x=REG[g.id],dos=!!(x.americana&&x.japon),us=x.americana||{},jp=x.japon||{};
-  var D={us:{t:us.titulo||g.titulo,f:us.portada||g.portada,b:us.contraportada||g.contraportada,l:us.lomo,m:us.lomo2||us.lomo,c:us.color||'#17120f'},jp:{t:jp.titulo||g.titulo,f:jp.portada||(dos?'':g.portada),b:jp.contraportada||(dos?'':g.contraportada),l:jp.lomo,m:jp.lomo2||jp.lomo,c:jp.color||'#17120f'}};
-  var quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,reg=x.americana?'us':'jp',INI=22,ry=INI,rx=-6,vel=0,anim=null,tocado=false,drag=null,gira=false,luces=[];
+  // La portada del catálogo sirve de respaldo para la primera versión (la americana, si existe).
+  var x=REG[g.id],V=versDe(g.id),dos=V.length>1,D={};
+  V.forEach(function(v,i){var d=x[v[1]];D[v[0]]={t:d.titulo||g.titulo,f:d.portada||(i?'':g.portada),b:d.contraportada||(i?'':g.contraportada),l:d.lomo,m:d.lomo2||d.lomo,c:d.color||'#17120f',n:v[3]}});
+  function otra(){for(var i=0;i<V.length;i++)if(V[i][0]===reg)return V[(i+1)%V.length][0]}
+  var quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,reg=V[0][0],INI=22,ry=INI,rx=-6,vel=0,anim=null,tocado=false,drag=null,gira=false,luces=[];
   host.innerHTML='<div class="c3-esc" tabindex="0" role="group" aria-label="Caja del juego en 3D. Flechas para girarla, Enter para '+(dos?'cambiar de versión':'darla vuelta')+'"><div class="c3"></div></div>'+
     '<p class="c3-nom" aria-live="polite"></p><p class="c3-ayuda">Desliza para girar la caja · Tócala para '+(dos?'cambiar de país':'darla vuelta')+'</p>'+
-    (dos?'<div class="regsel" role="group" aria-label="Versión de la caja"><button type="button" data-reg="us">Americana</button><button type="button" data-reg="jp">Japonesa</button></div>':'')+
+    (dos?'<div class="regsel" role="group" aria-label="Versión de la caja">'+V.map(function(v){return '<button type="button" data-reg="'+v[0]+'">'+v[2]+'</button>'}).join('')+'</div>':'')+
     '<div class="c3-fila"><button type="button" class="btn" data-dar>Ver contraportada</button><button type="button" class="btn" data-amp>🔍 Ampliar</button></div>';
   var q=function(s){return host.querySelector(s)},E=q('.c3-esc'),C=q('.c3');
   function vivo(){return document.body.contains(host)}
@@ -522,7 +533,7 @@ function caja3d(g,host){
     cara(P,H,'rotateY(-90deg) translateZ('+W/2+'px)',d.l,'Lomo de '+d.t,-90);
     cara(P,H,'rotateY(90deg) translateZ('+W/2+'px)',d.m,'',90);
     cara(W,P,'rotateX(90deg) translateZ('+H/2+'px)');cara(W,P,'rotateX(-90deg) translateZ('+H/2+'px)');
-    q('.c3-nom').textContent=(reg==='jp'?'En Japón: ':'En América: ')+d.t;
+    q('.c3-nom').textContent=d.n+d.t;
     host.querySelectorAll('[data-reg]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.reg===reg)});pinta();
   }
   function norm(a){return((a%360)+360)%360}
@@ -540,7 +551,7 @@ function caja3d(g,host){
       mover(ini,fin,900,function(k){if(!hecho&&ry>=corte){hecho=true;reg=r;armar()}pinta(1-.12*Math.sin(Math.PI*k))},function(){if(!hecho){reg=r;armar()}ry=INI;gira=false;pinta()});
     });
   }
-  function toque(){if(dos)cambiar(reg==='us'?'jp':'us');else q('[data-dar]').click()}
+  function toque(){if(dos)cambiar(otra());else q('[data-dar]').click()}
   E.addEventListener('pointerdown',function(e){if(gira)return;anim=null;vel=0;tocado=true;drag={x:e.clientX,y:e.clientY,u:e.clientX,m:0,ry:ry,rx:rx,t:performance.now()};E.setPointerCapture(e.pointerId);E.classList.add('drag')});
   E.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-drag.x,dy=e.clientY-drag.y,n=performance.now();drag.m=Math.max(drag.m,Math.abs(dx)+Math.abs(dy));ry=drag.ry+dx*.6;rx=Math.max(-30,Math.min(30,drag.rx-dy*.25));vel=(e.clientX-drag.u)*.6/Math.max(8,n-drag.t)*16;drag.u=e.clientX;drag.t=n;pinta()});
   function suelta(e){if(!drag)return;var d=drag;drag=null;E.classList.remove('drag');
@@ -552,7 +563,7 @@ function caja3d(g,host){
   host.querySelectorAll('[data-reg]').forEach(function(b){b.onclick=function(){cambiar(b.dataset.reg)}});
   q('[data-dar]').onclick=function(){if(gira)return;tocado=true;vel=0;ry=norm(ry);var fin=atras()?360:(ry>200?540:180);if(quieto){ry=fin;pinta();return}mover(ry,fin,650,function(){pinta()},function(){ry=norm(ry);pinta()})};
   q('[data-amp]').onclick=function(){var s=D[reg][atras()?'b':'f'];if(!s)return;$('lbImg').src=s;$('lbImg').alt=(atras()?'Contraportada de ':'Portada de ')+D[reg].t;$('lightbox').hidden=false};
-  cargar(reg).then(function(){if(!vivo())return;armar();if(dos)cargar(reg==='us'?'jp':'us');
+  cargar(reg).then(function(){if(!vivo())return;armar();V.slice(1).forEach(function(v){cargar(v[0])});
     if(!quieto){var t0=performance.now();(function f(t){if(tocado||!vivo())return;ry=INI+Math.sin((t-t0)/1100)*20;pinta();requestAnimationFrame(f)})(t0)}});
   function mide(){if(!vivo()){removeEventListener('resize',mide);return}if(!gira)armar()}
   addEventListener('resize',mide);
@@ -569,7 +580,7 @@ function open(id,push){
   var facts=fact('Año',g.anio)+fact('Género',g.genero)+fact('Desarrolladora',g.desarrolladora)+fact('Consola',CONSOLE_LABEL[g.consola]||g.consola);
   $('boleta').innerHTML=
     '<header class="b-head"><span class="pix">BOLETÍN DE CALIFICACIÓN</span><h1 id="sheetTitle">'+esc(g.titulo)+'</h1><span class="line">'+esc([CONSOLE_LABEL[g.consola]||g.consola,g.anio,g.desarrolladora].filter(Boolean).join(' · '))+'</span></header>'+
-    (REG[g.id]&&(REG[g.id].japon||REG[g.id].americana)?'<div id="caja3d"></div>':'<div class="covers">'+cov(g.portada,'Portada',g.titulo)+cov(g.contraportada,'Contraportada',g.titulo)+'</div>')+
+    (versDe(g.id).length?'<div id="caja3d"></div>':'<div class="covers">'+cov(g.portada,'Portada',g.titulo)+cov(g.contraportada,'Contraportada',g.titulo)+'</div>')+
     '<section class="myrate community" id="community" hidden></section>'+
     '<section class="myrate" id="myrate"></section>'+
     manualHtml(g,g.consola)+

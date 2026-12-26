@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "nota": "Juegos agregados fuera del panel. Si despues lo creas en el panel con el mismo id, manda la ficha del panel.",
+ "juegos": [
+  {
+   "id": "game:mortal-kombat-special-forces-playstation-2000",
+   "titulo": "Mortal Kombat: Special Forces",
+   "consola": "PlayStation",
+   "anio": "2000",
+   "genero": "Acción / aventura",
+   "desarrolladora": "Midway",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Versión US: Suelto ~US$23–30 / Completo ~US$60 / Nuevo ~US$170–185. Versión PAL: Suelto ~US$51 / Completo ~US$139 / Nuevo ~US$390",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Antes del primer torneo, Kano libera de una prisión de máxima seguridad a su banda, el Dragón Negro. El mayor Jax Briggs, de las Fuerzas Especiales, sale a vengar a sus compañeros caídos y a impedir que se queden con el Ojo de Chitian, un artefacto capaz de abrir portales a otros reinos.",
+   "curiosidades": [
+    "Es el primer juego de la saga en orden cronológico: ocurre antes de Mortal Kombat Mythologies: Sub-Zero.",
+    "John Tobias, cocreador de Mortal Kombat, dejó Midway en 1999 con el juego a medio hacer. Después dijo que nunca jugó la versión final.",
+    "Sonya Blade iba a ser jugable junto a Jax, pero la eliminaron cuando Tobias se fue.",
+    "También estaba planeado para Nintendo 64 y Dreamcast, pero solo salió en PlayStation.",
+    "La contraportada americana promete ocho niveles, pero el juego tiene cinco: el almacén, las alcantarillas, las torres, Sinkiang y Outworld.",
+    "Los jefes son No-Face, Tasia, Jarek, Tremor y Kano.",
+    "No tiene Fatalities y Jax no puede saltar.",
+    "Salió en Norteamérica el 29 de junio de 2000 a precio rebajado, US$19,99. A Europa llegó el 29 de septiembre.",
+    "La portada europea no es igual a la americana: Jax aparece en espejo, con el brazo de rayos al otro lado.",
+    "En 2025 volvió dentro de la recopilación Mortal Kombat: Legacy Kollection."
+   ],
+   "notaMundial": "Es uno de los Mortal Kombat peor recibidos: 28/100 en Metacritic. GameSpot le puso 2,1/10, IGN 3/10 y Electronic Gaming Monthly 1,5/10. MobyGames promedia 48% con 14 críticas.",
+   "halloween": false,
+   "portada": "img/cajas/mk-special-forces-ps1-us-libreto.jpg",
+   "contraportada": "img/cajas/mk-special-forces-ps1-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://vimm.net/manual/1149",
+   "manualFuente": "Vimm's Lair (inglés)",
+   "trucos": [
+    {
+     "nombre": "Activar los trucos",
+     "donde": "Menú de opciones, en Game Settings",
+     "seq": "←, →, L1, L2, R1, R2, ■, ●",
+     "efecto": "Suena una confirmación y aparece la opción de trucos: todas las armas con munición al máximo.",
+     "fuente": "CheatCC y SuperCheats",
+     "conf": true
+    },
+    {
+     "nombre": "Recargar energía",
+     "donde": "Durante el juego, con los trucos activados",
+     "seq": "✕, ✕, ✕, ■, ■, ■",
+     "efecto": "Llena las dos barras.",
+     "fuente": "SuperCheats y MKKomplete",
+     "conf": true
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Trucos sin código",
+     "donde": "Al terminar el juego",
+     "seq": "Termínalo en dificultad media o más alta y guarda la partida",
+     "efecto": "Puedes activar los trucos en Game Settings y empezar con 999 balas, todas las armas y todos los combos.",
+     "fuente": "CheatCC y Cheat Happens",
+     "conf": true
+    }
+   ],
+   "actualizado": 1798288800000,
+   "huella": "mksf-ps1-1"
+  }
+ ]
+}
