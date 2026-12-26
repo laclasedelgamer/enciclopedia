@@ -1,0 +1,8 @@
+﻿CAJAS 3D - 7 juegos de NES
+
+COMO SUBIR
+1. Descomprime el zip.
+2. Copia todo dentro de Documentos\GitHub\enciclopedia.
+   Acepta combinar la carpeta img y reemplazar index.html y portadas.json. No borres tu carpeta img.
+3. En GitHub Desktop: Commit to main y luego Push origin.
+No hay que actualizar Firebase. Contra III sigue incluido.

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "nota": "Cajas 3D por region. Archivo aparte: el panel no lo pisa. Cada juego usa su id de catalogo.json. La portada americana es la del catalogo.",
+ "nota": "Cajas 3D. Archivo aparte: el panel no lo pisa. Cada juego usa su id de catalogo.json. Con americana y japon se puede cambiar de version; con una sola, la caja solo gira. Si falta portada o contraportada se usa la del catalogo.",
  "juegos": {
   "game:contra-iii-the-alien-wars-snes-1992": {
    "americana": {
@@ -13,6 +13,70 @@
     "contraportada": "img/japon/contra-iii-snes-contraportada.jpg",
     "lomo": "img/japon/contra-iii-snes-lomo.jpg",
     "color": "#5c1018"
+   }
+  },
+  "game:a-nightmare-on-elm-street-nes-1990": {
+   "americana": {
+    "portada": "img/cajas/nightmare-nes-us.jpg",
+    "lomo": "img/cajas/nightmare-nes-lomo-us.jpg",
+    "color": "#0a0a0a"
+   }
+  },
+  "game:alien3-nes-1993": {
+   "americana": {
+    "portada": "img/cajas/alien3-nes-us.jpg",
+    "lomo": "img/cajas/alien3-nes-lomo-us.jpg",
+    "lomo2": "img/cajas/alien3-nes-lomo2-us.jpg",
+    "color": "#0a0a0a"
+   }
+  },
+  "game:back-to-the-future-ii-iii-nes-1990": {
+   "americana": {
+    "portada": "img/cajas/bttf-nes-us.jpg",
+    "lomo": "img/cajas/bttf-nes-lomo-us.jpg",
+    "color": "#1a2590"
+   }
+  },
+  "game:battletoads-double-dragon-nes-1993": {
+   "americana": {
+    "portada": "img/cajas/battletoads-dd-nes-us.jpg",
+    "lomo": "img/cajas/battletoads-dd-nes-lomo-us.jpg",
+    "color": "#4b3f83"
+   }
+  },
+  "game:battletoads-nes-1991": {
+   "americana": {
+    "portada": "img/cajas/battletoads-nes-us.jpg",
+    "lomo": "img/cajas/battletoads-nes-lomo-us.jpg",
+    "color": "#10142c"
+   },
+   "japon": {
+    "titulo": "Battletoads (バトルトード)",
+    "portada": "img/cajas/battletoads-nes-jp.jpg",
+    "contraportada": "img/cajas/battletoads-nes-jp-atras.jpg",
+    "lomo": "img/cajas/battletoads-nes-lomo-jp.jpg",
+    "color": "#8a9a6a"
+   }
+  },
+  "game:adventures-of-dino-riki-nes-1989": {
+   "americana": {
+    "lomo": "img/cajas/dino-riki-nes-lomo-us.jpg",
+    "color": "#1f86d8"
+   },
+   "japon": {
+    "titulo": "Shin Jinrui (新人類)",
+    "portada": "img/cajas/dino-riki-nes-jp.jpg",
+    "contraportada": "img/cajas/dino-riki-nes-jp-atras.jpg",
+    "lomo": "img/cajas/dino-riki-nes-lomo-jp.jpg",
+    "color": "#8fa0ab"
+   }
+  },
+  "game:armadillo-fc-1991": {
+   "japon": {
+    "titulo": "Armadillo (アルマジロ)",
+    "lomo": "img/cajas/armadillo-nes-lomo-jp.jpg",
+    "lomo2": "img/cajas/armadillo-nes-lomo2-jp.jpg",
+    "color": "#e4e0d6"
    }
   }
  }
