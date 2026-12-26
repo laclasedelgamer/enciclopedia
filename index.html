@@ -95,6 +95,10 @@ button,input,select{font:inherit;color:inherit}
 .cover .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-pixel);font-size:9px;color:var(--muted);text-align:center;padding:10px}
 .chip{position:absolute;left:6px;top:6px;font-family:var(--f-pixel);font-size:7px;padding:5px 6px;border-radius:3px;background:rgba(23,19,15,.88);color:var(--gold);letter-spacing:.04em}
 .badge-new{position:absolute;right:6px;top:6px;font-family:var(--f-pixel);font-size:7px;padding:5px 6px;border-radius:3px;background:var(--red);color:var(--ink)}
+.puesto{position:absolute;right:6px;top:6px;min-width:36px;height:36px;padding:0 6px;border-radius:18px;display:grid;place-items:center;font-weight:800;font-size:15px;font-variant-numeric:tabular-nums;background:var(--surface2);color:var(--ink);border:2px solid rgba(255,255,255,.35)}
+.puesto.p1,.puesto.p2,.puesto.p3{min-width:44px;height:44px;border-radius:22px;font-size:18px;color:#1c1712;border-color:#1c1712}
+.puesto.p1{background:#F2B632}.puesto.p2{background:#CBD0D4}.puesto.p3{background:#D08A4E}
+.top-nota{grid-column:1/-1;margin:0;font-size:14px;color:var(--muted);line-height:1.5}
 .stamp{position:absolute;right:6px;bottom:6px;min-width:34px;height:34px;border-radius:50%;background:var(--red);color:var(--ink);display:grid;place-items:center;font-weight:800;font-size:13px;border:2px solid var(--ink);transform:rotate(-8deg);font-variant-numeric:tabular-nums}
 .pills{position:absolute;left:6px;bottom:6px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 .own,.mine,.done,.played{font-size:11px;font-weight:700;padding:3px 7px;border-radius:999px;font-variant-numeric:tabular-nums}
@@ -321,6 +325,7 @@ h2.sec{margin:0 0 10px;font-family:var(--f-pixel);font-size:11px;color:var(--gol
       <input id="q" type="search" placeholder="Buscar juego, género o empresa…" autocomplete="off" aria-label="Buscar">
       <select id="sort" aria-label="Ordenar">
         <option value="alpha">A – Z</option>
+        <option value="f:__top">🏆 Mejores calificaciones comunidad</option>
         <option value="recent">Más recientes</option>
         <option value="year">Por año</option>
         <option value="mine">Mi nota</option>
@@ -357,7 +362,7 @@ var CONSOLE_LABEL={'Famicom Disk System':'Famicom Disk','Sega Genesis':'Sega Gen
 function buildTabs(){
   var seen={};state.games.forEach(function(g){if(g.consola)seen[g.consola]=1});
   var cons=Object.keys(seen).sort(function(a,b){var i=CONSOLE_ORDER.indexOf(a),j=CONSOLE_ORDER.indexOf(b);return (i<0?99:i)-(j<0?99:j)||a.localeCompare(b)});
-  return [['','Todas'],['__rated','★ Mis notas'],['__played','🎮 Jugados'],['__done','🏁 Terminados'],['__mine','✔ Lo tengo']].concat(cons.map(function(c){return [c,CONSOLE_LABEL[c]||c]}),[['__fat','☠ Fatality'],['__hw','🎃 Halloween']]);
+  return [['','Todas'],['__top','🏆 Mejores calificaciones comunidad'],['__rated','★ Mis notas'],['__played','🎮 Jugados'],['__done','🏁 Terminados'],['__mine','✔ Lo tengo']].concat(cons.map(function(c){return [c,CONSOLE_LABEL[c]||c]}),[['__fat','☠ Fatality'],['__hw','🎃 Halloween']]);
 }
 
 function lsGet(k,d){try{var v=localStorage.getItem(LS+k);return v==null?d:JSON.parse(v)}catch(e){return d}}
@@ -386,14 +391,21 @@ function addExtras(data,x){
   var l=Array.isArray(data)?data:(data.juegos||(data.juegos=[])),hay={};l.forEach(function(g){hay[g.id]=1});
   x.juegos.forEach(function(g){if(!hay[g.id])l.push(g)});
 }
+/* Portadas sin fondo blanco (limpias.json): cambia la foto original por su versión recortada. */
+function sinFondo(data,x){
+  var m=x&&x.imagenes;if(!m)return;
+  (Array.isArray(data)?data:(data.juegos||[])).forEach(function(g){if(m[g.portada])g.portada=m[g.portada];if(m[g.contraportada])g.contraportada=m[g.contraportada]});
+}
 function load(manual){
   $('refreshBtn').disabled=true;
   var mans=fetch(MAN_URL+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   var regs=fetch('portadas.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   var exs=fetch('juegos-extra.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
+  var lims=fetch('limpias.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   return fetch(CATALOG_URL+'?t='+Date.now(),{cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
     .then(function(data){return exs.then(function(x){addExtras(data,x);return data})})
+    .then(function(data){return lims.then(function(x){sinFondo(data,x);return data})})
     .then(function(data){return mans.then(function(m){addManuals(data,m);return data})})
     .then(function(data){return regs.then(function(x){REG=(x&&x.juegos)||lsGet('portadas',{});if(x)lsSet('portadas',REG);return data})})
     .then(function(data){apply(data);lsSet('cache',data);if(manual)toast('Catálogo al día: '+state.games.length+' juegos')})
@@ -431,10 +443,18 @@ function markAllSeen(){var k={};state.games.forEach(function(g){k[g.id]=fp(g)});
 function markOneSeen(g){if(!state.known)state.known={};state.known[g.id]=fp(g);lsSet('known',state.known)}
 
 /* ---------- filtros ---------- */
+/* Ranking de la comunidad: juegos con TOP_VOTOS votos o más, por promedio; si empatan, primero el que tiene más votos. */
+var TOP_MAX=50,TOP_VOTOS=2;
+function calcTop(){
+  var l=[];state.games.forEach(function(g){var x=cloud.stats[cid(g.id)];if(x&&x.v>=TOP_VOTOS)l.push({id:g.id,n:x.s/x.v,v:x.v,t:norm(g.titulo)})});
+  l.sort(function(a,b){return b.n-a.n||b.v-a.v||a.t.localeCompare(b.t)});
+  state.top={};l.slice(0,TOP_MAX).forEach(function(e,i){state.top[e.id]=i+1});
+}
 function matches(g,f){
   if(!f)return true;
   if(f==='__hw')return !!g.halloween;
   if(f==='__fat')return !!fatOf(g);
+  if(f==='__top')return !!(state.top&&state.top[g.id]);
   if(f==='__mine')return !!state.owned[g.id];
   if(f==='__done')return state.play[g.id]==='done';
   if(f==='__played')return state.play[g.id]==='played';
@@ -443,12 +463,13 @@ function matches(g,f){
   return g.consola===f;
 }
 function renderTabs(){
+  calcTop();
   var tabs=buildTabs();
   if(Object.keys(state.newIds).length)tabs.splice(1,0,['__new','★ Novedades']);
   var html=tabs.map(function(t){
     var n=state.games.filter(function(g){return matches(g,t[0])}).length;
     if(!n&&t[0]&&(t[0].indexOf('__')!==0||t[0]==='__hw'||t[0]==='__fat')&&t[0]!==state.filter)return '';
-    var cls={'__hw':' hw','__fat':' fat','__mine':' t-own t-sep','__done':' t-done','__played':' t-played'}[t[0]]||'';
+    var cls={'__top':' top','__hw':' hw','__fat':' fat','__mine':' t-own t-sep','__done':' t-done','__played':' t-played'}[t[0]]||'';
     return '<button type="button" class="tab'+cls+'" data-f="'+esc(t[0])+'" aria-pressed="'+(state.filter===t[0])+'">'+esc(t[1])+'<span class="n">'+n+'</span></button>';
   }).join('');
   $('tabs').innerHTML=html;
@@ -462,15 +483,19 @@ function fillSortCons(){
   og.innerHTML='<option value="c:">Todas las consolas</option>'+cons.map(function(c){return '<option value="c:'+esc(c)+'">'+esc(CONSOLE_LABEL[c]||c)+'</option>'}).join('');
   syncSortSel();
 }
-function syncSortSel(){var sel=$('sort');var isCons=state.filter&&state.filter.indexOf('__')!==0;sel.value=isCons?'c:'+state.filter:state.sort;if(sel.selectedIndex<0)sel.value=state.sort}
+function syncSortSel(){var sel=$('sort');var isCons=state.filter&&state.filter.indexOf('__')!==0;sel.value=isCons?'c:'+state.filter:state.filter==='__top'?'f:__top':state.sort;if(sel.selectedIndex<0)sel.value=state.sort}
 $('tabs').addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;state.filter=b.dataset.f;lsSet('filter',state.filter.indexOf('__new')===0?'':state.filter);renderTabs();render()});
 $('q').addEventListener('input',function(){state.q=this.value;render()});
 $('sort').value=state.sort;
 $('sort').addEventListener('change',function(){
   if(this.value.indexOf('c:')===0){state.filter=this.value.slice(2);lsSet('filter',state.filter);renderTabs();render();return}
-  state.sort=this.value;lsSet('sort',state.sort);render()});
+  if(this.value.indexOf('f:')===0){state.filter=this.value.slice(2);lsSet('filter',state.filter);renderTabs();render();return}
+  state.sort=this.value;lsSet('sort',state.sort);
+  if(state.filter==='__top'){state.filter='';lsSet('filter','');renderTabs()} // otro orden: se sale del ranking
+  render()});
 
 function visible(){
+  var esTop=state.filter==='__top';if(esTop)calcTop();
   var q=norm(state.q).trim();
   var list=state.games.filter(function(g){
     if(!matches(g,state.filter))return false;
@@ -485,21 +510,23 @@ function visible(){
     community:function(a,b){var x=comm(a.id),y=comm(b.id);return (y?y.avg:0)-(x?x.avg:0)||(y?y.v:0)-(x?x.v:0)||norm(a.titulo).localeCompare(norm(b.titulo))},
     mine:function(a,b){return (state.mine[b.id]||0)-(state.mine[a.id]||0)||norm(a.titulo).localeCompare(norm(b.titulo))}
   }[state.sort]||function(){return 0};
-  return list.sort(by);
+  return list.sort(esTop?function(a,b){return state.top[a.id]-state.top[b.id]}:by);
 }
 function render(){
   var list=visible();
   $('count').innerHTML='<b>'+list.length+'</b> de '+state.games.length+' juegos';
   if(!list.length){
-    $('grid').innerHTML='<div class="empty"><span class="pix">GAME OVER</span>'+(state.filter==='__mine'?'Aún no marcas juegos como tuyos. Abre una ficha y toca “Lo tengo”.':state.filter==='__done'?'Aún no marcas juegos terminados. Abre una ficha y toca “Terminado”.':state.filter==='__played'?'Aún no marcas juegos jugados. Abre una ficha y toca “Jugado”.':state.filter==='__rated'?'Aún no calificas ningún juego. Abre una ficha y toca las estrellas.':state.filter==='__fat'?'Cargando los Fatalities…':'Ningún juego coincide con tu búsqueda.')+'</div>';return;
+    $('grid').innerHTML='<div class="empty"><span class="pix">GAME OVER</span>'+(state.filter==='__mine'?'Aún no marcas juegos como tuyos. Abre una ficha y toca “Lo tengo”.':state.filter==='__done'?'Aún no marcas juegos terminados. Abre una ficha y toca “Terminado”.':state.filter==='__played'?'Aún no marcas juegos jugados. Abre una ficha y toca “Jugado”.':state.filter==='__rated'?'Aún no calificas ningún juego. Abre una ficha y toca las estrellas.':state.filter==='__top'?(state.q?'Ningún juego del ranking coincide con tu búsqueda.':'Aún no hay juegos con '+TOP_VOTOS+' votos o más. Abre una ficha y califícala.'):state.filter==='__fat'?'Cargando los Fatalities…':'Ningún juego coincide con tu búsqueda.')+'</div>';return;
   }
-  $('grid').innerHTML=list.map(function(g){
+  var top=state.filter==='__top';
+  $('grid').innerHTML=(top?'<p class="top-nota">Los '+Object.keys(state.top).length+' juegos mejor calificados por los usuarios. Entran los que tienen '+TOP_VOTOS+' votos o más; si empatan, va primero el que tiene más votos.</p>':'')+list.map(function(g){
+    var pos=top?state.top[g.id]:0;
     return '<button type="button" class="card" data-id="'+esc(g.id)+'">'+
       '<div class="cover">'+(g.portada?'<img loading="lazy" decoding="async" src="'+esc(g.portada)+'" alt="Portada de '+esc(g.titulo)+'">':'<span class="ph">SIN PORTADA</span>')+
       '<span class="chip">'+esc(CONSOLE_LABEL[g.consola]||g.consola||'—')+'</span>'+
-      (state.newIds[g.id]?'<span class="badge-new">NUEVO</span>':'')+
+      (pos?'<span class="puesto p'+pos+'" aria-label="Puesto '+pos+'">'+pos+'º</span>':state.newIds[g.id]?'<span class="badge-new">NUEVO</span>':'')+
       ((state.owned[g.id]||state.mine[g.id]||state.play[g.id])?'<span class="pills">'+(state.mine[g.id]?'<span class="mine">Tú: '+state.mine[g.id]+'</span>':'')+(state.play[g.id]==='done'?'<span class="done">🏁 Terminado</span>':state.play[g.id]==='played'?'<span class="played">🎮 Jugado</span>':'')+(state.owned[g.id]?'<span class="own">✔ Lo tengo</span>':'')+'</span>':'')+
-      '</div><span class="ttl">'+esc(g.titulo)+'</span><span class="sub">'+esc([g.anio,g.genero].filter(Boolean).join(' · '))+(comm(g.id)?' · <span title="Nota de la comunidad">👥 '+comm(g.id).avg+'</span>':'')+'</span></button>';
+      '</div><span class="ttl">'+esc(g.titulo)+'</span><span class="sub">'+esc([g.anio,g.genero].filter(Boolean).join(' · '))+(comm(g.id)?' · <span title="Nota de la comunidad">👥 '+comm(g.id).avg+(top?' · '+comm(g.id).v+(comm(g.id).v===1?' voto':' votos'):'')+'</span>':'')+'</span></button>';
   }).join('');
 }
 $('grid').addEventListener('click',function(e){var c=e.target.closest('.card');if(c)open(c.dataset.id,true)});
@@ -712,7 +739,7 @@ function initCloud(){
       var auth=firebase.auth();cloud.db=firebase.firestore();
       if(cfg.emulator){auth.useEmulator('http://127.0.0.1:9099');cloud.db.useEmulator('127.0.0.1',8080)}
       cloud.on=true;
-      var sel=$('sort');if(!sel.querySelector('option[value="community"]')){var o=document.createElement('option');o.value='community';o.textContent='Mejor nota comunidad';sel.insertBefore(o,$('sortCons'));syncSortSel()}
+      var sel=$('sort');if(!sel.querySelector('option[value="community"]')){var o=document.createElement('option');o.value='community';o.textContent='Por nota comunidad';sel.insertBefore(o,$('sortCons'));syncSortSel()}
       fetchStats();
       cloud.authed=auth.signInAnonymously().then(function(c){cloud.uid=c.user.uid});
       // No se devuelve esta cadena: cloud.ready debe quedar listo antes de activar claves
@@ -758,7 +785,7 @@ function fetchStats(){
   if(!cloud.on)return Promise.resolve();
   return cloud.db.doc('stats/global').get().then(function(s){
     cloud.stats=(s.exists&&s.data().j)||{};lsSet('stats',cloud.stats);
-    render();if(current)renderCommunity(current);
+    renderTabs();render();if(current)renderCommunity(current);
   }).catch(function(e){console.warn(e)});
 }
 function sendVote(id,nota){
