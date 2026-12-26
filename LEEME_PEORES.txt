@@ -1,4 +1,4 @@
-RANKING: PEORES CALIFICACIONES COMUNIDAD
+RANKING: PEORES CALIFICACIONES COMUNIDAD (sin Game & Watch ni Tiger en los dos rankings)
 
 1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia (reemplaza index.html).
 2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.
