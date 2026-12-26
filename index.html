@@ -236,6 +236,7 @@ h2.sec{margin:0 0 10px;font-family:var(--f-pixel);font-size:11px;color:var(--gol
 .c3{position:relative;transform-style:preserve-3d;will-change:transform}
 .c3-cara{position:absolute;left:50%;top:50%;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .c3-cara img{width:100%;height:100%;display:block;object-fit:fill;pointer-events:none}
+.c3-falta{position:absolute;inset:0;display:grid;place-items:center;padding:16px;text-align:center;font-size:14px;color:#fff}
 .c3-luz{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
 .c3-fila{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .c3-fila .btn{min-height:44px;justify-content:center;text-align:center}
@@ -504,17 +505,17 @@ function render(){
 $('grid').addEventListener('click',function(e){var c=e.target.closest('.card');if(c)open(c.dataset.id,true)});
 
 /* ---------- caja 3D con versión americana, europea y japonesa (portadas.json) ---------- */
-var REG={},VERS=[['us','americana','Americana','En América: '],['eu','europa','Europea','En Europa: '],['jp','japon','Japonesa','En Japón: ']];
+var REG={},VERS=[['us','americana','Americana','En América: '],['eu','europa','Europea','En Europa: '],['jp','japon','Japonesa','En Japón: '],['dx','deluxe','Deluxe','Edición Deluxe: ']];
 function versDe(id){var x=REG[id]||{};return VERS.filter(function(v){return x[v[1]]})}
 function caja3d(g,host){
   // La portada del catálogo sirve de respaldo para la primera versión (la americana, si existe).
   var x=REG[g.id],V=versDe(g.id),dos=V.length>1,D={};
-  V.forEach(function(v,i){var d=x[v[1]];D[v[0]]={t:d.titulo||g.titulo,f:d.portada||(i?'':g.portada),b:d.contraportada||(i?'':g.contraportada),l:d.lomo,m:d.lomo2||d.lomo,c:d.color||'#17120f',n:v[3]}});
+  V.forEach(function(v,i){var d=x[v[1]];D[v[0]]={t:d.titulo||g.titulo,f:d.portada||(i?'':g.portada),b:d.contraportada||(i?'':g.contraportada),l:d.lomo,m:d.lomo2||d.lomo,c:d.color||'#17120f',n:d.prefijo||v[3],e:d.etiqueta||v[2]}});
   function otra(){for(var i=0;i<V.length;i++)if(V[i][0]===reg)return V[(i+1)%V.length][0]}
   var quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,reg=V[0][0],INI=22,ry=INI,rx=-6,vel=0,anim=null,tocado=false,drag=null,gira=false,luces=[];
   host.innerHTML='<div class="c3-esc" tabindex="0" role="group" aria-label="Caja del juego en 3D. Flechas para girarla, Enter para '+(dos?'cambiar de versión':'darla vuelta')+'"><div class="c3"></div></div>'+
-    '<p class="c3-nom" aria-live="polite"></p><p class="c3-ayuda">Desliza para girar la caja · Tócala para '+(dos?'cambiar de país':'darla vuelta')+'</p>'+
-    (dos?'<div class="regsel" role="group" aria-label="Versión de la caja">'+V.map(function(v){return '<button type="button" data-reg="'+v[0]+'">'+v[2]+'</button>'}).join('')+'</div>':'')+
+    '<p class="c3-nom" aria-live="polite"></p><p class="c3-ayuda">Desliza para girar la caja · Tócala para '+(dos?'cambiar de versión':'darla vuelta')+'</p>'+
+    (dos?'<div class="regsel" role="group" aria-label="Versión de la caja">'+V.map(function(v){return '<button type="button" data-reg="'+v[0]+'">'+esc(D[v[0]].e)+'</button>'}).join('')+'</div>':'')+
     '<div class="c3-fila"><button type="button" class="btn" data-dar>Ver contraportada</button><button type="button" class="btn" data-amp>🔍 Ampliar</button></div>';
   var q=function(s){return host.querySelector(s)},E=q('.c3-esc'),C=q('.c3');
   function vivo(){return document.body.contains(host)}
@@ -522,6 +523,7 @@ function caja3d(g,host){
   function cara(w,h,tr,src,alt,ang){
     var e=document.createElement('div');e.className='c3-cara';e.style.cssText='width:'+w+'px;height:'+h+'px;margin:'+(-h/2)+'px 0 0 '+(-w/2)+'px;transform:'+tr+';background:'+D[reg].c;
     if(src){var i=new Image();i.src=src;i.alt=alt;e.appendChild(i)}
+    else if(ang===180)e.innerHTML='<span class="c3-falta">Contraportada pendiente</span>';
     if(ang!=null){var l=document.createElement('div');l.className='c3-luz';e.appendChild(l);luces.push([l,ang])}
     C.appendChild(e);
   }

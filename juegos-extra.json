@@ -65,6 +65,41 @@
    ],
    "actualizado": 1798288800000,
    "huella": "mksf-ps1-1"
+  },
+  {
+   "id": "game:mortal-kombat-legacy-kollection-switch-2025",
+   "titulo": "Mortal Kombat: Legacy Kollection",
+   "consola": "Switch",
+   "anio": "2025",
+   "genero": "Recopilación / lucha",
+   "desarrolladora": "Digital Eclipse (editado por Atari)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Edición normal: Suelto ~US$30 / Completo ~US$33–37 / Nuevo ~US$44. Edición Deluxe: Completo ~US$45 / Nuevo ~US$55–57. Al lanzamiento costaban US$49,99 y US$69,99",
+   "disponibilidad": "En tiendas",
+   "historia": "No cuenta una sola historia: reúne los Mortal Kombat clásicos de arcade, consolas y portátiles, desde el primero hasta Mortal Kombat 4, más las aventuras de Sub-Zero y Jax. Entre combate y combate puedes recorrer una línea de tiempo interactiva con entrevistas a sus creadores, que muestra cómo nació la saga.",
+   "curiosidades": [
+    "La Edición Deluxe agrega caja SteelBook, minimarquesinas, imán, póster, tarjeta lenticular, folletos de arcade y tarjetas de gabinete.",
+    "Hay una tercera edición, la Kollector’s Edition, con una estatua de Goro que sostiene el control, una ficha de arcade, un libro de arte y pines.",
+    "El juego salió en digital el 30 de octubre de 2025. Las ediciones físicas llegaron en diciembre.",
+    "Incluye la primera versión pública de Ultimate Mortal Kombat 3 “WaveNet”.",
+    "Trae dos juegos que también están en esta enciclopedia: Mortal Kombat Mythologies: Sub-Zero y Mortal Kombat: Special Forces, ambos de PlayStation.",
+    "Tiene un modo Fatality Trainer para practicar los remates.",
+    "Los personajes y menús ocultos se pueden activar desde las opciones, sin códigos.",
+    "Para tener Mortal Kombat 4 en Switch hay que descargar los parches que salieron después del lanzamiento.",
+    "Al lanzamiento, en Switch costaba US$10 menos que en Switch 2, tanto en la edición normal como en la Deluxe."
+   ],
+   "notaMundial": "Tuvo críticas favorables. En Metacritic tiene 78/100 en Switch 2 y 84/100 en PS5. GameSpot le dio 9/10, IGN 8/10 y Nintendo Life 7/10. Ganó Juego de Pelea del Año en los premios D.I.C.E. Al salir recibió quejas por retraso en los controles y audio distorsionado.",
+   "halloween": false,
+   "portada": "img/cajas/mk-legacy-kollection-switch-portada.jpg",
+   "contraportada": "img/cajas/mk-legacy-kollection-switch-contra.jpg",
+   "youtubeUrl": "",
+   "trucos": [],
+   "secretos": [],
+   "actualizado": 1798290000000,
+   "huella": "mklk-switch-1"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "nota": "Cajas 3D. Archivo aparte: el panel no lo pisa. Cada juego usa su id. Versiones posibles: americana, europa y japon. Con dos o mas se puede elegir; con una sola, la caja solo gira. Si falta portada o contraportada se usa la del catalogo.",
+ "nota": "Cajas 3D. Archivo aparte: el panel no lo pisa. Cada juego usa su id. Versiones posibles: americana, europa, japon y deluxe. Con dos o mas se puede elegir; con una sola, la caja solo gira. \"etiqueta\" cambia el texto del boton y \"prefijo\" el de abajo de la caja. Si falta portada o contraportada se usa la del catalogo (solo en la primera version).",
  "juegos": {
   "game:contra-iii-the-alien-wars-snes-1992": {
    "americana": {
@@ -92,6 +92,22 @@
     "contraportada": "img/cajas/mk-special-forces-ps1-eu-contra.jpg",
     "lomo": "img/cajas/mk-special-forces-ps1-eu-lomo.jpg",
     "color": "#38393b"
+   }
+  },
+  "game:mortal-kombat-legacy-kollection-switch-2025": {
+   "americana": {
+    "etiqueta": "Normal",
+    "prefijo": "Edición normal: ",
+    "portada": "img/cajas/mk-legacy-kollection-switch-portada.jpg",
+    "contraportada": "img/cajas/mk-legacy-kollection-switch-contra.jpg",
+    "lomo": "img/cajas/mk-legacy-kollection-switch-lomo.jpg",
+    "color": "#8d9295"
+   },
+   "deluxe": {
+    "portada": "img/cajas/mk-legacy-kollection-switch-deluxe.jpg",
+    "lomo": "img/cajas/mk-legacy-kollection-switch-deluxe-lomo.jpg",
+    "color": "#1c0208",
+    "contraportada": "img/cajas/mk-legacy-kollection-switch-deluxe-contra.jpg"
    }
   }
  }

@@ -1,0 +1,9 @@
+MORTAL KOMBAT: LEGACY KOLLECTION (Nintendo Switch) - ficha nueva + caja 3D normal y Deluxe
+
+1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia
+   (acepta combinar img y reemplazar index.html, portadas.json y juegos-extra.json).
+2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.
+
+La contraportada Deluxe es la de PS5 (falta la de Switch).
+Pendiente: lomo real de la edicion normal
+(el que trae es provisional, armado con el logo y el titulo).
