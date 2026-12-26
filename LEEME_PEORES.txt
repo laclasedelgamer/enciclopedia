@@ -1,0 +1,6 @@
+RANKING: PEORES CALIFICACIONES COMUNIDAD
+
+1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia (reemplaza index.html).
+2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.
+
+Para cambiar la regla: en index.html, LOW_NOTA=4 (nota maxima) y TOP_VOTOS=2 (votos minimos, vale para los dos rankings).
