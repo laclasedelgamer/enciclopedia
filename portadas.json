@@ -109,6 +109,26 @@
     "color": "#1c0208",
     "contraportada": "img/cajas/mk-legacy-kollection-switch-deluxe-contra.jpg"
    }
+  },
+  "game:mortal-kombat-legacy-kollection-switch2-2025": {
+   "americana": {
+    "portada": "img/cajas/mk-legacy-kollection-switch2-us.jpg",
+    "contraportada": "img/cajas/mk-legacy-kollection-switch2-contra.jpg",
+    "lomo": "img/cajas/mk-legacy-kollection-switch2-lomo.jpg",
+    "color": "#de2628"
+   },
+   "europa": {
+    "portada": "img/cajas/mk-legacy-kollection-switch2-eu.jpg",
+    "contraportada": "img/cajas/mk-legacy-kollection-switch2-contra.jpg",
+    "lomo": "img/cajas/mk-legacy-kollection-switch2-lomo.jpg",
+    "color": "#de2628"
+   },
+   "deluxe": {
+    "portada": "img/cajas/mk-legacy-kollection-switch2-deluxe.jpg",
+    "contraportada": "img/cajas/mk-legacy-kollection-switch-deluxe-contra.jpg",
+    "lomo": "img/cajas/mk-legacy-kollection-switch2-deluxe-lomo.jpg",
+    "color": "#1c0208"
+   }
   }
  }
 }
