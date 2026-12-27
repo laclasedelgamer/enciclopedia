@@ -1,0 +1,8 @@
+BANANA PRINCE, JOURNEY TO SILIUS, TETRIS 2 (NES) y FATAL FURY 2 (SNES) - fichas nuevas con caja 3D
+
+1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia
+   (acepta combinar img y reemplazar juegos-extra.json y portadas.json).
+2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.
+
+Pendiente: contraportadas japonesas de los cuatro; lomos de Banana Prince (Japon),
+Rough World (Japon) y Tetris 2 (americana).

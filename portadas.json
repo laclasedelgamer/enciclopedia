@@ -143,6 +143,61 @@
     "lomo": "img/cajas/mk1-snes-jp-lomo.jpg",
     "color": "#141a2c"
    }
+  },
+  "game:banana-prince-nes-1992": {
+   "europa": {
+    "etiqueta": "Alemana",
+    "prefijo": "En Alemania: ",
+    "portada": "img/cajas/banana-prince-nes-eu.jpg",
+    "contraportada": "img/cajas/banana-prince-nes-eu-contra.jpg",
+    "lomo": "img/cajas/banana-prince-nes-eu-lomo.jpg",
+    "color": "#f2dc00"
+   },
+   "japon": {
+    "titulo": "Bananan Ōji no Daibōken (バナナン王子の大冒険)",
+    "portada": "img/cajas/banana-prince-nes-jp.jpg",
+    "color": "#e6d21e"
+   }
+  },
+  "game:journey-to-silius-nes-1990": {
+   "americana": {
+    "portada": "img/cajas/journey-silius-nes-us.jpg",
+    "contraportada": "img/cajas/journey-silius-nes-us-contra.jpg",
+    "lomo": "img/cajas/journey-silius-nes-us-lomo.jpg",
+    "color": "#0a0a0a"
+   },
+   "japon": {
+    "titulo": "Rough World (ラフワールド)",
+    "portada": "img/cajas/journey-silius-nes-jp.jpg",
+    "color": "#16264f"
+   }
+  },
+  "game:tetris-2-nes-1993": {
+   "americana": {
+    "portada": "img/cajas/tetris-2-nes-us.jpg",
+    "contraportada": "img/cajas/tetris-2-nes-us-contra.jpg",
+    "color": "#cf120c"
+   },
+   "japon": {
+    "titulo": "Tetris Flash (テトリスフラッシュ)",
+    "portada": "img/cajas/tetris-2-nes-jp.jpg",
+    "lomo": "img/cajas/tetris-2-nes-jp-lomo.jpg",
+    "color": "#3f74a8"
+   }
+  },
+  "game:fatal-fury-2-snes-1994": {
+   "americana": {
+    "portada": "img/cajas/fatal-fury-2-snes-us.jpg",
+    "contraportada": "img/cajas/fatal-fury-2-snes-us-contra.jpg",
+    "lomo": "img/cajas/fatal-fury-2-snes-us-lomo.jpg",
+    "color": "#0f0d12"
+   },
+   "japon": {
+    "titulo": "Garō Densetsu 2: Aratanaru Tatakai (餓狼伝説2 新たなる闘い)",
+    "portada": "img/cajas/fatal-fury-2-snes-jp.jpg",
+    "lomo": "img/cajas/fatal-fury-2-snes-jp-lomo.jpg",
+    "color": "#8f1d1a"
+   }
   }
  }
 }

@@ -147,6 +147,200 @@
    "secretos": [],
    "actualizado": 1798385400000,
    "huella": "lethal-snes-1"
+  },
+  {
+   "id": "game:banana-prince-nes-1992",
+   "titulo": "Banana Prince",
+   "consola": "NES",
+   "anio": "1992",
+   "genero": "Plataformas",
+   "desarrolladora": "KID (editado por Takara)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Raro",
+   "precio": "Versión alemana: Suelto ~US$76–96 / Completo ~US$235–276 / Nuevo ~US$462–474",
+   "disponibilidad": "Difícil de conseguir",
+   "historia": "El pacífico Reino Banana es atacado de un día para otro por el malvado rey Pimiento Verde y su ejército de verduras. Arrasan con todo y se llevan las tres copas sagradas. El Príncipe Banana jura recuperarlas y reconstruir su reino, y parte con sus aliados en un largo viaje por siete mundos. En vez de solo saltar, planta semillas: de ellas crecen flores por las que puede trepar para llegar más alto.",
+   "curiosidades": [
+    "En Occidente solo salió en Alemania, con los textos en alemán. Por eso es una de las piezas buscadas de la NES europea.",
+    "En Japón se llama Bananan Ōji no Daibōken (La gran aventura del príncipe Bananan) y salió el 20 de diciembre de 1991.",
+    "El protagonista cambió por completo: en Japón tiene el pelo negro y un casco con cuernos de banana; en Alemania es rubio y lleva el pelo atado.",
+    "La caja japonesa le da el crédito de planificación y supervisión a Yasushi Akimoto, el productor que años después creó el grupo AKB48.",
+    "Entre etapas apareces en un programa de concursos: si respondes bien las preguntas, avanzas a otro nivel. Las preguntas también son distintas en la versión alemana.",
+    "Las contraseñas no usan letras, sino dibujos de bananas: doblada, a medio pelar, pelada y aplastada.",
+    "Lo hizo KID, el mismo estudio de Kick Master y G.I. Joe para NES.",
+    "La caja avisa que no funciona en las NES de la versión Mattel, que usaban otro bloqueo regional."
+   ],
+   "notaMundial": "La crítica de su época quedó dividida: Famitsu le dio 20/40, la revista alemana Video Games 71%, Mega Fun 64/100 y ASM 6/12. Con los años mejoró su fama: los análisis retrospectivos destacan sus gráficos, su sonido y la idea de plantar semillas, y Game Freaks 365 lo comparó con Kirby’s Adventure.",
+   "halloween": false,
+   "portada": "img/cajas/banana-prince-nes-eu.jpg",
+   "contraportada": "img/cajas/banana-prince-nes-eu-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://gamegear.net/media/canonical/console/nes/manual/banana-prince-germany__33993.pdf",
+   "manualFuente": "GameGear.net (versión alemana)",
+   "trucos": [
+    {
+     "nombre": "Menú de pruebas",
+     "donde": "Pantalla de título",
+     "seq": "← + A + SELECT + START",
+     "efecto": "Mantén los cuatro botones y aprieta RESET. El juego parte en el menú que usaban los programadores.",
+     "fuente": "GameFAQs y Neoseeker",
+     "conf": true
+    },
+    {
+     "nombre": "Habilidad secreta",
+     "donde": "Durante el juego",
+     "seq": "↓ + B , ↑ + B",
+     "efecto": "Mantén abajo y B por 3 segundos y de inmediato aprieta arriba y B.",
+     "fuente": "GameFAQs y Vizzed",
+     "conf": true
+    },
+    {
+     "nombre": "Contraseña del último nivel (7-3)",
+     "donde": "Pantalla de contraseña",
+     "seq": "",
+     "efecto": "Pelada, a medio pelar, a medio pelar, doblada, pelada, aplastada, aplastada, pelada.",
+     "fuente": "ChapterCheats",
+     "conf": false
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798390800000,
+   "huella": "banana-prince-nes-1992-1"
+  },
+  {
+   "id": "game:journey-to-silius-nes-1990",
+   "titulo": "Journey to Silius",
+   "consola": "NES",
+   "anio": "1990",
+   "genero": "Acción / Disparos (run and gun)",
+   "desarrolladora": "Sunsoft",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Versión US: Suelto ~US$38–50 / Completo ~US$153–167 / Nuevo ~US$890",
+   "disponibilidad": "Moderadamente difícil",
+   "historia": "Año 373 de la nueva era espacial. La Tierra está sobrepoblada y la gente emigra a colonias en el espacio. El padre de Jay McCray dirigía la construcción de la colonia 428, en el sistema solar Silius, cuando una explosión mata a todo su equipo. Jay encuentra un disquete con los planos y un mensaje de su padre: fue un ataque terrorista, y le pide terminar el proyecto. Armado con una pistola, sale a vengarlo a través de cinco etapas llenas de robots.",
+   "curiosidades": [
+    "Nació como el juego oficial de The Terminator. Sunsoft perdió la licencia durante el desarrollo y tuvo que cambiar la historia y los gráficos.",
+    "Nintendo Power alcanzó a mostrarlo con el nombre de Terminator.",
+    "En Japón se llama Rough World y salió el 10 de agosto de 1990, un mes antes que en Norteamérica.",
+    "El héroe cambia según el país: en la versión americana se le ve la cara, y en la japonesa y la europea va cubierto por una armadura.",
+    "Su música, de Naoki Kodaka, es de las más admiradas de la NES. Usa el canal de sonidos digitales para tocar el bajo.",
+    "La portada americana mezcla una foto de montañas nevadas con los pixeles del juego.",
+    "Volvió en diciembre de 2019 en el servicio de juegos clásicos de Nintendo Switch."
+   ],
+   "notaMundial": "En 1990 las notas fueron parejas: Electronic Gaming Monthly le puso 6, 6, 7 y 6 de 10, GamePro 17/25 y Micromanía 8/10. AllGame le da 3,5/5. Hoy se lo recuerda mucho mejor, sobre todo por su música: los usuarios de Vimm’s Lair le dan 8,7/10.",
+   "halloween": false,
+   "portada": "img/cajas/journey-silius-nes-us.jpg",
+   "contraportada": "img/cajas/journey-silius-nes-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "http://www.world-of-nintendo.com/manuals/nes/journey_to_silius.shtml",
+   "manualFuente": "World of Nintendo (texto, en inglés)",
+   "trucos": [
+    {
+     "nombre": "Menú secreto: 9 continuaciones y música",
+     "donde": "Pantalla de título",
+     "seq": "B x33 START",
+     "efecto": "Aprieta B exactamente 33 veces y luego START. Se abre un menú donde puedes subir las continuaciones hasta 9 y escuchar toda la música.",
+     "fuente": "GameFAQs y The Cutting Room Floor",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798390800000,
+   "huella": "journey-to-silius-nes-1990-1"
+  },
+  {
+   "id": "game:tetris-2-nes-1993",
+   "titulo": "Tetris 2",
+   "consola": "NES",
+   "anio": "1993",
+   "genero": "Puzle",
+   "desarrolladora": "Tose (editado por Nintendo)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Versión US: Suelto ~US$9–10 / Completo ~US$21–27 / Nuevo ~US$75–85",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "No tiene historia, pero sí reglas nuevas. Aquí no se completan líneas: hay que juntar tres bloques del mismo color para que desaparezcan. Las piezas vienen en varios colores y algunas están unidas solo por la punta, así que se separan al caer. Cada ronda parte con bloques fijos en la pantalla, y ganas cuando los eliminas todos. Si destruyes un bloque Flash, se van de una vez todos los de su color. Se puede jugar solo, contra la consola o contra otra persona.",
+   "curiosidades": [
+    "En Japón se llama Tetris Flash, porque allá ya existía otro juego con el nombre Tetris 2: Tetris 2 + BomBliss, de Bullet-Proof Software.",
+    "Se parece más a Dr. Mario que al Tetris original.",
+    "El productor fue Gunpei Yokoi, el creador del Game Boy y de las Game & Watch.",
+    "Lo programó Tose, un estudio japonés conocido por trabajar sin aparecer en los créditos.",
+    "Salió el 21 de septiembre de 1993 en Japón y en octubre en Norteamérica. Después llegó a Game Boy y Super Nintendo.",
+    "Fue un éxito aunque la crítica no lo quiso: en enero de 1994 fue el juego de NES más vendido de Estados Unidos.",
+    "En el Reino Unido fue el juego de NES más vendido durante ocho meses de 1994."
+   ],
+   "notaMundial": "La versión de NES decepcionó a la crítica: Famitsu le dio 21/40, Electronic Gaming Monthly 6, 7, 6 y 6 de 10, y Game Players 52%. La de Super Nintendo gustó mucho más, con 85,8% de promedio en GameRankings, contra 74% de la de Game Boy.",
+   "halloween": false,
+   "portada": "img/cajas/tetris-2-nes-us.jpg",
+   "contraportada": "img/cajas/tetris-2-nes-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://vimm.net/manual/924",
+   "manualFuente": "Vimm's Lair (inglés)",
+   "trucos": [],
+   "secretos": [],
+   "actualizado": 1798390800000,
+   "huella": "tetris-2-nes-1993-1"
+  },
+  {
+   "id": "game:fatal-fury-2-snes-1994",
+   "titulo": "Fatal Fury 2",
+   "consola": "SNES",
+   "anio": "1994",
+   "genero": "Lucha",
+   "desarrolladora": "SNK (adaptado y editado por Takara)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Versión US: Suelto ~US$18–19 / Completo ~US$66–78 / Nuevo ~US$172",
+   "disponibilidad": "Fácil de conseguir suelto",
+   "historia": "Pasó un año desde la muerte de Geese Howard. Un noble misterioso organiza un nuevo torneo King of Fighters, esta vez por todo el mundo, y va derrotando a los participantes del anterior mientras busca al hombre que venció a Geese. Terry Bogard, su hermano Andy y su amigo Joe Higashi vuelven a pelear, junto a cinco luchadores nuevos. Al final del camino esperan cuatro jefes, con Wolfgang Krauser a la cabeza.",
+   "curiosidades": [
+    "Es el debut de Mai Shiranui y Kim Kaphwan, que después se volvieron fijos en Fatal Fury y en The King of Fighters.",
+    "Se pelea en dos planos: puedes saltar entre el frente y el fondo del escenario.",
+    "Estrenó los Desperation Moves, golpes muy fuertes que solo funcionan cuando te queda un 25% de energía y la barra parpadea en rojo.",
+    "La versión japonesa salió el 26 de noviembre de 1993 y lideró las ventas de Famitsu en diciembre. A Norteamérica llegó en abril de 1994.",
+    "En arcade fue el segundo juego que más recaudó en Japón en 1993, detrás de Street Fighter II: Hyper Fighting.",
+    "El cartucho de Super Nintendo es de 20 megabits.",
+    "En la portada japonesa la gorra de Terry dice NEO GEO, la consola de SNK. En la americana no.",
+    "IGN lo puso en el puesto 63 de los 100 mejores juegos de Super Nintendo."
+   ],
+   "notaMundial": "La versión de Super Nintendo fue muy bien recibida: Electronic Gaming Monthly le dio 9, 8, 8 y 8 de 10 y lo eligió Juego del Mes. Super Play le puso 79% y Nintendo Power 3,5/5. GamePro fue más dura y recomendó esperar Fatal Fury Special.",
+   "halloween": false,
+   "portada": "img/cajas/fatal-fury-2-snes-us.jpg",
+   "contraportada": "img/cajas/fatal-fury-2-snes-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://vimm.net/manual/4370",
+   "manualFuente": "Vimm's Lair (inglés)",
+   "trucos": [
+    {
+     "nombre": "Jugar con los jefes",
+     "donde": "Cuando aparece el logo de Takara",
+     "seq": "B A X Y ↑ ← ↓ → L R",
+     "efecto": "Espera que suene la melodía y hazlo rápido. Si resulta, Terry dice “Okay!” y puedes elegir a Billy Kane, Axel Hawk, Laurence Blood y Wolfgang Krauser.",
+     "fuente": "GameFAQs, Vizzed y SNESGuy",
+     "conf": true
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Final secreto",
+     "donde": "Modo de un jugador",
+     "seq": "",
+     "efecto": "Termina el juego sin usar continuaciones.",
+     "fuente": "SNESGuy",
+     "conf": false
+    }
+   ],
+   "actualizado": 1798390800000,
+   "huella": "fatal-fury-2-snes-1994-1"
   }
  ]
 }
