@@ -214,7 +214,8 @@
    "japon": {
     "titulo": "Lethal Enforcers (リーサルエンフォーサーズ)",
     "portada": "img/cajas/lethal-enforcers-snes-jp.jpg",
-    "color": "#b80000"
+    "color": "#b80000",
+    "contraportada": "img/cajas/lethal-enforcers-snes-jp-contra.jpg"
    }
   },
   "game:shadow-of-the-ninja-nes-1990": {
