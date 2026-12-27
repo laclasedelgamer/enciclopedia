@@ -100,6 +100,53 @@
    "secretos": [],
    "actualizado": 1798290000000,
    "huella": "mklk-switch-1"
+  },
+  {
+   "id": "game:lethal-enforcers-snes-1994",
+   "titulo": "Lethal Enforcers",
+   "consola": "SNES",
+   "anio": "1994",
+   "genero": "Disparos con pistola de luz",
+   "desarrolladora": "Konami",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Solo el juego: Suelto ~US$10–15 / Completo ~US$195–220 / Nuevo ~US$620–700. Con la pistola Justifier: Suelto ~US$75 / Completo ~US$230 / Nuevo ~US$736",
+   "disponibilidad": "Fácil de conseguir suelto",
+   "historia": "Eres un policía encargado de limpiar las calles más peligrosas de Chicago. Después de practicar en el campo de tiro, enfrentas cinco casos: un asalto a un banco, un ataque en pleno centro, el secuestro de un avión, los traficantes de armas del puerto y un sabotaje en una planta química. Hay que disparar rápido, recargar a tiempo y no herir a los inocentes que se cruzan. Al final de cada caso se mide tu puntería y te dan un rango, desde patrullero hasta comandante. Pueden jugar dos personas a la vez.",
+   "curiosidades": [
+    "Venía en una caja con la Justifier, una pistola de luz azul con forma de revólver. También se puede jugar con el control normal.",
+    "La segunda pistola, de color rosado, solo se vendía por correo y se conectaba a la primera.",
+    "La versión de Super Nintendo está censurada: no hay sangre, y la pantalla parpadea en verde o celeste cuando pierdes una vida.",
+    "Nintendo también hizo cambiar nombres de etapas: “Chinatown Assault” pasó a ser “Downtown Assault” y “The Drug Dealers”, “Gunrunners”.",
+    "Usa fotos digitalizadas de personas reales, y eso le trajo problemas: fue uno de los juegos discutidos en las audiencias del Senado de Estados Unidos sobre violencia en 1993.",
+    "Junto a Night Trap y Mortal Kombat, ayudó a que naciera la ESRB, la clasificación por edades que aparece en las cajas.",
+    "En esa audiencia, Howard Lincoln, de Nintendo, llamó a la Justifier “la pistola de Sega”. Un mes después el juego salió en Super Nintendo con su propia Justifier.",
+    "La caja dice 1993, pero en Super Nintendo salió en enero de 1994 en Norteamérica y el 11 de marzo de 1994 en Japón.",
+    "El arcade fue la máquina que más recaudó en Estados Unidos entre diciembre de 1992 y enero de 1993, según la revista RePlay.",
+    "Se anunció una versión de Super Nintendo de Lethal Enforcers II: Gun Fighters, pero nunca salió."
+   ],
+   "notaMundial": "La crítica lo trató bien, aunque con notas parejas. En Super Nintendo, Electronic Gaming Monthly le dio 6/10 y AllGame 3,5/5, y GamePro destacó la precisión de la pistola y sus gráficos realistas. La versión de Genesis recibió notas más altas: 95% en Electronic Games, 89% en Mega y 80% en Computer and Video Games.",
+   "halloween": false,
+   "portada": "img/cajas/lethal-enforcers-snes-portada.jpg",
+   "contraportada": "img/cajas/lethal-enforcers-snes-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://vimm.net/manual/4491",
+   "manualFuente": "Vimm's Lair (inglés)",
+   "trucos": [
+    {
+     "nombre": "Ocho continuaciones más",
+     "donde": "Con el juego en pausa",
+     "seq": "↑ ↑ ↑ ↓ ↓ ↓ ← → → → B A A A A START",
+     "efecto": "Te da 8 continuaciones.",
+     "fuente": "SuperCheats, ChapterCheats y GameSpot",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798385400000,
+   "huella": "lethal-snes-1"
   }
  ]
 }
