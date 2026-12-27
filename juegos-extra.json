@@ -278,14 +278,14 @@
    ],
    "notaMundial": "La versión de NES decepcionó a la crítica: Famitsu le dio 21/40, Electronic Gaming Monthly 6, 7, 6 y 6 de 10, y Game Players 52%. La de Super Nintendo gustó mucho más, con 85,8% de promedio en GameRankings, contra 74% de la de Game Boy.",
    "halloween": false,
-   "portada": "img/cajas/tetris-2-nes-us.jpg",
+   "portada": "img/cajas/tetris-2-nes-us-v2.jpg",
    "contraportada": "img/cajas/tetris-2-nes-us-contra.jpg",
    "youtubeUrl": "",
    "manual": "https://vimm.net/manual/924",
    "manualFuente": "Vimm's Lair (inglés)",
    "trucos": [],
    "secretos": [],
-   "actualizado": 1798390800000,
+   "actualizado": 1798408000000,
    "huella": "tetris-2-nes-1993-1"
   },
   {
@@ -341,6 +341,60 @@
    ],
    "actualizado": 1798390800000,
    "huella": "fatal-fury-2-snes-1994-1"
+  },
+  {
+   "id": "game:shadow-of-the-ninja-nes-1990",
+   "titulo": "Shadow of the Ninja",
+   "consola": "NES",
+   "anio": "1990",
+   "genero": "Acción / Plataformas",
+   "desarrolladora": "Natsume (editado en Europa por Taito)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Raro",
+   "precio": "Versión US: Suelto ~US$90 / Completo ~US$250–356 / Nuevo ~US$1.000–1.425. Versión PAL (Blue Shadow): Suelto ~US$24–27 / Completo ~US$82–101 / Nuevo ~US$303–474",
+   "disponibilidad": "Difícil de conseguir en su versión americana",
+   "historia": "Año 2029. El emperador Garuda se apoderó de Estados Unidos y levantó una fortaleza en la ciudad más grande del país, una Nueva York del futuro. Ningún ejército ha podido entrar. La última esperanza son dos ninjas del clan Iga, Hayate y Kaede, enviados a infiltrarse en la ciudad, derribar al tirano y destruir su imperio desde adentro. Se puede jugar solo o con otra persona al mismo tiempo.",
+   "curiosidades": [
+    "Tiene un nombre distinto en cada región: Shadow of the Ninja en Norteamérica, Blue Shadow en Europa y Australia, y Yami no Shigotonin Kage en Japón.",
+    "Se estaba adaptando a Game Boy, pero Tecmo compró los derechos y lo convirtió en Ninja Gaiden Shadow (1991).",
+    "Salió el 10 de agosto de 1990 en Japón, en diciembre en Norteamérica y el 25 de julio de 1991 en Europa.",
+    "En Europa lo editó Taito, no Natsume. Por eso cambia el logo de la caja.",
+    "La contraportada americana tiene faltas de ortografía: dice “defest” en vez de “defeat” y “monsterous” en vez de “monstrous”.",
+    "Hayate y Kaede son iguales en habilidades: solo cambia el aspecto.",
+    "La música es de Iku Mizutani y Kouichi Yamanishi.",
+    "En 2020 Limited Run Games lo volvió a vender en cartucho de NES.",
+    "Tuvo un remake en 2024: Shadow of the Ninja: Reborn."
+   ],
+   "notaMundial": "En su época GamePro le dio 23/25 y la revista Total! 74%; Electronic Gaming Monthly destacó sus gráficos y su sonido. Al relanzarse en consolas virtuales las notas fueron más moderadas: IGN 7/10, Nintendo Life 6/10 y USgamer 3/5.",
+   "halloween": false,
+   "portada": "img/cajas/shadow-ninja-nes-us.jpg",
+   "contraportada": "img/cajas/shadow-ninja-nes-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://vimm.net/manual/872",
+   "manualFuente": "Vimm's Lair (inglés)",
+   "trucos": [
+    {
+     "nombre": "Elegir etapa",
+     "donde": "Pantalla de cantidad de jugadores",
+     "seq": "A A A A B B B B A B A B A B A B",
+     "efecto": "Marca primero cuántos jugadores son. Si sale bien, suena un tono. Después mantén apretado y pulsa START en el control 1. Con el control 2: B parte en la 1-2, A en la 1-3 y A+B en la 1-4. Con B en el control 1 partes en la 2-1.",
+     "fuente": "GameFAQs, Gamemite y Console Database",
+     "conf": true
+    },
+    {
+     "nombre": "Rayo que golpea a todos",
+     "donde": "Durante el juego",
+     "seq": "",
+     "efecto": "Mantén B unos 6 segundos sin que te golpeen, con más de la mitad de la energía. Cae una tormenta que daña a todos los enemigos, pero te cuesta cerca de media barra.",
+     "fuente": "GameFAQs, Gamemite y Console Database",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798408000000,
+   "huella": "shadow-of-the-ninja-nes-1990-1"
   }
  ]
 }

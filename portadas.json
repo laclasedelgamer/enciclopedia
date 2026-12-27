@@ -156,7 +156,9 @@
    "japon": {
     "titulo": "Bananan Ōji no Daibōken (バナナン王子の大冒険)",
     "portada": "img/cajas/banana-prince-nes-jp.jpg",
-    "color": "#e6d21e"
+    "color": "#e6d21e",
+    "contraportada": "img/cajas/banana-prince-nes-jp-contra.jpg",
+    "lomo": "img/cajas/banana-prince-nes-jp-lomo.jpg"
    }
   },
   "game:journey-to-silius-nes-1990": {
@@ -169,20 +171,24 @@
    "japon": {
     "titulo": "Rough World (ラフワールド)",
     "portada": "img/cajas/journey-silius-nes-jp.jpg",
-    "color": "#16264f"
+    "color": "#dcdcdc",
+    "contraportada": "img/cajas/journey-silius-nes-jp-contra.jpg",
+    "lomo": "img/cajas/journey-silius-nes-jp-lomo.jpg"
    }
   },
   "game:tetris-2-nes-1993": {
    "americana": {
-    "portada": "img/cajas/tetris-2-nes-us.jpg",
+    "portada": "img/cajas/tetris-2-nes-us-v2.jpg",
     "contraportada": "img/cajas/tetris-2-nes-us-contra.jpg",
-    "color": "#cf120c"
+    "color": "#15121a",
+    "lomo": "img/cajas/tetris-2-nes-us-lomo.jpg"
    },
    "japon": {
     "titulo": "Tetris Flash (テトリスフラッシュ)",
     "portada": "img/cajas/tetris-2-nes-jp.jpg",
     "lomo": "img/cajas/tetris-2-nes-jp-lomo.jpg",
-    "color": "#3f74a8"
+    "color": "#3f74a8",
+    "contraportada": "img/cajas/tetris-2-nes-jp-contra.jpg"
    }
   },
   "game:fatal-fury-2-snes-1994": {
@@ -196,7 +202,39 @@
     "titulo": "Garō Densetsu 2: Aratanaru Tatakai (餓狼伝説2 新たなる闘い)",
     "portada": "img/cajas/fatal-fury-2-snes-jp.jpg",
     "lomo": "img/cajas/fatal-fury-2-snes-jp-lomo.jpg",
-    "color": "#8f1d1a"
+    "color": "#ececec",
+    "contraportada": "img/cajas/fatal-fury-2-snes-jp-contra.jpg",
+    "lomo2": "img/cajas/fatal-fury-2-snes-jp-lomo2.jpg"
+   }
+  },
+  "game:lethal-enforcers-snes-1994": {
+   "americana": {
+    "color": "#050505"
+   },
+   "japon": {
+    "titulo": "Lethal Enforcers (リーサルエンフォーサーズ)",
+    "portada": "img/cajas/lethal-enforcers-snes-jp.jpg",
+    "color": "#b80000"
+   }
+  },
+  "game:shadow-of-the-ninja-nes-1990": {
+   "americana": {
+    "portada": "img/cajas/shadow-ninja-nes-us.jpg",
+    "contraportada": "img/cajas/shadow-ninja-nes-us-contra.jpg",
+    "lomo": "img/cajas/shadow-ninja-nes-us-lomo.jpg",
+    "color": "#008ad2"
+   },
+   "europa": {
+    "titulo": "Blue Shadow",
+    "portada": "img/cajas/shadow-ninja-nes-eu.jpg",
+    "contraportada": "img/cajas/shadow-ninja-nes-eu-contra.jpg",
+    "color": "#b43a34"
+   },
+   "japon": {
+    "titulo": "Yami no Shigotonin Kage (闇の仕事人 KAGE)",
+    "portada": "img/cajas/shadow-ninja-nes-jp.jpg",
+    "contraportada": "img/cajas/shadow-ninja-nes-jp-contra.jpg",
+    "color": "#3f4a26"
    }
   }
  }
