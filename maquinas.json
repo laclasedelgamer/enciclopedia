@@ -3,6 +3,10 @@
   "game:mortal-kombat-arcade-1992": {
    "modelo": "img/maquinas/mk1-arcade.json",
    "textura": "img/maquinas/mk1-arcade.jpg"
+  },
+  "game:mortal-kombat-ii-arcade-1993": {
+   "modelo": "img/maquinas/mk2-arcade.json",
+   "textura": "img/maquinas/mk2-arcade.jpg"
   }
  }
 }

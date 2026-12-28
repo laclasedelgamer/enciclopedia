@@ -245,6 +245,14 @@
     "lomo": "img/cajas/mk1-arcade-lomo.jpg",
     "color": "#0b0a12"
    }
+  },
+  "game:mortal-kombat-ii-arcade-1993": {
+   "americana": {
+    "portada": "img/cajas/mk2-arcade-folleto.jpg",
+    "contraportada": "img/cajas/mk2-arcade-folleto-contra.jpg",
+    "lomo": "img/cajas/mk2-arcade-lomo.jpg",
+    "color": "#0b0a12"
+   }
   }
  }
 }
