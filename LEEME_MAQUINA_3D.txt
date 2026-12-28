@@ -1,0 +1,9 @@
+MAQUINA ARCADE DE MORTAL KOMBAT EN 3D (gira 360 grados)
+
+1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia
+   (acepta combinar img y reemplazar index.html).
+2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.
+3. En el PC, recarga la app con Ctrl + F5.
+
+maquinas.json es un archivo aparte: el panel no lo pisa.
+Pendiente: foto de la parte de atras de la maquina.
