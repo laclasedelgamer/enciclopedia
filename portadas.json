@@ -253,6 +253,14 @@
     "lomo": "img/cajas/mk2-arcade-lomo.jpg",
     "color": "#0b0a12"
    }
+  },
+  "game:mortal-kombat-3-arcade-1995": {
+   "americana": {
+    "portada": "img/cajas/mk3-arcade-folleto.jpg",
+    "contraportada": "img/cajas/mk3-arcade-folleto-contra.jpg",
+    "lomo": "img/cajas/mk3-arcade-lomo.jpg",
+    "color": "#0b0a12"
+   }
   }
  }
 }

@@ -1,0 +1,5 @@
+MORTAL KOMBAT 3 ARCADE - caja 3D y maquina 3D (gira 360 grados)
+
+1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia
+   (acepta combinar img y reemplazar portadas.json y maquinas.json).
+2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.
