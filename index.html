@@ -649,7 +649,7 @@ function render(){
   $('grid').innerHTML=(low?'<p class="top-nota">Los '+Object.keys(state.low).length+' juegos peor calificados por los usuarios, desde la nota más baja. Entran los que tienen '+TOP_VOTOS+' votos o más y nota bajo '+LOW_NOTA+',0; si empatan, va primero el que tiene más votos. No participan los Game &amp; Watch ni los Tiger.</p>':top?'<p class="top-nota">Los '+Object.keys(state.top).length+' juegos mejor calificados por los usuarios. Entran los que tienen '+TOP_VOTOS+' votos o más; si empatan, va primero el que tiene más votos. No participan los Game &amp; Watch ni los Tiger.</p>':'')+list.map(function(g){
     var pos=top?top[g.id]:0;
     return '<button type="button" class="card" data-id="'+esc(g.id)+'">'+
-      '<div class="cover">'+(g.portada?'<img loading="lazy" decoding="async" src="'+esc(g.portada)+'" alt="Portada de '+esc(g.titulo)+'">':'<span class="ph">SIN PORTADA</span>')+
+      '<div class="cover">'+(tapa(g)?'<img loading="lazy" decoding="async" src="'+esc(tapa(g))+'" alt="Portada de '+esc(g.titulo)+'">':'<span class="ph">SIN PORTADA</span>')+
       '<span class="chip">'+esc(CONSOLE_LABEL[g.consola]||g.consola||'—')+'</span>'+
       (pos?'<span class="puesto p'+pos+(low?' mal':'')+'" aria-label="Puesto '+pos+'">'+pos+'º</span>':state.newIds[g.id]?'<span class="badge-new">NUEVO</span>':'')+
       ((state.owned[g.id]||state.mine[g.id]||state.play[g.id])?'<span class="pills">'+(state.mine[g.id]?'<span class="mine">Tú: '+state.mine[g.id]+'</span>':'')+(state.play[g.id]==='done'?'<span class="done">🏁 Terminado</span>':state.play[g.id]==='played'?'<span class="played">🎮 Jugado</span>':'')+(state.owned[g.id]?'<span class="own">✔ Lo tengo</span>':'')+'</span>':'')+
@@ -661,6 +661,8 @@ $('grid').addEventListener('click',function(e){var c=e.target.closest('.card');i
 /* ---------- caja 3D con versión americana, europea y japonesa (portadas.json) ---------- */
 var REG={},VERS=[['us','americana','Americana','En América: '],['eu','europa','Europea','En Europa: '],['jp','japon','Japonesa','En Japón: '],['dx','deluxe','Deluxe','Edición Deluxe: ']];
 function versDe(id){var x=REG[id]||{};return VERS.filter(function(v){return x[v[1]]})}
+// En el catálogo, los arcades con caja 3D muestran su portada de frente en vez de la foto de la caja de lado.
+function tapa(g){var v=/arcade/i.test(g.consola||'')&&versDe(g.id)[0];return(v&&REG[g.id][v[1]].portada)||g.portada}
 function caja3d(g,host){
   // La portada del catálogo sirve de respaldo para la primera versión (la americana, si existe).
   var x=REG[g.id],V=versDe(g.id),dos=V.length>1,D={};
