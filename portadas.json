@@ -237,6 +237,14 @@
     "contraportada": "img/cajas/shadow-ninja-nes-jp-contra.jpg",
     "color": "#3f4a26"
    }
+  },
+  "game:mortal-kombat-arcade-1992": {
+   "americana": {
+    "portada": "img/cajas/mk1-arcade-folleto.jpg",
+    "contraportada": "img/cajas/mk1-arcade-folleto-contra.jpg",
+    "lomo": "img/cajas/mk1-arcade-lomo.jpg",
+    "color": "#0b0a12"
+   }
   }
  }
 }

@@ -248,7 +248,7 @@ h2.sec{margin:0 0 10px;font-family:var(--f-pixel);font-size:11px;color:var(--gol
 .c3-fila{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .c3-fila .btn{min-height:44px;justify-content:center;text-align:center}
 /* máquina arcade en 3D (maquinas.json) */
-.m3{position:relative;margin-bottom:14px}
+.m3{position:relative;margin:14px 0}
 .m3-esc{position:relative;height:460px;border-radius:12px;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:radial-gradient(ellipse at 50% 60%,rgba(242,182,50,.13),transparent 65%)}
 .m3-esc.drag{cursor:grabbing}
 .m3-esc canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -836,8 +836,8 @@ function open(id,push){
   var facts=fact('Año',g.anio)+fact('Género',g.genero)+fact('Desarrolladora',g.desarrolladora)+fact('Consola',CONSOLE_LABEL[g.consola]||g.consola);
   $('boleta').innerHTML=
     '<header class="b-head"><span class="pix">BOLETÍN DE CALIFICACIÓN</span><h1 id="sheetTitle">'+esc(g.titulo)+'</h1><span class="line">'+esc([CONSOLE_LABEL[g.consola]||g.consola,g.anio,g.desarrolladora].filter(Boolean).join(' · '))+'</span></header>'+
-    (MAQ[g.id]?'<div class="m3" id="maq3d"></div>':'')+
     (versDe(g.id).length?'<div id="caja3d"></div>':'<div class="covers">'+cov(g.portada,'Portada',g.titulo)+cov(g.contraportada,'Contraportada',g.titulo)+'</div>')+
+    (MAQ[g.id]?'<div class="m3" id="maq3d"></div>':'')+
     '<section class="myrate community" id="community" hidden></section>'+
     '<section class="myrate" id="myrate"></section>'+
     manualHtml(g,g.consola)+
