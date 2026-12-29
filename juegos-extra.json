@@ -465,6 +465,41 @@
    ],
    "actualizado": 1798506000000,
    "huella": "ecco-the-tides-of-time-genesis-1994-1"
+  },
+  {
+   "id": "game:t-mek-arcade-1994",
+   "titulo": "T-MEK",
+   "consola": "Arcade",
+   "anio": "1994",
+   "genero": "Combate de tanques en primera persona",
+   "desarrolladora": "Atari Games",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Rara",
+   "precio": "Precio no verificado (es una máquina recreativa original; su valor varía mucho según el estado)",
+   "disponibilidad": "Difícil de conseguir (máquina original)",
+   "historia": "Te sientas en la cabina de un MEK, un tanque flotante con armas y habilidades propias, y sales a una arena en 3D a destruir a los demás. Cada pelea es parte de un torneo por eliminación. Jugando solo enfrentas hasta seis rivales de la máquina, y cada tanto aparece un jefe. Si se sienta alguien al lado, pelean entre ustedes con otros cuatro rivales en la arena, o cara a cara en el modo torneo.",
+   "curiosidades": [
+    "La máquina es doble: dos asientos, dos pantallas y dos palancas por jugador. Se podían conectar hasta tres muebles para partidas de seis personas.",
+    "No tiene música de fondo, algo raro para una máquina de lujo de la época. La idea era que ubicaras a los enemigos por el sonido.",
+    "Su sistema CAGE le daba a cada jugador cuatro parlantes y un subwoofer bajo el asiento, que vibraba. El logo se ve al costado.",
+    "En 1995 salió la actualización The Warlords, con dificultad para principiantes y combos nuevos. Si escribías el nombre de un jefe, jugabas con su MEK.",
+    "El mueble mide unas 61 pulgadas de ancho, 65 de fondo y 69,5 de alto, y pesa cerca de 875 libras (casi 400 kilos).",
+    "Salió también para Sega 32X y MS-DOS, con pantalla dividida. La versión para Atari Jaguar se canceló en 1995.",
+    "El sonido estuvo a cargo de Brad Fuller, compositor histórico de Atari Games."
+   ],
+   "notaMundial": "En 1994 gustó mucho en los salones: GamePro le dio 20 de 20, Computer and Video Games 70/100 y Next Generation 3 de 5 estrellas. La revista RePlay la ubicó como la segunda máquina de lujo más popular. A las versiones caseras les fue mal: la de 32X sacó 4/10 en IGN y la de MS-DOS, 36% en PC Gameworld.",
+   "halloween": false,
+   "portada": "img/cajas/tmek-arcade.jpg",
+   "contraportada": "",
+   "youtubeUrl": "",
+   "manual": "https://www.arcade-museum.com/Videogame/t-mek",
+   "manualFuente": "Museum of the Game (inglés, 84 páginas; se descarga desde su página)",
+   "trucos": [],
+   "secretos": [],
+   "actualizado": 1798510000000,
+   "huella": "t-mek-arcade-1994-1"
   }
  ]
 }

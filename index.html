@@ -659,7 +659,7 @@ function render(){
 $('grid').addEventListener('click',function(e){var c=e.target.closest('.card');if(c)open(c.dataset.id,true)});
 
 /* ---------- caja 3D con versión americana, europea y japonesa (portadas.json) ---------- */
-var REG={},VERS=[['us','americana','Americana','En América: '],['eu','europa','Europea','En Europa: '],['jp','japon','Japonesa','En Japón: '],['dx','deluxe','Deluxe','Edición Deluxe: ']];
+var REG={},VERS=[['us','americana','Americana','En América: '],['eu','europa','Europea','En Europa: '],['jp','japon','Japonesa','En Japón: '],['br','brasil','Brasileña','En Brasil: '],['dx','deluxe','Deluxe','Edición Deluxe: ']];
 function versDe(id){var x=REG[id]||{};return VERS.filter(function(v){return x[v[1]]})}
 // En el catálogo, los arcades con caja 3D muestran su portada de frente en vez de la foto de la caja de lado.
 function tapa(g){var v=/arcade/i.test(g.consola||'')&&versDe(g.id)[0];return(v&&REG[g.id][v[1]].portada)||g.portada}

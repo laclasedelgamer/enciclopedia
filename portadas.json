@@ -290,6 +290,54 @@
     "contraportada": "img/cajas/ecco-tides-genesis-us-contra.jpg",
     "lomo": "img/cajas/ecco-tides-genesis-us-lomo.jpg",
     "color": "#c81414"
+   },
+   "europa": {
+    "portada": "img/cajas/ecco-tides-genesis-eu.jpg",
+    "lomo": "img/cajas/ecco-tides-genesis-eu-lomo.jpg",
+    "color": "#0656a4"
+   },
+   "japon": {
+    "titulo": "Ecco the Dolphin II",
+    "portada": "img/cajas/ecco-tides-genesis-jp.jpg",
+    "contraportada": "img/cajas/ecco-tides-genesis-jp-contra.jpg",
+    "lomo": "img/cajas/ecco-tides-genesis-jp-lomo.jpg",
+    "color": "#16337f"
+   },
+   "brasil": {
+    "portada": "img/cajas/ecco-tides-genesis-br.jpg",
+    "contraportada": "img/cajas/ecco-tides-genesis-br-contra.jpg",
+    "color": "#a11d33"
+   }
+  },
+  "game:the-lawnmower-man-sega-cd-1994": {
+   "americana": {
+    "portada": "img/cajas/lawnmower-man-segacd-us.jpg",
+    "contraportada": "img/cajas/lawnmower-man-segacd-us-contra.jpg",
+    "lomo": "img/cajas/lawnmower-man-segacd-us-lomo.jpg",
+    "color": "#1487bd"
+   },
+   "europa": {
+    "portada": "img/cajas/lawnmower-man-segacd-eu.jpg",
+    "contraportada": "img/cajas/lawnmower-man-segacd-eu-contra.jpg",
+    "lomo": "img/cajas/lawnmower-man-segacd-eu-lomo.jpg",
+    "lomo2": "img/cajas/lawnmower-man-segacd-eu-lomo2.jpg",
+    "color": "#0c0c0e"
+   }
+  },
+  "game:tin-star-snes-1994": {
+   "americana": {
+    "portada": "img/cajas/tin-star-snes-us.jpg",
+    "contraportada": "img/cajas/tin-star-snes-us-contra.jpg",
+    "lomo": "img/cajas/tin-star-snes-us-lomo.jpg",
+    "color": "#0c0c0e"
+   }
+  },
+  "game:kasumi-ninja-atari-jaguar-1994": {
+   "americana": {
+    "portada": "img/cajas/kasumi-ninja-jaguar-us.jpg",
+    "contraportada": "img/cajas/kasumi-ninja-jaguar-us-contra.jpg",
+    "lomo": "img/cajas/kasumi-ninja-jaguar-us-lomo.jpg",
+    "color": "#050505"
    }
   }
  }

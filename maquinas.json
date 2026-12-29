@@ -15,6 +15,10 @@
   "game:cruis-n-usa-arcade-1994": {
    "modelo": "img/maquinas/cruisn-usa-arcade.json",
    "textura": "img/maquinas/cruisn-usa-arcade.jpg"
+  },
+  "game:t-mek-arcade-1994": {
+   "modelo": "img/maquinas/tmek-arcade.json",
+   "textura": "img/maquinas/tmek-arcade.jpg"
   }
  }
 }
