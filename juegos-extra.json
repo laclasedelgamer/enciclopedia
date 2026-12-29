@@ -395,6 +395,76 @@
    "secretos": [],
    "actualizado": 1798408000000,
    "huella": "shadow-of-the-ninja-nes-1990-1"
+  },
+  {
+   "id": "game:ecco-the-tides-of-time-genesis-1994",
+   "titulo": "Ecco: The Tides of Time",
+   "consola": "Sega Genesis",
+   "anio": "1994",
+   "genero": "Acción / Aventura",
+   "desarrolladora": "Novotrade International (editado por Sega)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Suelto ~US$8 / Completo ~US$20 / Nuevo ~US$122",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Ecco creía que su familia estaba a salvo, pero un terremoto lo deja sin poderes y el Asterite, su sabio protector, aparece muerto. Trellia, una delfina descendiente suya, lo lleva a un futuro donde el océano tiene mente propia y los delfines vuelan. Ahí descubre la verdad: al viajar en el tiempo partió la historia en dos, un futuro luminoso y otro muerto, dominado por los Vortex. Ecco tiene que reunir los globos del Asterite y enfrentar otra vez a la Reina Vortex.",
+   "curiosidades": [
+    "La portada la pintó Boris Vallejo, famoso por sus ilustraciones de fantasía. Su firma, “Boris ©94”, se ve abajo a la derecha.",
+    "Las metaesferas convierten a Ecco en otros animales: gaviota, medusa, tiburón, un cardumen y hasta un Vortex.",
+    "Tiene niveles en 3D simulado, donde nadas atravesando anillos. La caja anuncia cinco, y más de 40 niveles en total.",
+    "La versión de Sega CD trae otra banda sonora, compuesta por Spencer Nilsen.",
+    "Iba a haber un tercer juego para cerrar la trilogía, pero se canceló. En su lugar salió Ecco Jr.",
+    "Cuando la serie volvió en Dreamcast, empezó una historia distinta. Por eso el final de este juego nunca se resolvió.",
+    "En 2022 su música se tocó en vivo en los BBC Proms, en el primer concierto del festival dedicado a los videojuegos.",
+    "En Japón se llama Ecco the Dolphin 2 y salió el 26 de agosto de 1994, antes que en Norteamérica."
+   ],
+   "notaMundial": "Tuvo buenas críticas en 1994: Electronic Gaming Monthly le dio 7,25/10 y Next Generation 3 de 5 estrellas. Dos de los críticos de EGM lo encontraron mucho más difícil que el primero. Al relanzarse en la Consola Virtual de Wii, IGN y Nintendo Life le pusieron 7/10 y GameSpot 5,5/10.",
+   "halloween": false,
+   "portada": "img/cajas/ecco-tides-genesis-us.jpg",
+   "contraportada": "img/cajas/ecco-tides-genesis-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://manualzz.com/doc/24969555/ecco-2--the-tides-of-time---sega-cd---manual",
+   "manualFuente": "Manualzz (inglés, versión de Sega CD)",
+   "trucos": [
+    {
+     "nombre": "Menú secreto",
+     "donde": "En pausa, con Ecco mirando hacia la pantalla",
+     "seq": "A B C B C A C A B",
+     "efecto": "Gira a Ecco y pausa justo a mitad del giro, cuando te mira de frente. Se abre un menú con selección de nivel, música e invencibilidad.",
+     "fuente": "GameFAQs, AbsolutCheats y The Cutting Room Floor",
+     "conf": true
+    },
+    {
+     "nombre": "Aire y energía infinitos",
+     "donde": "En pausa, con Ecco mirando hacia la pantalla",
+     "seq": "A B → A C A ↓ A B → A",
+     "efecto": "Marca el código y quita la pausa.",
+     "fuente": "GameFAQs",
+     "conf": true
+    },
+    {
+     "nombre": "Ver el final",
+     "donde": "Pantalla de contraseña",
+     "seq": "CEWSXKPA",
+     "efecto": "Escríbela como contraseña para ver la secuencia final.",
+     "fuente": "GameFAQs y AbsolutCheats",
+     "conf": true
+    }
+   ],
+   "secretos": [
+    {
+     "nombre": "Modo difícil",
+     "donde": "Zona donde empiezas",
+     "seq": "",
+     "efecto": "Rompe las dos conchas que están sobre ti y nada por el túnel que aparece. El juego se vuelve más difícil.",
+     "fuente": "AbsolutCheats",
+     "conf": false
+    }
+   ],
+   "actualizado": 1798506000000,
+   "huella": "ecco-the-tides-of-time-genesis-1994-1"
   }
  ]
 }

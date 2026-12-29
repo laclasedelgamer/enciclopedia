@@ -11,6 +11,10 @@
   "game:mortal-kombat-3-arcade-1995": {
    "modelo": "img/maquinas/mk3-arcade.json",
    "textura": "img/maquinas/mk3-arcade.jpg"
+  },
+  "game:cruis-n-usa-arcade-1994": {
+   "modelo": "img/maquinas/cruisn-usa-arcade.json",
+   "textura": "img/maquinas/cruisn-usa-arcade.jpg"
   }
  }
 }

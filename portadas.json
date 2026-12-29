@@ -261,6 +261,36 @@
     "lomo": "img/cajas/mk3-arcade-lomo.jpg",
     "color": "#0b0a12"
    }
+  },
+  "game:cruis-n-usa-arcade-1994": {
+   "americana": {
+    "portada": "img/cajas/cruisn-usa-arcade-folleto.jpg",
+    "contraportada": "img/cajas/cruisn-usa-arcade-folleto-contra.jpg",
+    "lomo": "img/cajas/cruisn-usa-arcade-lomo.jpg",
+    "color": "#0a0a0c"
+   }
+  },
+  "game:cruis-n-usa-n64-1996": {
+   "americana": {
+    "portada": "img/cajas/cruisn-usa-n64-us.jpg",
+    "contraportada": "img/cajas/cruisn-usa-n64-us-contra.jpg",
+    "lomo": "img/cajas/cruisn-usa-n64-lomo.jpg",
+    "color": "#e39a1c"
+   },
+   "europa": {
+    "portada": "img/cajas/cruisn-usa-n64-eu.jpg",
+    "contraportada": "img/cajas/cruisn-usa-n64-eu-contra.jpg",
+    "lomo": "img/cajas/cruisn-usa-n64-eu-lomo.jpg",
+    "color": "#0a0a0a"
+   }
+  },
+  "game:ecco-the-tides-of-time-genesis-1994": {
+   "americana": {
+    "portada": "img/cajas/ecco-tides-genesis-us.jpg",
+    "contraportada": "img/cajas/ecco-tides-genesis-us-contra.jpg",
+    "lomo": "img/cajas/ecco-tides-genesis-us-lomo.jpg",
+    "color": "#c81414"
+   }
   }
  }
 }
