@@ -500,6 +500,50 @@
    "secretos": [],
    "actualizado": 1798510000000,
    "huella": "t-mek-arcade-1994-1"
+  },
+  {
+   "id": "game:streets-of-rage-master-system-1993",
+   "titulo": "Streets of Rage",
+   "consola": "Sega Master System",
+   "anio": "1993",
+   "genero": "Beat 'em up",
+   "desarrolladora": "Sega",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Suelto ~US$24 / Completo ~US$53 / Nuevo ~US$106 (versión europea)",
+   "disponibilidad": "Se consigue, sobre todo en Europa y Brasil",
+   "historia": "Un sindicato criminal se apoderó de la ciudad y nadie se atreve a enfrentarlo. Adam Hunter, Axel Stone y Blaze Fielding, tres ex policías, deciden limpiar las calles por su cuenta, a mano limpia o con lo que encuentren en el suelo. Eliges a uno de los tres y avanzas por ocho rondas hasta llegar a Mr. X, el jefe de todo. Es la aventura de Mega Drive llevada a los 8 bits, para un solo jugador.",
+   "curiosidades": [
+    "Conserva las 8 rondas y los tres personajes de Mega Drive. La de Game Gear, en cambio, perdió a Adam y se quedó con cinco rondas.",
+    "Es solo para un jugador, y nunca aparecen más de dos enemigos a la vez en pantalla.",
+    "El jefe de la ronda 6 es exclusivo de esta versión.",
+    "Como el control tiene solo dos botones, el ataque especial se pide con el botón Pausa de la consola y después 1 o 2.",
+    "Salió el 7 de junio de 1993 en Europa, casi dos años después que en Mega Drive.",
+    "En Brasil la editó Tec Toy. Su contraportada le pone nombre a la ciudad: Peacetown.",
+    "En Corea la editó Samsung con el nombre 베어너클 (Bare Knuckle), para su consola Aladdin Boy, que era una Master System."
+   ],
+   "notaMundial": "Las revistas de la época la recibieron bien, sin locuras: Micromanía le dio 80, Mega Fun 78, ProGames de Brasil 75 y Mean Machines Sega 63 de 100, según el registro de Sega Retro. Se le reconoce lo fiel que es al original para una consola de 8 bits, y se le critica que no tenga modo para dos.",
+   "halloween": false,
+   "portada": "img/cajas/streets-of-rage-sms-eu.jpg",
+   "contraportada": "img/cajas/streets-of-rage-sms-eu-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/download/SEGAMasterSystemManuals/Streets%20of%20Rage%20%28Europe%29.pdf",
+   "manualFuente": "Internet Archive (versión europea)",
+   "trucos": [
+    {
+     "nombre": "Selección de ronda",
+     "donde": "Pantalla de selección de personaje",
+     "seq": "→ x20, luego 1",
+     "efecto": "Presiona Derecha 20 veces. Después presiona el botón 1 una vez por cada ronda que quieras saltarte, elige a tu personaje y empieza con el botón 2.",
+     "fuente": "SMS Power! y GameFAQs",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798514000000,
+   "huella": "streets-of-rage-master-system-1993-1"
   }
  ]
 }

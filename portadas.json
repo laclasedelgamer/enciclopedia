@@ -294,7 +294,8 @@
    "europa": {
     "portada": "img/cajas/ecco-tides-genesis-eu.jpg",
     "lomo": "img/cajas/ecco-tides-genesis-eu-lomo.jpg",
-    "color": "#0656a4"
+    "color": "#0656a4",
+    "contraportada": "img/cajas/ecco-tides-genesis-eu-contra.jpg"
    },
    "japon": {
     "titulo": "Ecco the Dolphin II",
@@ -338,6 +339,46 @@
     "contraportada": "img/cajas/kasumi-ninja-jaguar-us-contra.jpg",
     "lomo": "img/cajas/kasumi-ninja-jaguar-us-lomo.jpg",
     "color": "#050505"
+   }
+  },
+  "game:x-men-genesis-1993": {
+   "americana": {
+    "portada": "img/cajas/x-men-genesis-us.jpg",
+    "contraportada": "img/cajas/x-men-genesis-us-contra.jpg",
+    "lomo": "img/cajas/x-men-genesis-us-lomo.jpg",
+    "color": "#b3201c"
+   },
+   "europa": {
+    "portada": "img/cajas/x-men-genesis-eu.jpg",
+    "contraportada": "img/cajas/x-men-genesis-eu-contra.jpg",
+    "lomo": "img/cajas/x-men-genesis-eu-lomo.jpg",
+    "color": "#070707"
+   },
+   "brasil": {
+    "portada": "img/cajas/x-men-genesis-br.jpg",
+    "contraportada": "img/cajas/x-men-genesis-br-contra.jpg",
+    "lomo": "img/cajas/x-men-genesis-br-lomo.jpg",
+    "color": "#0b0b0d"
+   }
+  },
+  "game:streets-of-rage-master-system-1993": {
+   "europa": {
+    "portada": "img/cajas/streets-of-rage-sms-eu.jpg",
+    "contraportada": "img/cajas/streets-of-rage-sms-eu-contra.jpg",
+    "lomo": "img/cajas/streets-of-rage-sms-eu-lomo.jpg",
+    "color": "#2b3a86"
+   },
+   "brasil": {
+    "portada": "img/cajas/streets-of-rage-sms-br.jpg",
+    "contraportada": "img/cajas/streets-of-rage-sms-br-contra.jpg",
+    "lomo": "img/cajas/streets-of-rage-sms-br-lomo.jpg",
+    "color": "#c8201c"
+   },
+   "corea": {
+    "portada": "img/cajas/streets-of-rage-sms-kr.jpg",
+    "contraportada": "img/cajas/streets-of-rage-sms-kr-contra.jpg",
+    "lomo": "img/cajas/streets-of-rage-sms-kr-lomo.jpg",
+    "color": "#1d4fa0"
    }
   }
  }
