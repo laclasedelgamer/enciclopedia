@@ -23,6 +23,10 @@
   "game:ninja-baseball-bat-man-arcade-1993": {
    "modelo": "img/maquinas/ninja-baseball-arcade.json",
    "textura": "img/maquinas/ninja-baseball-arcade.jpg"
+  },
+  "game:vigilante-arcade-1988": {
+   "modelo": "img/maquinas/vigilante-arcade.json",
+   "textura": "img/maquinas/vigilante-arcade.jpg"
   }
  }
 }

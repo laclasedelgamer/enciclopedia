@@ -540,6 +540,45 @@
     "lomo": "img/cajas/ninja-baseball-arcade-lomo.jpg",
     "color": "#16130f"
    }
+  },
+  "game:summer-carnival-92-recca-nes-1992": {
+   "japon": {
+    "titulo": "Summer Carnival '92: Recca",
+    "portada": "img/cajas/recca-fc-jp.jpg",
+    "contraportada": "img/cajas/recca-fc-jp-contra.jpg",
+    "lomo": "img/cajas/recca-fc-jp-lomo.jpg",
+    "color": "#08080a"
+   }
+  },
+  "game:eternal-champions-genesis-1993": {
+   "americana": {
+    "portada": "img/cajas/eternal-champions-genesis-us.jpg",
+    "lomo": "img/cajas/eternal-champions-genesis-us-lomo.jpg",
+    "color": "#a31418"
+   },
+   "europa": {
+    "portada": "img/cajas/eternal-champions-genesis-eu.jpg",
+    "contraportada": "img/cajas/eternal-champions-genesis-eu-contra.jpg",
+    "lomo": "img/cajas/eternal-champions-genesis-eu-lomo.jpg",
+    "color": "#0a4f9c"
+   },
+   "japon": {
+    "portada": "img/cajas/eternal-champions-genesis-jp.jpg",
+    "contraportada": "img/cajas/eternal-champions-genesis-jp-contra.jpg",
+    "lomo": "img/cajas/eternal-champions-genesis-jp-lomo.jpg",
+    "color": "#8a8782"
+   },
+   "brasil": {
+    "contraportada": "img/cajas/eternal-champions-genesis-br-contra.jpg",
+    "color": "#a8142a"
+   }
+  },
+  "game:vigilante-arcade-1988": {
+   "japon": {
+    "portada": "img/cajas/vigilante-arcade-folleto.jpg",
+    "contraportada": "img/cajas/vigilante-arcade-folleto-contra.jpg",
+    "color": "#5a1f33"
+   }
   }
  }
 }

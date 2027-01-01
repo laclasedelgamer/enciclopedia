@@ -1143,6 +1143,195 @@
    "secretos": [],
    "actualizado": 1798820000003,
    "huella": "ninja-baseball-bat-man-arcade-1993-1"
+  },
+  {
+   "id": "game:summer-carnival-92-recca-nes-1992",
+   "titulo": "Summer Carnival '92: Recca",
+   "consola": "NES",
+   "anio": "1992",
+   "genero": "Disparos vertical",
+   "desarrolladora": "KID (editado por Naxat Soft)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Extremadamente raro",
+   "precio": "Suelto ~US$584 / Completo ~US$919 / Nuevo ~US$2.940 (cartucho de Famicom)",
+   "disponibilidad": "Muy difícil original; hay muchas copias no oficiales en venta",
+   "historia": "Año 2302. Una flota alienígena ya borró del mapa la galaxia de Andrómeda y ahora viene por la Tierra. Te subes a la nave Recca para frenarla. Es un juego de disparos a una velocidad que nadie creía posible en la Famicom: enemigos por todos lados, música electrónica y casi sin respiro. Son cuatro etapas, y si las terminas se abre una segunda vuelta con siete todavía más duras.",
+   "curiosidades": [
+    "Se creó como juego oficial de un torneo: el Summer Carnival de Naxat Soft, del 17 de julio de 1992.",
+    "Su nombre significa algo así como \"fuego ardiente\".",
+    "Fue pensado para competir: tiene un modo de puntaje de dos minutos y otro contra el reloj de cinco.",
+    "Lo programó Shinobu Yagawa, que después haría Battle Garegga en los salones arcade.",
+    "Salió cuando Japón ya estaba pendiente de la Super Famicom. Vendió poco y hoy es uno de los cartuchos más buscados de la consola.",
+    "Para mostrar tantas cosas a la vez, dibuja parte de los efectos solo la mitad del tiempo. Por eso parpadea.",
+    "En 2012 y 2013 volvió en la tienda de Nintendo 3DS, y así llegó por primera vez a Occidente."
+   ],
+   "notaMundial": "En su época Famitsu le dio solo 19 de 40. Hoy es una leyenda: Nintendo Life le puso 8 de 10. Casi todos aplauden la técnica y la música, y advierten que es dificilísimo para quien empieza.",
+   "halloween": false,
+   "portada": "img/cajas/recca-fc-jp.jpg",
+   "contraportada": "img/cajas/recca-fc-jp-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "",
+   "manualFuente": "",
+   "trucos": [
+    {
+     "nombre": "Vidas infinitas",
+     "donde": "Pantalla \"Change Limit\"",
+     "seq": "Mantén Select antes de que se desvanezca el logo de Naxat. Ahí mantén A + B + ↑ + Select y presiona Start",
+     "efecto": "Vuelves al título con vidas infinitas en todos los modos.",
+     "fuente": "FamiWiki y The Cutting Room Floor",
+     "conf": true
+    },
+    {
+     "nombre": "Prueba de sonido",
+     "donde": "Pantalla de título",
+     "seq": "Elige Normal Game y mantén A + B + Select antes de que se apague la pantalla",
+     "efecto": "Abre el menú para escuchar la música del juego.",
+     "fuente": "FamiWiki",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798830000001,
+   "huella": "summer-carnival-92-recca-nes-1992-1"
+  },
+  {
+   "id": "game:eternal-champions-genesis-1993",
+   "titulo": "Eternal Champions",
+   "consola": "Sega Genesis",
+   "anio": "1993",
+   "genero": "Lucha",
+   "desarrolladora": "Sega Interactive (editado por Sega)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Suelto ~US$7 / Completo ~US$15 / Nuevo ~US$106 (versión americana)",
+   "disponibilidad": "Fácil de conseguir; también está en la Sega Genesis Mini",
+   "historia": "El Campeón Eterno, un ser que lo ve todo, descubre que la humanidad se va a extinguir porque nueve personas clave murieron antes de tiempo. Las rescata justo antes del final, cada una de una época distinta: desde un cazador de la prehistoria hasta un luchador cibernético del año 2345. Pero solo puede devolverle la vida a una. Por eso organiza un torneo: el que gana cambia su destino, y el resto muere como estaba escrito.",
+   "curiosidades": [
+    "Los luchadores vienen de épocas como el 50.000 a.C., la Atlántida, los juicios de Salem de 1692 y el Chicago de los años 20.",
+    "Los remates se llaman Overkills y los hace el escenario: hay que derribar al rival en el punto exacto.",
+    "Los golpes especiales gastan una barra de energía interior. Burlarte del rival le baja la suya.",
+    "Se pensó para el Activator, el aro de Sega que detectaba patadas y puñetazos en el aire. Con él recibías la mitad del daño.",
+    "Vendió más de 1,6 millones de copias.",
+    "Tuvo una segunda parte en Sega CD y dos aventuras: Chicago Syndicate (Game Gear) y X-Perts (Genesis).",
+    "Habría una tercera en Saturn, pero se canceló. Según su creador, Sega de Japón prefirió apostar por Virtua Fighter.",
+    "En 2024 se anunció una película."
+   ],
+   "notaMundial": "Dividió a la crítica. La inglesa Mean Machines Sega le dio 97% y lo comparó con Street Fighter II; Electronic Gaming Monthly fue de 8 a 5 según el redactor. Su promedio en GameRankings es de 62,5%.",
+   "halloween": false,
+   "portada": "img/cajas/eternal-champions-genesis-us.jpg",
+   "contraportada": "",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/download/SEGAGenesisMegaDriveManuals/Eternal%20Champions%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Cómo hacer un Overkill",
+     "donde": "En el round que decide la pelea",
+     "seq": "Termina con un golpe fuerte o un lanzamiento, y que el rival caiga en el punto exacto",
+     "efecto": "El escenario lo remata.",
+     "fuente": "FAQ de Dave Woodall (1994)",
+     "conf": true
+    },
+    {
+     "nombre": "Overkill de Xavier",
+     "donde": "Escenario de Xavier",
+     "seq": "Haz caer al rival en el centro del fuego",
+     "efecto": "Activa el remate del escenario.",
+     "fuente": "FAQ de Dave Woodall (1994)",
+     "conf": true
+    },
+    {
+     "nombre": "Overkill de Blade",
+     "donde": "Escenario de Blade",
+     "seq": "Haz caer al rival al centro, bajo el ventilador gigante",
+     "efecto": "Activa el remate del escenario.",
+     "fuente": "FAQ de Dave Woodall (1994)",
+     "conf": true
+    },
+    {
+     "nombre": "Overkill de Larcen",
+     "donde": "Escenario de Larcen",
+     "seq": "Haz caer al rival justo al lado de la boletería",
+     "efecto": "Activa el remate del escenario.",
+     "fuente": "FAQ de Dave Woodall (1994)",
+     "conf": true
+    },
+    {
+     "nombre": "Overkill de Rax",
+     "donde": "Escenario de Rax",
+     "seq": "Haz caer al rival justo a la derecha de la estatua del dragón",
+     "efecto": "Activa el remate del escenario.",
+     "fuente": "FAQ de Dave Woodall (1994)",
+     "conf": true
+    },
+    {
+     "nombre": "Burla",
+     "donde": "Durante la pelea (control de 6 botones)",
+     "seq": "X + Z",
+     "efecto": "Baja la energía interior del rival, a cambio de un poco de la tuya.",
+     "fuente": "FAQ de Dave Woodall (1994) y Wikipedia",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798830000002,
+   "huella": "eternal-champions-genesis-1993-1"
+  },
+  {
+   "id": "game:vigilante-arcade-1988",
+   "titulo": "Vigilante",
+   "consola": "Arcade",
+   "anio": "1988",
+   "genero": "Beat ’em up",
+   "desarrolladora": "Irem (en Norteamérica, Data East)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Raro",
+   "precio": "Sin precio estable. Máquinas completas ofrecidas en eBay entre ~US$3.000 y US$3.700",
+   "disponibilidad": "Máquina original difícil de encontrar; está en Switch y PlayStation 4 (Arcade Archives)",
+   "historia": "Nueva York, 1988. La pandilla de los Skinheads, dirigida por el Giant Devil, secuestra a Madonna, y la policía no puede con ellos. Un maestro de artes marciales decide hacer justicia por su cuenta. Son cinco etapas a puño, patada y nunchaku: la calle, un cementerio de autos, el puente de Brooklyn, un callejón y un edificio en construcción.",
+   "curiosidades": [
+    "Es el heredero espiritual de Kung-Fu Master, también de Irem.",
+    "Nació como una secuela directa, Beyond Kung-Fu, que se probó en 1987 y no funcionó. Irem la rehízo con ambiente estadounidense.",
+    "Si te golpean mientras llevas los nunchakus, los pierdes.",
+    "En la versión de Master System, Madonna pasó a llamarse Maria y los Skinheads, Rogues.",
+    "En abril de 1988 fue el segundo arcade de mesa más exitoso de Japón, según la revista Game Machine.",
+    "El folleto japonés muestra la recompensa por cada jefe, como si fueran carteles de \"se busca\".",
+    "El panel de control imita un muro de ladrillos lleno de grafitis, y entre ellos están las firmas de Irem y Data East."
+   ],
+   "notaMundial": "Pegó fuerte en los salones japoneses. De sus conversiones, la de TurboGrafx-16 es la más fiel al arcade; las de computadoras europeas tuvieron notas disparejas.",
+   "halloween": false,
+   "portada": "img/cajas/vigilante-arcade-folleto.jpg",
+   "contraportada": "img/cajas/vigilante-arcade-folleto-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/details/ArcadeGameManualVigilante",
+   "manualFuente": "Internet Archive (manual de servicio, inglés)",
+   "trucos": [
+    {
+     "nombre": "Soltarse de un agarre",
+     "donde": "Durante la pelea",
+     "seq": "Mueve la palanca rápido a ← y →",
+     "efecto": "Te sacas de encima a los enemigos que te sujetan.",
+     "fuente": "Folleto oficial y MobyGames",
+     "conf": true
+    },
+    {
+     "nombre": "Usar los nunchakus",
+     "donde": "Cuando aparecen en el suelo",
+     "seq": "Recógelos y usa Puño",
+     "efecto": "Golpeas con ellos hasta que te hagan daño.",
+     "fuente": "Panel de control original",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798830000003,
+   "huella": "vigilante-arcade-1988-1"
   }
  ]
 }
