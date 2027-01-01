@@ -587,6 +587,15 @@
     "lomo": "img/cajas/mad-dog-mccree-sega-cd-us-lomo.jpg",
     "color": "#2a2c2e"
    }
+  },
+  "game:3-ninjas-kick-back-sega-cd-1994": {
+   "americana": {
+    "prefijo": "Caja no oficial, hecha por fans: ",
+    "portada": "img/cajas/3-ninjas-sega-cd-fan.jpg",
+    "contraportada": "img/cajas/3-ninjas-sega-cd-fan-contra.jpg",
+    "lomo": "img/cajas/3-ninjas-sega-cd-fan-lomo.jpg",
+    "color": "#2a2c2e"
+   }
   }
  }
 }

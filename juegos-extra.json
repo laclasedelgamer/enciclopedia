@@ -1425,6 +1425,74 @@
    "secretos": [],
    "actualizado": 1798840000001,
    "huella": "mad-dog-mccree-sega-cd-1993-1"
+  },
+  {
+   "id": "game:3-ninjas-kick-back-sega-cd-1994",
+   "titulo": "3 Ninjas Kick Back",
+   "consola": "Sega CD",
+   "anio": "1994",
+   "genero": "Acción / plataformas",
+   "desarrolladora": "Malibu Interactive (editado por Sony Imagesoft)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Raro",
+   "precio": "Suelto ~US$40 / Completo ~US$128 / Nuevo ~US$320 (paquete doble con Hook)",
+   "disponibilidad": "Difícil de conseguir; solo se vendió en un paquete doble junto a Hook",
+   "historia": "Hace 50 años, el maestro Mori ganó una daga ceremonial en un torneo ninja, y su eterno rival Koga se la arrebató. La daga es parte de la llave de una cueva llena de oro. Mori ya está viejo para recuperarla, así que envía a sus tres nietos: Rocky, Colt y Tum-Tum. Eliges a uno, solo o con un amigo, y peleas por bosques, cuevas y jardines japoneses hasta enfrentar a Koga.",
+   "curiosidades": [
+    "En Sega CD nunca se vendió solo: venía en un paquete doble con Hook, también de Sony Imagesoft.",
+    "Por eso la caja individual que ves aquí está hecha por fans. La original muestra los dos juegos.",
+    "Está basado en la película 3 Ninjas Kick Back, estrenada el 6 de mayo de 1994.",
+    "Victor Wong, el abuelo Mori del cine, aparece en videos grabados para esta versión, donde cuenta la historia y da consejos.",
+    "Tiene dos etapas en primera persona que no están en Super Nintendo ni en Genesis: una sobre ruedas y otra en ala delta.",
+    "Cada hermano pelea distinto: Rocky con bastón, Colt con espada y Tum-Tum con dos sai.",
+    "La versión de Genesis la editó Psygnosis, mientras que las de Super Nintendo y Sega CD fueron de Sony Imagesoft."
+   ],
+   "notaMundial": "Pasó casi sin que la prensa lo mirara. GamePro criticó en 1995 la versión de Super Nintendo por sus gráficos anticuados, aunque le gustó el modo para dos. Hoy la de Sega CD tiene mejor fama: Sega-16 le puso 7 de 10, la llamó una joya escondida y elogió su música.",
+   "halloween": false,
+   "portada": "img/cajas/3-ninjas-sega-cd-fan.jpg",
+   "contraportada": "img/cajas/3-ninjas-sega-cd-fan-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/details/3_Ninjas_Kick_Back_1994_Sony_Imagesoft_US",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Selección de nivel",
+     "donde": "Menú principal",
+     "seq": "← A → ↓",
+     "efecto": "Un sonido confirma el código. Después de elegir personaje aparece la selección de nivel.",
+     "fuente": "The Cutting Room Floor",
+     "conf": true
+    },
+    {
+     "nombre": "Ataque especial",
+     "donde": "Durante la partida",
+     "seq": "A + B",
+     "efecto": "Cada hermano hace su golpe especial. Gasta energía, así que guárdalo para emergencias.",
+     "fuente": "Manual oficial",
+     "conf": true
+    },
+    {
+     "nombre": "Vidas extra",
+     "donde": "Durante la partida",
+     "seq": "Junta 100 yenes en monedas",
+     "efecto": "Ganas una vida. También recibes una a los 10.000, 25.000, 50.000 y 100.000 puntos.",
+     "fuente": "Manual oficial",
+     "conf": true
+    },
+    {
+     "nombre": "Zonas escondidas",
+     "donde": "En varias etapas",
+     "seq": "Usa bombas y agáchate para gatear por los huecos",
+     "efecto": "Algunas salas secretas solo se abren con una explosión.",
+     "fuente": "Manual oficial",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798850000001,
+   "huella": "3-ninjas-kick-back-sega-cd-1994-1"
   }
  ]
 }
