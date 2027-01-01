@@ -380,6 +380,56 @@
     "lomo": "img/cajas/streets-of-rage-sms-kr-lomo.jpg",
     "color": "#1d4fa0"
    }
+  },
+  "game:metal-storm-nes-1991": {
+   "americana": {
+    "portada": "img/cajas/metal-storm-nes-us.jpg",
+    "contraportada": "img/cajas/metal-storm-nes-us-contra.jpg",
+    "lomo": "img/cajas/metal-storm-nes-us-lomo.jpg",
+    "color": "#a9a8a0"
+   },
+   "japon": {
+    "titulo": "Jūryoku Sōkō Metal Storm",
+    "portada": "img/cajas/metal-storm-nes-jp.jpg",
+    "contraportada": "img/cajas/metal-storm-nes-jp-contra.jpg",
+    "lomo": "img/cajas/metal-storm-nes-jp-lomo.jpg",
+    "color": "#22c9ac"
+   }
+  },
+  "game:avenging-spirit-gb-1992": {
+   "americana": {
+    "portada": "img/cajas/avenging-spirit-gb-us.jpg",
+    "contraportada": "img/cajas/avenging-spirit-gb-us-contra.jpg",
+    "lomo": "img/cajas/avenging-spirit-gb-us-lomo.jpg",
+    "color": "#1f4f9f"
+   },
+   "europa": {
+    "portada": "img/cajas/avenging-spirit-gb-eu.jpg",
+    "contraportada": "img/cajas/avenging-spirit-gb-eu-contra.jpg",
+    "color": "#2b62ae"
+   }
+  },
+  "game:hagane-the-final-conflict-snes-1995": {
+   "americana": {
+    "portada": "img/cajas/hagane-snes-us.jpg",
+    "contraportada": "img/cajas/hagane-snes-us-contra.jpg",
+    "lomo": "img/cajas/hagane-snes-us-lomo.jpg",
+    "lomo2": "img/cajas/hagane-snes-us-lomo2.jpg",
+    "color": "#0c0c0e"
+   },
+   "europa": {
+    "portada": "img/cajas/hagane-snes-eu.jpg",
+    "contraportada": "img/cajas/hagane-snes-eu-contra.jpg",
+    "lomo": "img/cajas/hagane-snes-eu-lomo.jpg",
+    "color": "#00582c"
+   },
+   "japon": {
+    "titulo": "Hagane",
+    "portada": "img/cajas/hagane-snes-jp.jpg",
+    "contraportada": "img/cajas/hagane-snes-jp-contra.jpg",
+    "lomo": "img/cajas/hagane-snes-jp-lomo.jpg",
+    "color": "#14207c"
+   }
   }
  }
 }

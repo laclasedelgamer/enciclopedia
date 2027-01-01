@@ -544,6 +544,160 @@
    "secretos": [],
    "actualizado": 1798514000000,
    "huella": "streets-of-rage-master-system-1993-1"
+  },
+  {
+   "id": "game:metal-storm-nes-1991",
+   "titulo": "Metal Storm",
+   "consola": "NES",
+   "anio": "1991",
+   "genero": "Acción / plataformas",
+   "desarrolladora": "Tamtex (editado por Irem)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Raro",
+   "precio": "Suelto ~US$129 / Completo ~US$488 / Nuevo ~US$1.950",
+   "disponibilidad": "Difícil de conseguir original; en 2019 se reeditó en cartucho",
+   "historia": "Año 2501. El cañón láser de una base de defensa en Plutón se descontrola: ya destruyó Neptuno y ahora apunta a la Tierra. Tú piloteas el M-308 Gunner, un robot capaz de invertir la gravedad, y tienes que llegar al corazón de la base para activar su autodestrucción. Son seis etapas de dos partes y una séptima donde vuelves a pelear con todos los jefes.",
+   "curiosidades": [
+    "Todo el juego gira en torno a invertir la gravedad: con un salto pasas del piso al techo, y los enemigos y trampas están pensados para eso.",
+    "Fue portada de Nintendo Power en marzo de 1991, con una guía de 12 páginas. Aun así vendió poco: la Super Nintendo ya venía en camino.",
+    "Simula fondos que se mueven a distintas velocidades, algo que la NES no hacía por sí sola. Lo lograron con un chip especial en el cartucho.",
+    "La versión japonesa salió un año después, en abril de 1992, con introducción animada, más historia y otros colores para el robot.",
+    "La caja japonesa cuenta otra historia: el año es 3521 y el enemigo es un planeta móvil llamado Gigadeth.",
+    "Al terminarlo se abre el modo Experto, que cambia de lugar enemigos y trampas y quita casi todas las mejoras."
+   ],
+   "notaMundial": "Electronic Gaming Monthly le dio 7,75 de 10, Mean Machines 88%, Computer and Video Games 88 de 100 y Famitsu 24 de 40. Con los años ganó fama de joya oculta: IGN lo puso en el puesto 46 de los mejores juegos de NES.",
+   "halloween": false,
+   "portada": "img/cajas/metal-storm-nes-us.jpg",
+   "contraportada": "img/cajas/metal-storm-nes-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/download/nes-manual-archive/Metal%20Storm.pdf",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Modo Experto desde el inicio",
+     "donde": "Pantalla de contraseña (versión americana)",
+     "seq": "8BF SMCX S8L",
+     "efecto": "Empiezas la etapa 1 en modo Experto, sin tener que terminar antes el juego.",
+     "fuente": "ChapterCheats y Cheat Code Central",
+     "conf": true
+    },
+    {
+     "nombre": "Contraseñas de etapas",
+     "donde": "Pantalla de contraseña (versión americana)",
+     "seq": "276 P3RF 7VJ · DH4 GQCC BN7 · 8K6 3CR1 739 · 94J LZH3 93G",
+     "efecto": "Llevan, en ese orden, a las etapas 3, 5, 6 y 7.",
+     "fuente": "Neoseeker y Console Database",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798803000001,
+   "huella": "metal-storm-nes-1991-1"
+  },
+  {
+   "id": "game:avenging-spirit-gb-1992",
+   "titulo": "Avenging Spirit",
+   "consola": "Game Boy",
+   "anio": "1992",
+   "genero": "Acción / plataformas",
+   "desarrolladora": "C.P. Brain (editado por Jaleco)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Muy raro",
+   "precio": "Suelto ~US$168 / Completo ~US$570 / Nuevo ~US$1.311",
+   "disponibilidad": "Muy difícil de conseguir original; en 2022 se reeditó en cartucho",
+   "historia": "Unos gánsteres te matan durante un paseo con tu novia y se la llevan. Quieren el secreto de la energía fantasma que investiga su padre. Convertido en espíritu, puedes meterte en el cuerpo de tus enemigos y usar sus habilidades para rescatarla. Hay unos 20 cuerpos distintos para poseer y seis niveles por recorrer.",
+   "curiosidades": [
+    "En Japón se llama Phantasm. Nació en los arcades en 1991 y en los 90 su única versión casera fue la de Game Boy.",
+    "La portada americana muestra a un gánster de carne y hueso con metralleta. La europea muestra lo que de verdad es: un fantasmita simpático.",
+    "Cada cuerpo juega distinto. Hay ninjas, brujas, vampiros, dragones, robots y beisbolistas. Si te quedas sin cuerpo, el fantasma pierde energía hasta encontrar otro.",
+    "Tiene final bueno y final malo: depende de que juntes las tres llaves para liberar a tu novia.",
+    "La contraportada europea que aparece en la app es la alemana. Su título dice \"¡Rata asquerosa!\", igual que la americana.",
+    "En 2011 llegó a la consola virtual de Nintendo 3DS, y en 2022 volvió en cartucho de Game Boy."
+   ],
+   "notaMundial": "No encontré notas confirmadas de revistas de la época para la versión de Game Boy. Nintendo Life la calificó con 8 de 10 al llegar a Nintendo 3DS, y MobyGames le calcula un promedio de 66% entre todas sus versiones. Hoy se la considera una de las joyas ocultas de la portátil.",
+   "halloween": false,
+   "portada": "img/cajas/avenging-spirit-gb-us.jpg",
+   "contraportada": "img/cajas/avenging-spirit-gb-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://gbmanuals.blob.core.windows.net/gb-manuals/avenging-spirit.pdf",
+   "manualFuente": "kleemans.ch (inglés)",
+   "trucos": [
+    {
+     "nombre": "Modo Experto",
+     "donde": "Pantalla de título",
+     "seq": "↑ + A + B",
+     "efecto": "Mantén los tres a la vez hasta oír un sonido y luego presiona Start.",
+     "fuente": "GameFAQs",
+     "conf": true
+    },
+    {
+     "nombre": "Saltar nivel",
+     "donde": "Con el juego en pausa",
+     "seq": "A, B, B, A, A, B, B, A",
+     "efecto": "Pasas al nivel siguiente.",
+     "fuente": "Cheat Happens y Planet Cheats",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798803000002,
+   "huella": "avenging-spirit-gb-1992-1"
+  },
+  {
+   "id": "game:hagane-the-final-conflict-snes-1995",
+   "titulo": "Hagane: The Final Conflict",
+   "consola": "SNES",
+   "anio": "1995",
+   "genero": "Acción / plataformas",
+   "desarrolladora": "CAProduction y Red (editado por Hudson Soft)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Muy raro",
+   "precio": "Suelto ~US$1.450 / Completo ~US$3.355 / Nuevo ~US$10.736",
+   "disponibilidad": "Muy difícil de conseguir; la versión japonesa y la europea cuestan bastante menos",
+   "historia": "El clan Koma masacra al clan Fuma y le roba el Santo Grial. Un solo guerrero sobrevive, al borde de la muerte. Un anciano llamado Momochi le salva lo único que queda, el cerebro, y lo pone en un cuerpo de máquina. Así nace Hagane, mitad ninja y mitad cyborg, que parte a vengarse. Son cinco capítulos divididos en 19 etapas cortas y muy exigentes.",
+   "curiosidades": [
+    "Hagane significa \"acero\" en japonés.",
+    "Los personajes los diseñó el artista japonés Keita Amemiya. Su nombre aparece destacado en la contraportada japonesa.",
+    "Manejas cuatro armas que cambias al instante: espada, cadena, shuriken y granadas. Además hay patadas, barridas, rebotes en paredes y doble salto.",
+    "Por años se dijo que en Estados Unidos solo se arrendaba en Blockbuster. Nunca apareció una prueba, y hay evidencia de que se vendió en tiendas normales.",
+    "Ese rumor ayudó a inflar su precio: pasó de unos 20 o 40 dólares a ser uno de los cartuchos más caros de la consola.",
+    "Una etapa usa el Modo 7 de la Super Nintendo para hacer girar el fondo mientras peleas sobre una nave.",
+    "En Japón salió el 18 de noviembre de 1994. A Europa y Estados Unidos llegó en 1995."
+   ],
+   "notaMundial": "Computer and Video Games le dio 91 de 100, Official Nintendo Magazine 90 de 100, GamesMaster 81%, Super Play 74% y Game Informer 7,5 de 10. La revista Total! lo ubicó 45° entre los 100 mejores de Super Nintendo en 1995. Gustaron el control y el diseño; se criticó que fuera tan oscuro y difícil.",
+   "halloween": false,
+   "portada": "img/cajas/hagane-snes-us.jpg",
+   "contraportada": "img/cajas/hagane-snes-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/details/snes_Hagane_The_Final_Conflict_USA",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Continuaciones infinitas",
+     "donde": "Pantalla de configuración, opción de música",
+     "seq": "9, 8, 7, 6",
+     "efecto": "Reproduce esas canciones en ese orden.",
+     "fuente": "GameFAQs",
+     "conf": true
+    },
+    {
+     "nombre": "Selección de nivel (solo versión japonesa)",
+     "donde": "Pantalla de configuración, prueba de música",
+     "seq": "04, 03, 10, 18",
+     "efecto": "Reproduce esas canciones, empieza a jugar, pon pausa y presiona L + R + X. Párate bajo el número del nivel y presiona B.",
+     "fuente": "The Cutting Room Floor y GameFAQs",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798803000003,
+   "huella": "hagane-the-final-conflict-snes-1995-1"
   }
  ]
 }
