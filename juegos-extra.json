@@ -1332,6 +1332,99 @@
    "secretos": [],
    "actualizado": 1798830000003,
    "huella": "vigilante-arcade-1988-1"
+  },
+  {
+   "id": "game:mad-dog-mccree-sega-cd-1993",
+   "titulo": "Mad Dog McCree",
+   "consola": "Sega CD",
+   "anio": "1993",
+   "genero": "Disparos con pistola de luz / película interactiva",
+   "desarrolladora": "American Laser Games",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Suelto ~US$15 / Completo ~US$28 / Nuevo ~US$85",
+   "disponibilidad": "Se consigue usado; también salió en Wii, 3DS, PlayStation 3 y PC",
+   "historia": "Llegas como forastero a un pueblo del Viejo Oeste y te encuentras con un desastre: el bandido Mad Dog McCree y su pandilla secuestraron al alcalde y a su hija, y encerraron al sheriff en su propia cárcel. Te toca sacar el revólver. Pasas por la cantina, detienes un asalto al banco, buscas un mapa en la mina y llegas a la guarida para el duelo final. Todo está filmado con actores de verdad, y tú decides en qué orden vas a cada lugar.",
+   "curiosidades": [
+    "Fue el primer juego de American Laser Games. La empresa nació de otra que hacía simuladores de tiro para entrenar policías.",
+    "Se filmó en Nuevo México, con actores de la zona y un presupuesto de apenas 125.000 dólares.",
+    "El actor que hace de Mad Dog, Russ Dillen, era rubio y se tiñó el pelo de negro. Su esposa aparece en la cantina.",
+    "La máquina arcade, de 1990, usaba un reproductor de LaserDisc controlado por una placa de Commodore Amiga 500.",
+    "Entre febrero y abril de 1991 fue el arcade nuevo que más recaudó en Estados Unidos, según la revista RePlay.",
+    "En Sega CD se juega con el control, el Mega Mouse o pistolas como la Menacer.",
+    "Se anunció una versión para Atari Jaguar CD que nunca salió.",
+    "Tuvo una segunda parte, Mad Dog II: The Lost Gold, que también llegó a Sega CD."
+   ],
+   "notaMundial": "En el arcade fue un éxito; en Sega CD, las notas fueron tibias: MegaTech 61%, Mega 59% y Mega Power 58%. GamePro criticó la imagen granulada, aunque la consideró la mejor versión casera hasta ese momento por aceptar pistola de luz.",
+   "halloween": false,
+   "portada": "img/cajas/mad-dog-mccree-sega-cd-us.jpg",
+   "contraportada": "img/cajas/mad-dog-mccree-sega-cd-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/download/SEGACDManuals/Mad%20Dog%20McCree%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Recargar",
+     "donde": "Durante la partida",
+     "seq": "Con el control: baja la mira hasta el fondo de la pantalla y presiona A. Con la Menacer: dispara fuera de la pantalla",
+     "efecto": "Vuelves a tener el revólver cargado.",
+     "fuente": "Manual oficial",
+     "conf": true
+    },
+    {
+     "nombre": "Mover la mira más rápido",
+     "donde": "Con el control",
+     "seq": "Mantén B (x2), C (x4) o B + C (x8)",
+     "efecto": "La mira se mueve más rápido. Sin esto, varios duelos son casi imposibles.",
+     "fuente": "Manual oficial",
+     "conf": true
+    },
+    {
+     "nombre": "Balas extra",
+     "donde": "En muchas escenas",
+     "seq": "Dispara a las calaveras de vaca y a las escupideras",
+     "efecto": "Ganas balas adicionales. Hazlo solo si no hay un pistolero apuntándote.",
+     "fuente": "FMV World y Museum of the Game",
+     "conf": true
+    },
+    {
+     "nombre": "Pasar la mina",
+     "donde": "Mina",
+     "seq": "Dispara al objeto correcto (sartén de oro, letrero de la mina u horqueta) y después a la lámpara de la caja",
+     "efecto": "Consigues el mapa. El objeto cambia de una partida a otra; si fallas, la mina explota.",
+     "fuente": "Speedrun.com y GameFAQs",
+     "conf": true
+    },
+    {
+     "nombre": "Entrar a la guarida",
+     "donde": "Guarida de Mad Dog",
+     "seq": "Dispara a la chimenea y luego a los bandidos que salgan",
+     "efecto": "El último en salir es el alcalde: no le dispares.",
+     "fuente": "Speedrun.com y Museum of the Game",
+     "conf": true
+    },
+    {
+     "nombre": "Duelo final",
+     "donde": "Enfrentamiento con Mad Dog",
+     "seq": "Dispárale a las dos manos",
+     "efecto": "Lleva chaleco antibalas, así que el pecho no sirve.",
+     "fuente": "Wikipedia",
+     "conf": true
+    },
+    {
+     "nombre": "Volver al inicio",
+     "donde": "En cualquier momento",
+     "seq": "Mantén A + B + C y presiona Start",
+     "efecto": "Regresas a la pantalla de inicio.",
+     "fuente": "Manual oficial",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798840000001,
+   "huella": "mad-dog-mccree-sega-cd-1993-1"
   }
  ]
 }

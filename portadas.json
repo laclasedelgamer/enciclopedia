@@ -579,6 +579,14 @@
     "contraportada": "img/cajas/vigilante-arcade-folleto-contra.jpg",
     "color": "#5a1f33"
    }
+  },
+  "game:mad-dog-mccree-sega-cd-1993": {
+   "americana": {
+    "portada": "img/cajas/mad-dog-mccree-sega-cd-us.jpg",
+    "contraportada": "img/cajas/mad-dog-mccree-sega-cd-us-contra.jpg",
+    "lomo": "img/cajas/mad-dog-mccree-sega-cd-us-lomo.jpg",
+    "color": "#2a2c2e"
+   }
   }
  }
 }
