@@ -937,6 +937,212 @@
    "secretos": [],
    "actualizado": 1798810000005,
    "huella": "pulseman-genesis-1994-1"
+  },
+  {
+   "id": "game:astal-sega-saturn-1995",
+   "titulo": "Astal",
+   "consola": "Sega Saturn",
+   "anio": "1995",
+   "genero": "Plataformas / acción",
+   "desarrolladora": "Sega",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Suelto ~US$49 / Completo ~US$110 / Nuevo ~US$235 (versión americana)",
+   "disponibilidad": "Se consigue usado; nunca se ha vuelto a publicar",
+   "historia": "La diosa Antowas creó el mundo de Quartilia con joyas. De una gema verde nació Leda, que da vida a las cosas; de una roja, Astal, que debía protegerla. Cuando el guerrero Geist la secuestra, Astal destroza medio mundo por rescatarla y lo castigan encerrándolo en la luna. Geist vuelve a llevarse a Leda, y Astal rompe sus cadenas para ir a buscarla. Lo acompaña un pájaro testarudo que no lo deja solo.",
+   "curiosidades": [
+    "Los gráficos están dibujados a mano. Sega lo usó para lucir el 2D de la Saturn cuando todos miraban el 3D.",
+    "Las escenas animadas son de Tokyo Movie Shinsha, un histórico estudio de anime japonés.",
+    "Un segundo jugador puede controlar al pájaro y ayudar en la pelea.",
+    "La versión americana es más difícil: 3 puntos de vida y una sola continuación. La japonesa da 5 puntos y continuaciones sin límite.",
+    "La canción japonesa \"Let Me Try Again\" perdió la voz en la versión americana, pero sigue en el disco: se escucha poniéndolo en un reproductor de CD.",
+    "El lomo de la caja americana no lleva el nombre del juego, solo el logo de Sega Saturn.",
+    "Astal aparece de visita en los cómics de Sonic de Archie, como en el número 50.",
+    "Según Famitsu, en Japón vendió 23.919 copias."
+   ],
+   "notaMundial": "Dividió a la prensa: VideoGames le dio 9 de 10, GamePro 80 de 100 y Famitsu 24 de 40, mientras Edge lo dejó en 5 de 10 e IGN en 3 de 10. Años después, en 2008, la misma IGN lo puso entre los mejores juegos de Sega Saturn.",
+   "halloween": false,
+   "portada": "img/cajas/astal-saturn-us.jpg",
+   "contraportada": "img/cajas/astal-saturn-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/download/SEGASaturnManuals_201812/Astal%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Selección de nivel",
+     "donde": "Opciones, y luego el menú principal",
+     "seq": "Control 2, en Opciones: ←, →, ←, →, ↑, ↓, L, R, Start. Control 1, en el menú: ↑, ↓, ←, →, L, R, A, Y, C, Z, B, X",
+     "efecto": "Primero aparece \"Secret Mode\" y después se agrega la selección de nivel al menú.",
+     "fuente": "The Cutting Room Floor",
+     "conf": true
+    },
+    {
+     "nombre": "Invencible",
+     "donde": "Con el juego en pausa",
+     "seq": "↓, Y, ←, A, ↓, B, →, C",
+     "efecto": "Si sale bien, se escucha el silbido del pájaro.",
+     "fuente": "GameRevolution",
+     "conf": true
+    },
+    {
+     "nombre": "Volver a empezar el nivel",
+     "donde": "Con el juego en pausa",
+     "seq": "L, A, R, C, B y luego Start",
+     "efecto": "Astal se rinde y vuelves al inicio del nivel.",
+     "fuente": "Console Database",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798820000001,
+   "huella": "astal-sega-saturn-1995-1"
+  },
+  {
+   "id": "game:gunners-heaven-playstation-1995",
+   "titulo": "Gunners Heaven (Rapid Reload)",
+   "consola": "PlayStation",
+   "anio": "1995",
+   "genero": "Corre y dispara",
+   "desarrolladora": "Media.Vision (editado por Sony)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Raro",
+   "precio": "Japonesa: suelto ~US$83 / completo ~US$88. Europea: suelto ~US$89 / completo ~US$301 / nuevo ~US$784",
+   "disponibilidad": "La japonesa se consigue; la europea es difícil y cara",
+   "historia": "Dos cazadores de tesoros, Axel Sonics y Ruka Hetfield, persiguen una piedra legendaria llamada Valkiry. El problema es que también la quieren los Pumpkin Heads, un grupo terrorista que sueña con dominar el mundo. Eliges a uno de los dos y avanzas por seis etapas a puro disparo, con jefes enormes. Cada personaje tiene sus propias armas y su propio final.",
+   "curiosidades": [
+    "En Japón se llama Gunners Heaven y en Europa, Rapid Reload.",
+    "Nunca salió en Estados Unidos. Se dice que Sony de ese país no quería juegos en 2D para PlayStation.",
+    "La caja estilo americano con clasificación \"M\" que ves aquí la hicieron fans: esa edición no existió.",
+    "Lo hizo Media.Vision, el estudio que después creó la saga de rol Wild Arms.",
+    "Se parece tanto a Gunstar Heroes que varias revistas lo trataron de copia.",
+    "Tienes un gancho para colgarte de paredes y techos, y mientras lo usas no recibes daño.",
+    "En Japón vendió 83.942 copias, según Famitsu. En 2018, Den of Geek lo nombró entre los juegos más subestimados de PlayStation."
+   ],
+   "notaMundial": "Recepción muy pareja hacia el medio: Computer and Video Games le dio 89 de 100, Next Generation 4 de 5 y Famitsu 26 de 40, pero la revista oficial inglesa de PlayStation lo dejó en 5 de 10 y Maximum en 2 de 5.",
+   "halloween": false,
+   "portada": "img/cajas/gunners-heaven-ps1-jp.jpg",
+   "contraportada": "img/cajas/gunners-heaven-ps1-jp-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "",
+   "manualFuente": "",
+   "trucos": [
+    {
+     "nombre": "Menú de códigos",
+     "donde": "Pantalla de título, tras la intro",
+     "seq": "Mantén L1 + L2 + R1 + R2 y presiona Select",
+     "efecto": "Abre una pantalla para escribir códigos de dos letras.",
+     "fuente": "Cheat Code Central y PSX Data Center",
+     "conf": true
+    },
+    {
+     "nombre": "Elegir etapa",
+     "donde": "Menú de códigos",
+     "seq": "MA, UT, RH, MK o HT",
+     "efecto": "Empiezas en la etapa 2, 3, 4, 5 o 6, en ese orden.",
+     "fuente": "Cheat Code Central",
+     "conf": true
+    },
+    {
+     "nombre": "Nueve bombas",
+     "donde": "Menú de códigos",
+     "seq": "YI",
+     "efecto": "Comienzas con nueve bombas.",
+     "fuente": "Cheat Code Central",
+     "conf": true
+    },
+    {
+     "nombre": "Arma potenciada",
+     "donde": "Menú de códigos",
+     "seq": "SS",
+     "efecto": "El tiempo de arma potenciada parte en 999 segundos.",
+     "fuente": "Cheat Code Central",
+     "conf": true
+    },
+    {
+     "nombre": "Personaje pequeño o gigante",
+     "donde": "Menú de códigos",
+     "seq": "CM (pequeño) o QB (gigante)",
+     "efecto": "Cambia el tamaño en pantalla, pero no la zona donde te golpean.",
+     "fuente": "Cheat Code Central",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798820000002,
+   "huella": "gunners-heaven-playstation-1995-1"
+  },
+  {
+   "id": "game:ninja-baseball-bat-man-arcade-1993",
+   "titulo": "Ninja Baseball Bat Man",
+   "consola": "Arcade",
+   "anio": "1993",
+   "genero": "Beat ’em up",
+   "desarrolladora": "Irem",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Muy raro",
+   "precio": "Sin precio estable. Placas sueltas: se han ofrecido entre ~US$300 y US$550 en foros de coleccionistas",
+   "disponibilidad": "Muy difícil de encontrar original; tiene una nueva versión de diciembre de 2026",
+   "historia": "Alguien se robó las reliquias del Salón de la Fama del Béisbol, y el comisionado llama a los únicos capaces de recuperarlas: cuatro ninjas vestidos de beisbolistas. José, Ryno, Roger y Straw recorren Estados Unidos repartiendo batazos a pelotas, guantes y cartas con vida propia. Después de cada jefe viene un minijuego. Pueden jugar hasta cuatro a la vez.",
+   "curiosidades": [
+    "Solo se vendieron 1.042 unidades en el mundo: 489 en Japón, 510 en el resto de Asia y apenas 43 en Norteamérica.",
+    "Lo ideó Drew Maniscalco, vendedor de Irem en Estados Unidos, inspirado en el éxito de Batman y las Tortugas Ninja en el cine.",
+    "Los cuatro héroes son guiños a beisbolistas reales: José Canseco, Ryne Sandberg, Roger Clemens y Darryl Strawberry.",
+    "Al principio iba a ser un juego de plataformas para una persona, al estilo de Super Mario Bros.",
+    "En Japón se llama Yakyuu Kakutou League Man, un homenaje a las series de héroes como Super Sentai.",
+    "Se hizo famoso años después, gracias a los emuladores.",
+    "Si miras bien el folleto, hay publicidad de otros juegos de Irem, como R-Type III.",
+    "En diciembre de 2026 llegó una nueva versión, Ninja Baseball League-Man: Bases Loaded, para PC, Switch 2, PlayStation 5 y Xbox Series."
+   ],
+   "notaMundial": "En Japón fue un éxito en los salones y tuvo buenas críticas. En Estados Unidos pasó casi sin que nadie lo viera. Hoy es un juego de culto, muy querido entre los fans de los beat ’em up.",
+   "halloween": false,
+   "portada": "img/cajas/ninja-baseball-arcade-folleto.jpg",
+   "contraportada": "img/cajas/ninja-baseball-arcade-folleto-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/details/arcademanual_Ninja_Baseball_Bat_Man_JP",
+   "manualFuente": "Internet Archive (manual de la placa)",
+   "trucos": [
+    {
+     "nombre": "Barrida",
+     "donde": "Durante la pelea",
+     "seq": "Corre y presiona Ataque",
+     "efecto": "Te deslizas contra los enemigos.",
+     "fuente": "GameFAQs",
+     "conf": true
+    },
+    {
+     "nombre": "Golpe de rodilla",
+     "donde": "Durante la pelea",
+     "seq": "Corre y presiona Salto",
+     "efecto": "Ataque rápido en carrera.",
+     "fuente": "GameFAQs",
+     "conf": true
+    },
+    {
+     "nombre": "Lanzamiento con el bate",
+     "donde": "Con un enemigo agarrado",
+     "seq": "↓ + Ataque o Salto",
+     "efecto": "Lo estrellas contra el suelo.",
+     "fuente": "GameFAQs",
+     "conf": true
+    },
+    {
+     "nombre": "Estocada de Straw",
+     "donde": "Solo con Straw (azul)",
+     "seq": "Mantén Ataque y presiona Salto",
+     "efecto": "Estira el bate y alcanza casi media pantalla.",
+     "fuente": "GameFAQs",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798820000003,
+   "huella": "ninja-baseball-bat-man-arcade-1993-1"
   }
  ]
 }

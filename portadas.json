@@ -493,6 +493,53 @@
     "contraportada": "img/cajas/pulseman-genesis-jp-contra.jpg",
     "color": "#0a0a0c"
    }
+  },
+  "game:astal-sega-saturn-1995": {
+   "americana": {
+    "portada": "img/cajas/astal-saturn-us.jpg",
+    "contraportada": "img/cajas/astal-saturn-us-contra.jpg",
+    "lomo": "img/cajas/astal-saturn-us-lomo.jpg",
+    "color": "#2a2c2e"
+   },
+   "japon": {
+    "titulo": "Kisuishou Densetsu Astal",
+    "portada": "img/cajas/astal-saturn-jp.jpg",
+    "contraportada": "img/cajas/astal-saturn-jp-contra.jpg",
+    "lomo": "img/cajas/astal-saturn-jp-lomo.jpg",
+    "color": "#5aa0d8"
+   }
+  },
+  "game:gunners-heaven-playstation-1995": {
+   "primera": "japon",
+   "japon": {
+    "titulo": "Gunners Heaven",
+    "portada": "img/cajas/gunners-heaven-ps1-jp.jpg",
+    "contraportada": "img/cajas/gunners-heaven-ps1-jp-contra.jpg",
+    "lomo": "img/cajas/gunners-heaven-ps1-jp-lomo.jpg",
+    "color": "#15151a"
+   },
+   "europa": {
+    "titulo": "Rapid Reload",
+    "contraportada": "img/cajas/gunners-heaven-ps1-eu-contra.jpg",
+    "lomo": "img/cajas/gunners-heaven-ps1-eu-lomo.jpg",
+    "color": "#0a0a0c"
+   },
+   "deluxe": {
+    "etiqueta": "Hecha por fans",
+    "prefijo": "Caja no oficial, hecha por fans: ",
+    "titulo": "Gunners Heaven",
+    "portada": "img/cajas/gunners-heaven-ps1-fan.jpg",
+    "lomo": "img/cajas/gunners-heaven-ps1-fan-lomo.jpg",
+    "color": "#0a0a0c"
+   }
+  },
+  "game:ninja-baseball-bat-man-arcade-1993": {
+   "americana": {
+    "portada": "img/cajas/ninja-baseball-arcade-folleto.jpg",
+    "contraportada": "img/cajas/ninja-baseball-arcade-folleto-contra.jpg",
+    "lomo": "img/cajas/ninja-baseball-arcade-lomo.jpg",
+    "color": "#16130f"
+   }
   }
  }
 }

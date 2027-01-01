@@ -19,6 +19,10 @@
   "game:t-mek-arcade-1994": {
    "modelo": "img/maquinas/tmek-arcade.json",
    "textura": "img/maquinas/tmek-arcade.jpg"
+  },
+  "game:ninja-baseball-bat-man-arcade-1993": {
+   "modelo": "img/maquinas/ninja-baseball-arcade.json",
+   "textura": "img/maquinas/ninja-baseball-arcade.jpg"
   }
  }
 }
