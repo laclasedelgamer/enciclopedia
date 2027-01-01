@@ -679,12 +679,12 @@ function caja3d(g,host){
   function cara(w,h,tr,src,alt,ang){
     var e=document.createElement('div');e.className='c3-cara';e.style.cssText='width:'+w+'px;height:'+h+'px;margin:'+(-h/2)+'px 0 0 '+(-w/2)+'px;transform:'+tr+';background:'+D[reg].c;
     if(src){var i=new Image();i.src=src;i.alt=alt;e.appendChild(i)}
-    else if(ang===180)e.innerHTML='<span class="c3-falta">Contraportada pendiente</span>';
+    else if(ang===180||ang===0)e.innerHTML='<span class="c3-falta">'+(ang?'Contraportada':'Portada')+' pendiente</span>';
     if(ang!=null){var l=document.createElement('div');l.className='c3-luz';e.appendChild(l);luces.push([l,ang])}
     C.appendChild(e);
   }
   function armar(){
-    var d=D[reg],a=d.rf||.75,W=Math.min(E.clientWidth*.7,310),H=W/a;if(H>300){H=300;W=H*a}
+    var d=D[reg],a=d.rf||d.rb||.75,W=Math.min(E.clientWidth*.7,310),H=W/a;if(H>300){H=300;W=H*a}
     var P=Math.max(16,Math.min(70,H*(d.rl||.12)));C.innerHTML='';luces=[];
     cara(W,H,'translateZ('+P/2+'px)',d.f,'Portada de '+d.t,0);
     cara(W,H,'rotateY(180deg) translateZ('+P/2+'px)',d.b,'Contraportada de '+d.t,180);

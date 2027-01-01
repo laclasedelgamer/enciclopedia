@@ -430,6 +430,69 @@
     "lomo": "img/cajas/hagane-snes-jp-lomo.jpg",
     "color": "#14207c"
    }
+  },
+  "game:bangai-o-n64-1999": {
+   "japon": {
+    "titulo": "Bakuretsu Muteki Bangai-O",
+    "portada": "img/cajas/bangai-o-n64-jp.jpg",
+    "contraportada": "img/cajas/bangai-o-n64-jp-contra.jpg",
+    "lomo": "img/cajas/bangai-o-n64-jp-lomo.jpg",
+    "color": "#6a615c"
+   }
+  },
+  "game:ninja-five-o-gba-2003": {
+   "americana": {
+    "portada": "img/cajas/ninja-five-o-gba-us.jpg",
+    "contraportada": "img/cajas/ninja-five-o-gba-us-contra.jpg",
+    "lomo": "img/cajas/ninja-five-o-gba-us-lomo.jpg",
+    "color": "#1f3a6e"
+   },
+   "europa": {
+    "titulo": "Ninja Cop",
+    "portada": "img/cajas/ninja-five-o-gba-eu.jpg",
+    "contraportada": "img/cajas/ninja-five-o-gba-eu-contra.jpg",
+    "color": "#b8480f"
+   }
+  },
+  "game:ikaruga-gamecube-2003": {
+   "americana": {
+    "portada": "img/cajas/ikaruga-gc-us.jpg",
+    "contraportada": "img/cajas/ikaruga-gc-us-contra.jpg",
+    "lomo": "img/cajas/ikaruga-gc-us-lomo.jpg",
+    "color": "#101214"
+   },
+   "europa": {
+    "portada": "img/cajas/ikaruga-gc-eu.jpg",
+    "contraportada": "img/cajas/ikaruga-gc-eu-contra.jpg",
+    "lomo": "img/cajas/ikaruga-gc-eu-lomo.jpg",
+    "color": "#0b0b0c"
+   }
+  },
+  "game:power-strike-ii-master-system-1993": {
+   "europa": {
+    "portada": "img/cajas/power-strike-ii-sms-eu.jpg",
+    "contraportada": "img/cajas/power-strike-ii-sms-eu-contra.jpg",
+    "lomo": "img/cajas/power-strike-ii-sms-eu-lomo.jpg",
+    "color": "#2b3a86"
+   },
+   "brasil": {
+    "portada": "img/cajas/power-strike-ii-sms-br.jpg",
+    "contraportada": "img/cajas/power-strike-ii-sms-br-contra.jpg",
+    "color": "#2f5f96"
+   }
+  },
+  "game:pulseman-genesis-1994": {
+   "americana": {
+    "etiqueta": "Hecha por fans",
+    "prefijo": "Caja no oficial, hecha por fans: ",
+    "portada": "img/cajas/pulseman-genesis-fan.jpg",
+    "lomo": "img/cajas/pulseman-genesis-fan-lomo.jpg",
+    "color": "#7d1016"
+   },
+   "japon": {
+    "contraportada": "img/cajas/pulseman-genesis-jp-contra.jpg",
+    "color": "#0a0a0c"
+   }
   }
  }
 }

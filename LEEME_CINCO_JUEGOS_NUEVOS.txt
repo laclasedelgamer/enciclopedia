@@ -1,0 +1,8 @@
+BANGAI-O (N64), NINJA FIVE-O (GBA), IKARUGA (GameCube),
+POWER STRIKE II (Master System) y PULSEMAN (Genesis)
+
+1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia
+   (acepta combinar img y reemplazar index.html, portadas.json
+   y juegos-extra.json).
+2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.
+3. En el PC, recarga la app con Ctrl + F5.

@@ -698,6 +698,245 @@
    "secretos": [],
    "actualizado": 1798803000003,
    "huella": "hagane-the-final-conflict-snes-1995-1"
+  },
+  {
+   "id": "game:bangai-o-n64-1999",
+   "titulo": "Bangai-O",
+   "consola": "N64",
+   "anio": "1999",
+   "genero": "Disparos en 2D",
+   "desarrolladora": "Treasure (editado por ESP)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Muy raro",
+   "precio": "Suelto ~US$196 / Completo ~US$378 / Nuevo ~US$1.020 (versión japonesa)",
+   "disponibilidad": "Difícil de conseguir; en Nintendo 64 salió solo en Japón",
+   "historia": "Los hermanos Riki y Mami pilotean un robot gigante para desarmar a una banda criminal del espacio. ¿Su negocio sucio? El contrabando de fruta. Recorres 44 etapas volando libremente, buscas al jefe de cada una y destruyes todo a tu paso. Riki dispara misiles que persiguen al enemigo; Mami, disparos que rebotan en las paredes. Puedes cambiar entre ellos al instante.",
+   "curiosidades": [
+    "ESP fabricó solo 10.000 copias para Nintendo 64, porque creía que era un juego para muy pocos. Por eso hoy es tan buscado.",
+    "Su nombre completo en japonés es Bakuretsu Muteki Bangai-O, algo así como \"Explosivo e invencible Bangai-O\".",
+    "El ataque especial lanza hasta 100 misiles a la vez. Se carga juntando la fruta que sueltan los enemigos.",
+    "Si aciertas los 100 disparos, se abre un portal a una tienda de mejoras. Esa tienda no está en la versión de Dreamcast.",
+    "Es de Treasure, el mismo estudio de Ikaruga, Gunstar Heroes y Sin and Punishment.",
+    "Tres meses después salió en Dreamcast con varios cambios, y esa versión sí llegó a Europa y Estados Unidos."
+   ],
+   "notaMundial": "Gustó mucho pese a salir solo en Japón: N64 Magazine le dio 84%, IGN y GameSpot 7,8 de 10, Famitsu 30 de 40 y GameFan cerca de 90%.",
+   "halloween": false,
+   "portada": "img/cajas/bangai-o-n64-jp.jpg",
+   "contraportada": "img/cajas/bangai-o-n64-jp-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "",
+   "manualFuente": "",
+   "trucos": [],
+   "secretos": [],
+   "actualizado": 1798810000001,
+   "huella": "bangai-o-n64-1999-1"
+  },
+  {
+   "id": "game:ninja-five-o-gba-2003",
+   "titulo": "Ninja Five-O",
+   "consola": "Game Boy Advance",
+   "anio": "2003",
+   "genero": "Acción / plataformas",
+   "desarrolladora": "Hudson Soft (editado por Konami)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Muy raro",
+   "precio": "Suelto ~US$300 / Completo ~US$655 / Nuevo ~US$982",
+   "disponibilidad": "Difícil de conseguir original; en 2025 se reeditó para consolas actuales y PC",
+   "historia": "Una banda de terroristas quedó bajo el control de las Mad Masks, unas máscaras que dan un poder enorme a quien las usa. Joe Osugi es detective y también ninja, así que la misión es suya: entrar, derrotar a los criminales y sacar con vida a los rehenes. La caja promete 6 misiones y 20 niveles.",
+   "curiosidades": [
+    "En Europa se llamó Ninja Cop. El nombre americano es un guiño a la serie policial Hawaii Five-O.",
+    "Su gancho con cuerda recuerda a Bionic Commando: sirve para colgarte, balancearte y pasar volando sobre los enemigos.",
+    "Aunque lo hizo un estudio japonés, nunca salió en Japón.",
+    "Vendió muy poco y por eso es uno de los cartuchos más caros de Game Boy Advance.",
+    "La contraportada americana tiene un error de ortografía: dice \"Take on the roll\" en vez de \"role\".",
+    "Volvió el 25 de febrero de 2025 para Switch, PlayStation 4, PlayStation 5 y PC."
+   ],
+   "notaMundial": "La crítica lo aplaudió: 82 de 100 en Metacritic, 9 de 10 en Nintendo World Report, 8,5 de 10 en IGN y 7,9 de 10 en GameSpot. Las ventas no acompañaron.",
+   "halloween": false,
+   "portada": "img/cajas/ninja-five-o-gba-us.jpg",
+   "contraportada": "img/cajas/ninja-five-o-gba-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://www.thealmightyguru.com/Wiki/index.php?title=File:Ninja_Five-O_-_GBA_-_Europe_-_Manual.pdf",
+   "manualFuente": "TheAlmightyGuru (manual europeo, Ninja Cop)",
+   "trucos": [
+    {
+     "nombre": "Modo Difícil",
+     "donde": "Se desbloquea jugando",
+     "seq": "Termina el juego en Normal",
+     "efecto": "Aparece la dificultad Hard.",
+     "fuente": "GameFAQs",
+     "conf": true
+    },
+    {
+     "nombre": "Contrarreloj",
+     "donde": "Se desbloquea jugando",
+     "seq": "Termina un nivel en el modo Historia",
+     "efecto": "Ese nivel queda disponible en Time Trial.",
+     "fuente": "SuperCheats y CheatsGuru",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798810000002,
+   "huella": "ninja-five-o-gba-2003-1"
+  },
+  {
+   "id": "game:ikaruga-gamecube-2003",
+   "titulo": "Ikaruga",
+   "consola": "GameCube",
+   "anio": "2003",
+   "genero": "Disparos vertical (bullet hell)",
+   "desarrolladora": "Treasure (editado por Infogrames / Atari)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Suelto ~US$40 / Completo ~US$61 / Nuevo ~US$167",
+   "disponibilidad": "Se consigue; también está en Switch, PlayStation 4, Xbox y PC",
+   "historia": "La nación de Horai conquista el mundo con un poder que llama divino. Shinra, un piloto rebelde, es derribado cerca de Ikaruga, una aldea de ancianos desterrados. Ellos lo curan y le confían su nave secreta, que puede cambiar entre dos polaridades: blanca y negra. Ahí está toda la gracia: absorbes las balas de tu mismo color y las del otro te destruyen. Son cinco capítulos muy exigentes.",
+   "curiosidades": [
+    "Nació como \"Project RS2\", una continuación de Radiant Silvergun de Sega Saturn.",
+    "Su director, Hiroshi Iuchi, lo empezó en su tiempo libre mientras Treasure hacía Sin and Punishment. También compuso la música.",
+    "Lo hicieron apenas cinco personas de Treasure, con tres de apoyo del estudio G.rev.",
+    "Si atacas con el color contrario al del enemigo, haces el doble de daño. Las balas que absorbes cargan un láser teledirigido.",
+    "Ikaruga es el nombre japonés de un ave, el picogordo japonés.",
+    "La portada americana lleva una frase de IGN; la europea muestra la nave de frente.",
+    "En el primer prototipo las balas se acababan y había que absorber más. Esa idea quedó como modo extra, el Prototype."
+   ],
+   "notaMundial": "Promedia 85 de 100 en Metacritic en su versión de GameCube. Famitsu le dio 36 de 40, GameSpot 8,8 de 10, IGN 8,3 y Nintendo Life 9. IGN lo ubicó tercero entre los mejores juegos de disparos en 2D de la historia.",
+   "halloween": false,
+   "portada": "img/cajas/ikaruga-gc-us.jpg",
+   "contraportada": "img/cajas/ikaruga-gc-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/download/NintendoGameCubeManuals/Ikaruga%20%28USA%29.pdf",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Medidor de cadenas",
+     "donde": "Durante la partida",
+     "seq": "Z",
+     "efecto": "Muestra u oculta un medidor de cadenas en pantalla.",
+     "fuente": "Cheat Code Central",
+     "conf": true
+    },
+    {
+     "nombre": "Continuaciones sin límite",
+     "donde": "Se desbloquea jugando",
+     "seq": "Juega 7 horas en total",
+     "efecto": "Se abre Free Play: puedes continuar las veces que quieras.",
+     "fuente": "GameFAQs y AbsolutCheats",
+     "conf": true
+    },
+    {
+     "nombre": "Modo Prototype",
+     "donde": "Se desbloquea jugando",
+     "seq": "Termina en Normal sin continuar, o juega 20 horas",
+     "efecto": "Abre el modo con balas limitadas.",
+     "fuente": "GameFAQs",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798810000003,
+   "huella": "ikaruga-gamecube-2003-1"
+  },
+  {
+   "id": "game:power-strike-ii-master-system-1993",
+   "titulo": "Power Strike II",
+   "consola": "Sega Master System",
+   "anio": "1993",
+   "genero": "Disparos vertical",
+   "desarrolladora": "Compile (editado por Sega)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Muy raro",
+   "precio": "Suelto ~US$205 / Completo ~US$448 / Nuevo ~US$897 (versión europea)",
+   "disponibilidad": "Muy difícil de conseguir; salió solo en Europa y Brasil",
+   "historia": "Comienzos de los años 30, en los mares y cielos cercanos a Italia. Con la Gran Depresión, muchos pilotos sin trabajo se volvieron piratas del aire. Tú eres un cazador de recompensas que se gana la vida derribándolos a bordo del Falcon Flyer. Son ocho etapas que se ponen cada vez más difíciles, todas con su jefe al final.",
+   "curiosidades": [
+    "No tiene relación con el Power Strike II de Game Gear: comparten nombre, pero son juegos distintos.",
+    "Pertenece a la familia Aleste, de Compile, pero cambia el espacio por aviones y zepelines de los años 30.",
+    "La caja brasileña de Tec Toy anuncia 5 fases, aunque el juego tiene 8. También bautiza al piloto como \"Mr. B.\".",
+    "Tiene siete armas especiales.",
+    "Japón no lo conoció hasta 2020, cuando llegó dentro de la Aleste Collection.",
+    "Salió en septiembre de 1993, cuando la Master System ya se despedía. Por eso hay pocas copias."
+   ],
+   "notaMundial": "Mean Machines Sega le dio 92 de 100, Micromanía 89 y Sega Pro 89%. Hobby Consolas fue más moderada, con 78 de 100, y Sega Power le puso 72%.",
+   "halloween": false,
+   "portada": "img/cajas/power-strike-ii-sms-eu.jpg",
+   "contraportada": "img/cajas/power-strike-ii-sms-eu-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://www.smspower.org/Manuals/PowerStrikeII-SMS-EU",
+   "manualFuente": "SMS Power! (versión europea)",
+   "trucos": [
+    {
+     "nombre": "Modo de trucos",
+     "donde": "Con el botón Reset de la consola",
+     "seq": "Mantén Reset y presiona Pausa 10 veces",
+     "efecto": "Agrega opciones al menú: elegir etapa, vidas infinitas o invencible, y pelear solo contra los jefes.",
+     "fuente": "SMS Power! y The Cutting Room Floor",
+     "conf": true
+    },
+    {
+     "nombre": "Dificultad Comfort",
+     "donde": "Pantalla de opciones",
+     "seq": "Rango en \"1 CRUSH\" y luego 1 + ←",
+     "efecto": "Activa una dificultad más fácil que las normales.",
+     "fuente": "SMS Power!",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798810000004,
+   "huella": "power-strike-ii-master-system-1993-1"
+  },
+  {
+   "id": "game:pulseman-genesis-1994",
+   "titulo": "Pulseman",
+   "consola": "Sega Genesis",
+   "anio": "1994",
+   "genero": "Acción / plataformas",
+   "desarrolladora": "Game Freak (editado por Sega)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Muy raro",
+   "precio": "Suelto ~US$249 / Completo ~US$1.169 / Nuevo ~US$2.921 (versión japonesa)",
+   "disponibilidad": "Muy difícil original; está en Nintendo Switch Online",
+   "historia": "El doctor Yoshiyama crea una inteligencia artificial, se enamora de ella y se mete en la computadora para estar a su lado. De esa unión nace Pulseman, mitad humano y mitad programa, capaz de usar la electricidad para atacar y moverse. Con los años, el mundo digital corrompe a su padre, que vuelve convertido en el villano Doc Waruyama. Son siete etapas por Japón, India, Estados Unidos, Tailandia, Alaska y Australia.",
+   "curiosidades": [
+    "Lo hizo Game Freak dos años antes de Pokémon. Lo dirigieron Ken Sugimori y Satoshi Tajiri, y la música es de Junichi Masuda.",
+    "Su ataque más fuerte se llama Volteccer. En japonés, el ataque Placaje Eléctrico de Pikachu lleva el mismo nombre.",
+    "En cartucho salió solo en Japón. En Estados Unidos se pudo jugar en 1995 por Sega Channel, un servicio por cable.",
+    "La caja con el logo Genesis que ves aquí la hicieron fans: esa edición nunca existió en tiendas. La contraportada japonesa sí es la original.",
+    "Cuando se anunció, el juego se llamaba Spark.",
+    "Volvió en la consola virtual de Wii y, desde abril de 2023, en Nintendo Switch Online."
+   ],
+   "notaMundial": "En su época las notas fueron medianas: Famitsu le dio 24 de 40, Mega 68% y Sega Pro 81%. Con su regreso en Wii mejoró su fama: IGN y Nintendo Life le pusieron 8 de 10.",
+   "halloween": false,
+   "portada": "img/cajas/pulseman-genesis-fan.jpg",
+   "contraportada": "",
+   "youtubeUrl": "",
+   "manual": "https://segaretro.org/File:Pulseman_md_jp_manual.pdf",
+   "manualFuente": "Sega Retro (japonés, 36 páginas)",
+   "trucos": [
+    {
+     "nombre": "Selección de nivel",
+     "donde": "Cuando aparece el logo de Sega",
+     "seq": "Control 2: A, B, C, C, B, A",
+     "efecto": "Después entra a Options: la opción Map permite elegir nivel.",
+     "fuente": "The Cutting Room Floor y GameFAQs",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798810000005,
+   "huella": "pulseman-genesis-1994-1"
   }
  ]
 }
