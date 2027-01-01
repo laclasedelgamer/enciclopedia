@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}/* dónde jugarlo hoy (donde.json) */
+.donde{margin-top:22px}.donde .est{display:inline-block;margin:0 0 10px;padding:4px 10px;border-radius:999px;font:700 12px/1.4 Inter,system-ui,sans-serif;border:1px solid var(--line);color:var(--ink)}
+.donde .est.original{border-color:#4f9d5b;color:#8fd89a}.donde .est.remake{border-color:var(--gold);color:var(--gold)}
+.donde .man+.man{margin-top:8px}.donde p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+</style>
 <title>La Clase del Gamer</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Enciclopedia de videojuegos retro del Profesor L: fichas, portadas, historia y datos curiosos.">
@@ -476,12 +480,14 @@ function load(manual){
   var regs=fetch('portadas.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   var exs=fetch('juegos-extra.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   var lims=fetch('limpias.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
+  var dons=fetch('donde.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});
   return fetch(CATALOG_URL+'?t='+Date.now(),{cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
     .then(function(data){return exs.then(function(x){addExtras(data,x);return data})})
     .then(function(data){return lims.then(function(x){sinFondo(data,x);return data})})
     .then(function(data){return mans.then(function(m){addManuals(data,m);return data})})
     .then(function(data){return regs.then(function(x){REG=(x&&x.juegos)||lsGet('portadas',{});if(x)lsSet('portadas',REG);return maqs}).then(function(x){MAQ=(x&&x.juegos)||lsGet('maquinas',{});if(x)lsSet('maquinas',MAQ);return data})})
+    .then(function(data){return dons.then(function(x){DON=x||lsGet('donde',{});if(x)lsSet('donde',x);return data})})
     .then(function(data){apply(data);lsSet('cache',data);if(manual)toast('Catálogo al día: '+state.games.length+' juegos')})
     .catch(function(){
       var c=lsGet('cache',null);
@@ -848,6 +854,7 @@ function open(id,push){
       '<button type="button" class="btn st-done" id="doneBtn" aria-pressed="'+(state.play[g.id]==='done')+'">🏁 Terminado</button>'+
       '<button type="button" class="btn st-played" id="playedBtn" aria-pressed="'+(state.play[g.id]==='played')+'">🎮 Jugado, no terminado</button>'+
       (isYT(g.youtubeUrl)?'<a class="btn yt" href="'+esc(g.youtubeUrl)+'" target="_blank" rel="noopener">▶ Ver en YouTube</a>':'')+'</div>'+
+    dondeHtml(g)+
     (facts?'<section><h2 class="sec">FICHA</h2><dl class="facts">'+facts+'</dl></section>':'')+
     fatHtml(g)+
     (hasInlinePremium(g)?premiumHtml(g):g.premium?'<section id="premiumBox" class="premium"></section>':'')+
@@ -1176,6 +1183,16 @@ function seqHtml(seq,cons){
   var toks=[],re=/"[^"]*"|\S+/g,m;while((m=re.exec(seq||'')))toks.push(m[0].length>1?m[0].replace(/,$/,''):m[0]);
   if(seqEsTexto(seq))return '<p class="seq seq-txt">'+esc(seq)+'</p>';
   return toks.length?'<div class="seq" aria-label="'+esc(seq)+'">'+toks.map(function(t){return keyHtml(t,cons)}).join('')+'</div>':'';
+}
+/* Dónde jugarlo hoy (donde.json): archivo aparte, el panel no lo pisa. Sin datos del juego, no se muestra nada. */
+var DON={};
+function dondeHtml(g){
+  var d=(DON.juegos||{})[g.id];if(!d)return '';
+  var est={original:'✔ Disponible hoy',remake:'★ Hay una versión nueva',no:'Solo en su formato original'}[d.estado]||'';
+  return '<section class="donde" id="donde"><h2 class="sec">🎮 DÓNDE JUGARLO HOY</h2>'+(est?'<span class="est '+esc(d.estado)+'">'+est+'</span>':'')+
+    (d.opciones||[]).filter(function(x){return /^https:\/\//.test(x.link)}).map(function(x){return '<div class="man"><a class="manbtn ofi" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="mi">🎮</span><span><b>'+esc(x.nombre)+'</b><small>'+esc(x.detalle)+'</small></span><span class="go">↗</span></a></div>'}).join('')+
+    (d.tambien?'<p>'+esc(d.tambien)+'</p>':'')+
+    '<p>Revisado en '+esc(DON.revisado||'')+'. Las tiendas y los precios cambian según el país.</p></section>';
 }
 function manualHtml(p,cons){
   var b;

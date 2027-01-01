@@ -1,0 +1,6 @@
+DONDE JUGARLO HOY - prueba con 10 juegos
+
+1. Copia TODO lo de este zip en Documentos\GitHub\enciclopedia
+   (acepta reemplazar index.html; donde.json es nuevo).
+2. GitHub Desktop: Commit y Push. No hay que tocar Firebase.
+3. En el PC, recarga la app con Ctrl + F5.

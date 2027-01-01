@@ -1,0 +1,124 @@
+{
+ "revisado": "enero de 2027",
+ "juegos": {
+  "game:pulseman-genesis-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de SEGA Genesis",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:f-zero-x-n64-1998": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:metroid-zero-mission-gba-2004": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Game Boy Advance",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:contra-iii-the-alien-wars-snes-1992": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Contra Anniversary Collection en Steam",
+     "detalle": "PC · compra digital · colección de la saga",
+     "link": "https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, PlayStation 4 y Xbox One."
+  },
+  "game:mortal-kombat-arcade-1992": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión arcade",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:ikaruga-gamecube-2003": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Steam",
+     "detalle": "PC · compra digital",
+     "link": "https://store.steampowered.com/app/253750/Ikaruga/"
+    },
+    {
+     "nombre": "Nintendo eShop",
+     "detalle": "Switch y Switch 2 · compra digital",
+     "link": "https://www.nintendo.com/us/store/products/ikaruga-switch/"
+    },
+    {
+     "nombre": "PlayStation Store",
+     "detalle": "PlayStation 4 · compra digital",
+     "link": "https://store.playstation.com/en-us/product/UP3984-CUSA11630_00-APP0000000000000"
+    }
+   ]
+  },
+  "game:vigilante-arcade-1988": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Arcade Archives VIGILANTE en Nintendo eShop",
+     "detalle": "Switch · compra digital",
+     "link": "https://www.nintendo.com/es-mx/store/products/arcade-archives-vigilante-switch/"
+    }
+   ],
+   "tambien": "También salió en PlayStation 4, en la misma serie Arcade Archives."
+  },
+  "game:ninja-five-o-gba-2003": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Steam",
+     "detalle": "PC · compra digital",
+     "link": "https://store.steampowered.com/app/2728200/Ninja_FiveO/"
+    },
+    {
+     "nombre": "Página oficial de Konami",
+     "detalle": "Switch, PlayStation 4 y 5, y PC",
+     "link": "https://www.konami.com/games/eu/en/products/ninjafiveo/"
+    }
+   ]
+  },
+  "game:ninja-baseball-bat-man-arcade-1993": {
+   "estado": "remake",
+   "opciones": [
+    {
+     "nombre": "Ninja Baseball League-Man: Bases Loaded en Steam",
+     "detalle": "PC · compra digital",
+     "link": "https://store.steampowered.com/app/3418870/Ninja_Baseball_LeagueMan_Bases_Loaded/"
+    },
+    {
+     "nombre": "PlayStation Store",
+     "detalle": "PlayStation 5 · compra digital",
+     "link": "https://store.playstation.com/en-us/concept/10017335"
+    }
+   ],
+   "tambien": "También está en Switch 2 y Xbox Series. Es una versión nueva en HD, no la original del arcade."
+  },
+  "game:astal-sega-saturn-1995": {
+   "estado": "no",
+   "opciones": [],
+   "tambien": "No encontramos ninguna reedición. Por ahora hay que buscar el disco original de Sega Saturn."
+  }
+ }
+}
