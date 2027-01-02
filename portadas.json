@@ -482,16 +482,20 @@
    }
   },
   "game:pulseman-genesis-1994": {
+   "primera": "japon",
    "americana": {
     "etiqueta": "Hecha por fans",
     "prefijo": "Caja no oficial, hecha por fans: ",
-    "portada": "img/cajas/pulseman-genesis-fan.jpg",
-    "lomo": "img/cajas/pulseman-genesis-fan-lomo.jpg",
-    "color": "#7d1016"
+    "portada": "img/cajas/pulseman-genesis-fan-v2.jpg",
+    "lomo": "img/cajas/pulseman-genesis-fan-lomo-v2.jpg",
+    "color": "#c20310",
+    "contraportada": "img/cajas/pulseman-genesis-fan-contra.jpg"
    },
    "japon": {
     "contraportada": "img/cajas/pulseman-genesis-jp-contra.jpg",
-    "color": "#0a0a0c"
+    "color": "#0a0a0c",
+    "portada": "img/cajas/pulseman-genesis-jp.jpg",
+    "lomo": "img/cajas/pulseman-genesis-jp-lomo.jpg"
    }
   },
   "game:astal-sega-saturn-1995": {
@@ -554,7 +558,8 @@
    "americana": {
     "portada": "img/cajas/eternal-champions-genesis-us.jpg",
     "lomo": "img/cajas/eternal-champions-genesis-us-lomo.jpg",
-    "color": "#a31418"
+    "color": "#a31418",
+    "contraportada": "img/cajas/eternal-champions-genesis-us-contra.jpg"
    },
    "europa": {
     "portada": "img/cajas/eternal-champions-genesis-eu.jpg",
@@ -569,6 +574,7 @@
     "color": "#8a8782"
    },
    "brasil": {
+    "portada": "img/cajas/eternal-champions-genesis-br.jpg",
     "contraportada": "img/cajas/eternal-champions-genesis-br-contra.jpg",
     "color": "#a8142a"
    }
