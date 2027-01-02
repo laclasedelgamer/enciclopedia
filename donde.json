@@ -119,6 +119,1207 @@
    "estado": "no",
    "opciones": [],
    "tambien": "No encontramos ninguna reedición. Por ahora hay que buscar el disco original de Sega Saturn."
+  },
+  "game:super-mario-world-snes-1991": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:super-punch-out-snes-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:stunt-race-fx-snes-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:demons-crest-snes-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:popn-twinbee-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:brawl-brothers-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:tuff-e-nuff-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:operation-logic-bomb-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:congos-caper-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:battletoads-battlemaniacs-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:fatal-fury-2-snes-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:the-peace-keepers-snes-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:super-valis-iv-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:mr-nutz-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:super-mario-bros-nes-1985": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:super-mario-bros-2-nes-1988": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:super-mario-bros-the-lost-levels-nes-1986": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:kirbys-adventure-nes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:ninja-gaiden-nes-1989": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:blaster-master-nes-1988": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:city-connection-nes-1988": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:journey-to-silius-nes-1990": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:vice-project-doom-nes-1991": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:shadow-of-the-ninja-nes-1990": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:super-mario-land-gb-1989": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Game Boy",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:super-mario-land-2-gb-1992": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Game Boy",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:kid-icarus-of-myths-and-monsters-gameboy-1991": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Game Boy",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:alone-in-the-dark-the-new-nightmare-game-boy-color-2001": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Game Boy",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:dr-mario-puzzle-league-gba-2005": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Game Boy Advance",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:1080o-snowboarding-n64-1998": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:excitebike-64-n64-2000": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:dr-mario-64-n64-2001": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:ridge-racer-64-n64-2000": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:harvest-moon-64-n64-1999": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:donkey-kong-64-n64-1999": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:extreme-g-n64-1997": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:goldeneye-007-n64-1997": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ],
+   "tambien": "En Xbox viene incluido al comprar Rare Replay en digital."
+  },
+  "game:forsaken-64-n64-1998": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64, aplicación para mayores de 17",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:streets-of-rage-genesis-1991": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de SEGA Genesis",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:streets-of-rage-2-genesis-1992": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de SEGA Genesis",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:chibi-robo-gamecube-2006": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Solo Switch 2 · suscripción · colección de GameCube",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ]
+  },
+  "game:banjo-kazooie-n64-1998": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    },
+    {
+     "nombre": "Rare Replay en Xbox",
+     "detalle": "Xbox One y Xbox Series · compra digital · colección de Rare",
+     "link": "https://www.xbox.com/es-MX/games/store/rare-replay/c22t53sq7flm"
+    }
+   ]
+  },
+  "game:banjo-tooie-n64-2000": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    },
+    {
+     "nombre": "Rare Replay en Xbox",
+     "detalle": "Xbox One y Xbox Series · compra digital · colección de Rare",
+     "link": "https://www.xbox.com/es-MX/games/store/rare-replay/c22t53sq7flm"
+    }
+   ]
+  },
+  "game:blast-corps-n64-1997": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Nintendo 64",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    },
+    {
+     "nombre": "Rare Replay en Xbox",
+     "detalle": "Xbox One y Xbox Series · compra digital · colección de Rare",
+     "link": "https://www.xbox.com/es-MX/games/store/rare-replay/c22t53sq7flm"
+    }
+   ]
+  },
+  "game:conker-s-bad-fur-day-n64-2001": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Rare Replay en Xbox",
+     "detalle": "Xbox One y Xbox Series · compra digital · colección de Rare",
+     "link": "https://www.xbox.com/es-MX/games/store/rare-replay/c22t53sq7flm"
+    }
+   ]
+  },
+  "game:battletoads-nes-1991": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    },
+    {
+     "nombre": "Rare Replay en Xbox",
+     "detalle": "Xbox One y Xbox Series · compra digital · colección de Rare",
+     "link": "https://www.xbox.com/es-MX/games/store/rare-replay/c22t53sq7flm"
+    }
+   ]
+  },
+  "game:mortal-kombat-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Super Nintendo",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-genesis-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Genesis",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-game-boy-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Game Boy",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-game-gear-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Game Gear",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-ii-arcade-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión arcade",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-ii-snes-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Super Nintendo",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-ii-genesis-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Genesis",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-ii-game-boy-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Game Boy",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-ii-32x-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de 32X",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-3-arcade-1995": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión arcade",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-3-snes-1995": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Super Nintendo",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-3-genesis-1995": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Genesis",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:ultimate-mortal-kombat-3-arcade-1995": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión arcade",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:ultimate-mortal-kombat-3-snes-1996": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Super Nintendo",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-trilogy-playstation-1996": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de PlayStation",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-mythologies-sub-zero-playstation-1997": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de PlayStation",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-special-forces-playstation-2000": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de PlayStation",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-advance-gba-2001": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión de Game Boy Advance",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-master-system-1993": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade, Super Nintendo, Genesis, Game Boy y Game Gear. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-ii-master-system-1994": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade, Super Nintendo, Genesis, Game Boy y 32X. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-ii-game-gear-1994": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade, Super Nintendo, Genesis, Game Boy y 32X. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-3-game-boy-1995": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade, Super Nintendo y Genesis. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-3-game-gear-1995": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade, Super Nintendo y Genesis. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-3-master-system-1996": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade, Super Nintendo y Genesis. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-3-playstation-1995": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade, Super Nintendo y Genesis. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:ultimate-mortal-kombat-3-genesis-1996": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade y Super Nintendo. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:ultimate-mortal-kombat-3-saturn-1996": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade y Super Nintendo. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:ultimate-mortal-kombat-ds-2007": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae las de arcade y Super Nintendo. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-trilogy-n64-1996": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae la de PlayStation. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-trilogy-saturn-1997": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae la de PlayStation. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-mythologies-sub-zero-n64-1997": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · otras versiones del juego",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no viene en la colección. Trae la de PlayStation. La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-legacy-kollection-switch-2025": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · la misma colección",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-legacy-kollection-switch2-2025": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · la misma colección",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:castlevania-nes-1987": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Castlevania Anniversary Collection en Steam",
+     "detalle": "PC · compra digital · colección de la saga",
+     "link": "https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/"
+    },
+    {
+     "nombre": "Castlevania Anniversary Collection en Nintendo eShop",
+     "detalle": "Switch y Switch 2 · compra digital",
+     "link": "https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/"
+    }
+   ],
+   "tambien": "La misma colección está en PlayStation 4 y Xbox One."
+  },
+  "game:castlevania-iii-draculas-curse-nes-1990": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Castlevania Anniversary Collection en Steam",
+     "detalle": "PC · compra digital · colección de la saga",
+     "link": "https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/"
+    },
+    {
+     "nombre": "Castlevania Anniversary Collection en Nintendo eShop",
+     "detalle": "Switch y Switch 2 · compra digital",
+     "link": "https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/"
+    }
+   ],
+   "tambien": "La misma colección está en PlayStation 4 y Xbox One."
+  },
+  "game:castlevania-the-adventure-gb-1989": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Castlevania Anniversary Collection en Steam",
+     "detalle": "PC · compra digital · colección de la saga",
+     "link": "https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/"
+    },
+    {
+     "nombre": "Castlevania Anniversary Collection en Nintendo eShop",
+     "detalle": "Switch y Switch 2 · compra digital",
+     "link": "https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/"
+    }
+   ],
+   "tambien": "La misma colección está en PlayStation 4 y Xbox One."
+  },
+  "game:contra-hard-corps-genesis-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de SEGA Genesis",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    },
+    {
+     "nombre": "Contra Anniversary Collection en Steam",
+     "detalle": "PC · compra digital · colección de la saga",
+     "link": "https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, PlayStation 4 y Xbox One."
+  },
+  "game:ducktales-2-nes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "The Disney Afternoon Collection en Steam",
+     "detalle": "PC · compra digital · colección de Disney",
+     "link": "https://store.steampowered.com/app/525040"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y Xbox One."
+  },
+  "game:chip-n-dale-rescue-rangers-nes-1990": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "The Disney Afternoon Collection en Steam",
+     "detalle": "PC · compra digital · colección de Disney",
+     "link": "https://store.steampowered.com/app/525040"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y Xbox One."
+  },
+  "game:chip-n-dale-rescue-rangers-2-nes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "The Disney Afternoon Collection en Steam",
+     "detalle": "PC · compra digital · colección de Disney",
+     "link": "https://store.steampowered.com/app/525040"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y Xbox One."
+  },
+  "game:goof-troop-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "The Disney Afternoon Collection en Nintendo",
+     "detalle": "Switch 2 · compra digital · colección de Disney",
+     "link": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/The-Disney-Afternoon-Collection-3017177.html"
+    }
+   ],
+   "tambien": "También está en Switch. La colección de Steam no trae este juego."
+  },
+  "game:tmnt-tournament-fighters-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "TMNT: The Cowabunga Collection en Steam",
+     "detalle": "PC · compra digital · colección de 13 juegos",
+     "link": "https://store.steampowered.com/app/1659600"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:teenage-mutant-ninja-turtles-iii-radical-rescue-gb-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "TMNT: The Cowabunga Collection en Steam",
+     "detalle": "PC · compra digital · colección de 13 juegos",
+     "link": "https://store.steampowered.com/app/1659600"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "tmnt2arcade": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "TMNT: The Cowabunga Collection en Steam",
+     "detalle": "PC · compra digital · colección de 13 juegos",
+     "link": "https://store.steampowered.com/app/1659600"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:disneys-aladdin-genesis-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Disney Classic Games: Aladdin and The Lion King en Steam",
+     "detalle": "PC · compra digital",
+     "link": "https://store.steampowered.com/app/1126190"
+    },
+    {
+     "nombre": "Disney Classic Games Collection en Nintendo eShop",
+     "detalle": "Switch · compra digital",
+     "link": "https://www.nintendo.com/us/store/products/disney-classic-games-collection-switch/"
+    }
+   ],
+   "tambien": "También está en PlayStation 4 y Xbox One."
+  },
+  "game:disneys-aladdin-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Disney Classic Games Collection en Nintendo eShop",
+     "detalle": "Switch · compra digital",
+     "link": "https://www.nintendo.com/us/store/products/disney-classic-games-collection-switch/"
+    },
+    {
+     "nombre": "The Jungle Book and MORE Aladdin Pack en Steam",
+     "detalle": "PC · compra digital · requiere el juego base",
+     "link": "https://store.steampowered.com/sub/581336"
+    }
+   ],
+   "tambien": "También está en PlayStation 4 y Xbox One."
+  },
+  "game:mega-man-6-nes-1994": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mega Man Legacy Collection en Steam",
+     "detalle": "PC · compra digital · los seis primeros Mega Man",
+     "link": "https://store.steampowered.com/app/363440/Mega_Man_Legacy_Collection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, PlayStation 4 y Xbox One."
+  },
+  "game:zombies-ate-my-neighbors-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Zombies Ate My Neighbors and Ghoul Patrol en Steam",
+     "detalle": "PC · compra digital",
+     "link": "https://store.steampowered.com/app/1137970"
+    }
+   ],
+   "tambien": "También está en Switch, PlayStation 4 y Xbox One."
+  },
+  "game:clock-tower-sfc-1995": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Clock Tower: Rewind en Steam",
+     "detalle": "PC · compra digital · trae el modo original",
+     "link": "https://store.steampowered.com/app/2794770/Clock_Tower_Rewind/"
+    }
+   ],
+   "tambien": "También está en consolas actuales. Fue la primera vez que salió oficialmente fuera de Japón."
+  },
+  "game:bubsy-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    },
+    {
+     "nombre": "Bubsy in: The Purrfect Collection en Steam",
+     "detalle": "PC · compra digital · colección de la saga",
+     "link": "https://store.steampowered.com/app/3039890"
+    }
+   ],
+   "tambien": "La colección también está en Switch, PlayStation y Xbox."
+  },
+  "game:rock-n-roll-racing-snes-1993": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Blizzard Arcade Collection",
+     "detalle": "PC, Switch, PlayStation 4 y Xbox One · compra digital",
+     "link": "https://news.blizzard.com/en-us/article/23617535/relive-the-legacy-announcing-the-blizzard-arcade-collection"
+    }
+   ]
+  },
+  "game:doom-64-n64-1997": {
+   "estado": "remake",
+   "opciones": [
+    {
+     "nombre": "DOOM 64 en Steam",
+     "detalle": "PC · compra digital · versión mejorada de 2020",
+     "link": "https://store.steampowered.com/app/1148590/DOOM_64"
+    }
+   ],
+   "tambien": "También está en Switch, PlayStation 4 y Xbox One."
+  },
+  "game:gex-64-enter-the-gecko-n64-1998": {
+   "estado": "remake",
+   "opciones": [
+    {
+     "nombre": "GEX Trilogy en Steam",
+     "detalle": "PC · compra digital · los tres juegos de Gex",
+     "link": "https://store.steampowered.com/app/3183970/GEX_Trilogy/"
+    }
+   ],
+   "tambien": "También está en Switch, PlayStation 5 y Xbox Series. Es una versión adaptada a pantallas actuales."
+  },
+  "game:gex-3-deep-cover-gecko-n64-1999": {
+   "estado": "remake",
+   "opciones": [
+    {
+     "nombre": "GEX Trilogy en Steam",
+     "detalle": "PC · compra digital · los tres juegos de Gex",
+     "link": "https://store.steampowered.com/app/3183970/GEX_Trilogy/"
+    }
+   ],
+   "tambien": "También está en Switch, PlayStation 5 y Xbox Series. Es una versión adaptada a pantallas actuales."
+  },
+  "game:beyond-good-and-evil-gamecube-2003": {
+   "estado": "remake",
+   "opciones": [
+    {
+     "nombre": "Beyond Good & Evil: 20th Anniversary Edition en Steam",
+     "detalle": "PC · compra digital",
+     "link": "https://store.steampowered.com/app/2556990"
+    }
+   ],
+   "tambien": "También está en Switch, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:capcom-vs-snk-2-eo-gamecube-2002": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Capcom Fighting Collection 2 en Steam",
+     "detalle": "PC · compra digital · ocho juegos de pelea",
+     "link": "https://store.steampowered.com/app/2400430/Capcom_Fighting_Collection_2/"
+    },
+    {
+     "nombre": "Nintendo eShop",
+     "detalle": "Switch y Switch 2 · compra digital",
+     "link": "https://www.nintendo.com/en-ca/store/products/capcom-fighting-collection-2-switch/"
+    }
+   ],
+   "tambien": "La colección trae Capcom vs. SNK 2, no la edición EO de GameCube."
+  },
+  "game:battletoads-double-dragon-nes-1993": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de Super Nintendo",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ],
+   "tambien": "La que está disponible es la versión de Super Nintendo."
+  },
+  "game:streets-of-rage-master-system-1993": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de SEGA Genesis",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ],
+   "tambien": "La que está disponible es la versión de Genesis."
+  },
+  "game:alien-storm-master-system-1991": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de SEGA Genesis",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ],
+   "tambien": "La que está disponible es la versión de Genesis."
+  },
+  "game:altered-beast-master-system-1989": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online + Paquete de expansión",
+     "detalle": "Switch y Switch 2 · suscripción · colección de SEGA Genesis",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ],
+   "tambien": "La que está disponible es la versión de Genesis."
+  },
+  "game:super-mario-bros-2-fds-1986": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Nintendo Switch Online",
+     "detalle": "Switch y Switch 2 · suscripción · colección de NES",
+     "link": "https://www.nintendo.com/es-mx/online/nintendo-switch-online/classic-games/"
+    }
+   ],
+   "tambien": "Aparece con el nombre Super Mario Bros.: The Lost Levels. La versión de disco solo está en la aplicación japonesa."
+  },
+  "game:jurassic-park-snes-1993": {
+   "estado": "no",
+   "opciones": [],
+   "tambien": "Estuvo en Jurassic Park Classic Games Collection, pero se dejó de vender en las tiendas digitales el 31 de marzo de 2026. Quien ya la compró puede seguir jugándola."
+  },
+  "game:jurassic-park-2-gameboy-1995": {
+   "estado": "no",
+   "opciones": [],
+   "tambien": "Estuvo en Jurassic Park Classic Games Collection, pero se dejó de vender en las tiendas digitales el 31 de marzo de 2026. Quien ya la compró puede seguir jugándola."
   }
  }
 }

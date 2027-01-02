@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}/* dónde jugarlo hoy (donde.json) */
 .donde{margin-top:22px}.donde .est{display:inline-block;margin:0 0 10px;padding:4px 10px;border-radius:999px;font:700 12px/1.4 Inter,system-ui,sans-serif;border:1px solid var(--line);color:var(--ink)}
-.donde .est.original{border-color:#4f9d5b;color:#8fd89a}.donde .est.remake{border-color:var(--gold);color:var(--gold)}
+.donde .est.original{border-color:#4f9d5b;color:#8fd89a}.donde .est.otra{border-color:#5b9bd5;color:#9cc8f0}.donde .est.remake{border-color:var(--gold);color:var(--gold)}
 .donde .man+.man{margin-top:8px}.donde p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
 </style>
 <title>La Clase del Gamer</title>
@@ -1188,7 +1188,7 @@ function seqHtml(seq,cons){
 var DON={};
 function dondeHtml(g){
   var d=(DON.juegos||{})[g.id];if(!d)return '';
-  var est={original:'✔ Disponible hoy',remake:'★ Hay una versión nueva',no:'Solo en su formato original'}[d.estado]||'';
+  var est={original:'✔ Disponible hoy',remake:'★ Hay una versión nueva',otra:'↔ Hay otra versión disponible',no:'Solo en su formato original'}[d.estado]||'';
   return '<section class="donde" id="donde"><h2 class="sec">🎮 DÓNDE JUGARLO HOY</h2>'+(est?'<span class="est '+esc(d.estado)+'">'+est+'</span>':'')+
     (d.opciones||[]).filter(function(x){return /^https:\/\//.test(x.link)}).map(function(x){return '<div class="man"><a class="manbtn ofi" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="mi">🎮</span><span><b>'+esc(x.nombre)+'</b><small>'+esc(x.detalle)+'</small></span><span class="go">↗</span></a></div>'}).join('')+
     (d.tambien?'<p>'+esc(d.tambien)+'</p>':'')+
