@@ -27,6 +27,10 @@
   "game:vigilante-arcade-1988": {
    "modelo": "img/maquinas/vigilante-arcade.json",
    "textura": "img/maquinas/vigilante-arcade.jpg"
+  },
+  "game:mortal-kombat-4-arcade-1997": {
+   "modelo": "img/maquinas/mk4-arcade.json",
+   "textura": "img/maquinas/mk4-arcade.jpg"
   }
  }
 }

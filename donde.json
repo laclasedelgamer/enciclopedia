@@ -1320,6 +1320,49 @@
    "estado": "no",
    "opciones": [],
    "tambien": "Estuvo en Jurassic Park Classic Games Collection, pero se dejó de vender en las tiendas digitales el 31 de marzo de 2026. Quien ya la compró puede seguir jugándola."
+  },
+  "game:mortal-kombat-4-arcade-1997": {
+   "estado": "original",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión arcade",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "La misma colección está en Switch, Switch 2, PlayStation 4 y 5, Xbox One y Xbox Series."
+  },
+  "game:mortal-kombat-4-playstation-1998": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat 4 en GOG",
+     "detalle": "PC · compra digital · versión de PC",
+     "link": "https://www.gog.com/en/game/mortal_kombat_4"
+    },
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión arcade",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no está a la venta hoy. Sí están la de PC y la de arcade, que viene en la Legacy Kollection."
+  },
+  "game:mortal-kombat-4-n64-1998": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat 4 en GOG",
+     "detalle": "PC · compra digital · versión de PC",
+     "link": "https://www.gog.com/en/game/mortal_kombat_4"
+    },
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión arcade",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no está a la venta hoy. Sí están la de PC y la de arcade, que viene en la Legacy Kollection."
   }
  }
 }

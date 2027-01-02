@@ -526,15 +526,8 @@
     "titulo": "Rapid Reload",
     "contraportada": "img/cajas/gunners-heaven-ps1-eu-contra.jpg",
     "lomo": "img/cajas/gunners-heaven-ps1-eu-lomo.jpg",
-    "color": "#0a0a0c"
-   },
-   "deluxe": {
-    "etiqueta": "Hecha por fans",
-    "prefijo": "Caja no oficial, hecha por fans: ",
-    "titulo": "Gunners Heaven",
-    "portada": "img/cajas/gunners-heaven-ps1-fan.jpg",
-    "lomo": "img/cajas/gunners-heaven-ps1-fan-lomo.jpg",
-    "color": "#0a0a0c"
+    "color": "#0a0a0c",
+    "portada": "img/cajas/gunners-heaven-ps1-eu.jpg"
    }
   },
   "game:ninja-baseball-bat-man-arcade-1993": {
@@ -601,6 +594,42 @@
     "contraportada": "img/cajas/3-ninjas-sega-cd-fan-contra.jpg",
     "lomo": "img/cajas/3-ninjas-sega-cd-fan-lomo.jpg",
     "color": "#2a2c2e"
+   }
+  },
+  "game:mortal-kombat-4-arcade-1997": {
+   "americana": {
+    "portada": "img/cajas/mk4-arcade-folleto.jpg",
+    "contraportada": "img/cajas/mk4-arcade-folleto-contra.jpg",
+    "lomo": "img/cajas/mk4-arcade-lomo.jpg",
+    "color": "#0d0908"
+   }
+  },
+  "game:mortal-kombat-4-playstation-1998": {
+   "americana": {
+    "portada": "img/cajas/mk4-ps1-us.jpg",
+    "contraportada": "img/cajas/mk4-ps1-us-contra.jpg",
+    "lomo": "img/cajas/mk4-ps1-us-lomo.jpg",
+    "color": "#0a0a0c"
+   },
+   "europa": {
+    "portada": "img/cajas/mk4-ps1-eu.jpg",
+    "contraportada": "img/cajas/mk4-ps1-eu-contra.jpg",
+    "lomo": "img/cajas/mk4-ps1-eu-lomo.jpg",
+    "color": "#0a0a0c"
+   }
+  },
+  "game:mortal-kombat-4-n64-1998": {
+   "americana": {
+    "portada": "img/cajas/mk4-n64-us.jpg",
+    "contraportada": "img/cajas/mk4-n64-us-contra.jpg",
+    "lomo": "img/cajas/mk4-n64-us-lomo.jpg",
+    "color": "#c48a2b"
+   },
+   "europa": {
+    "portada": "img/cajas/mk4-n64-eu.jpg",
+    "contraportada": "img/cajas/mk4-n64-eu-contra.jpg",
+    "lomo": "img/cajas/mk4-n64-eu-lomo.jpg",
+    "color": "#a8742a"
    }
   }
  }

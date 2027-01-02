@@ -1016,7 +1016,6 @@
    "curiosidades": [
     "En Japón se llama Gunners Heaven y en Europa, Rapid Reload.",
     "Nunca salió en Estados Unidos. Se dice que Sony de ese país no quería juegos en 2D para PlayStation.",
-    "La caja estilo americano con clasificación \"M\" que ves aquí la hicieron fans: esa edición no existió.",
     "Lo hizo Media.Vision, el estudio que después creó la saga de rol Wild Arms.",
     "Se parece tanto a Gunstar Heroes que varias revistas lo trataron de copia.",
     "Tienes un gancho para colgarte de paredes y techos, y mientras lo usas no recibes daño.",
@@ -1493,6 +1492,318 @@
    "secretos": [],
    "actualizado": 1798850000001,
    "huella": "3-ninjas-kick-back-sega-cd-1994-1"
+  },
+  {
+   "id": "game:mortal-kombat-4-arcade-1997",
+   "titulo": "Mortal Kombat 4",
+   "consola": "Arcade",
+   "anio": "1997",
+   "genero": "Lucha",
+   "desarrolladora": "Midway",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Sin precio fijo; en subastas de 2015 y 2016 las máquinas se vendieron a cerca de US$400 a US$575",
+   "disponibilidad": "La máquina es difícil de ver; el juego está en la Legacy Kollection",
+   "historia": "Shinnok, un dios caído que llevaba siglos encerrado en el Netherrealm, logra escapar con la ayuda del hechicero Quan Chi. Quiere vengarse de los Dioses Antiguos que lo desterraron, y parte por conquistar el reino de Edenia gracias a la traición de Tanya. Raiden vuelve a reunir a los guerreros de la Tierra para detenerlo.",
+   "curiosidades": [
+    "Fue el primer Mortal Kombat en 3D. Midway creó para él una placa propia, Zeus, capaz de mover 1,2 millones de polígonos por segundo.",
+    "También fue el primero de la saga en que cada luchador saca un arma. Si la sueltas, el rival puede recogerla.",
+    "Antes del estreno, Midway lo llevó de gira por 35 paradas en Estados Unidos con una versión de nueve luchadores.",
+    "Uno de esos nueve era Noob Saibot, que después solo quedó como personaje secreto en las consolas.",
+    "Meat nació como el modelo que usaba el equipo para mostrar a un luchador sin piel. Terminó siendo un personaje secreto.",
+    "Las Animalities se quedaron fuera porque eran muy difíciles de hacer en 3D."
+   ],
+   "notaMundial": "Dividió a la prensa: Next Generation le dio 3 de 5. GamePro elogió los gráficos y los personajes nuevos, pero criticó los errores y el control de la primera versión; la segunda le gustó más.",
+   "halloween": false,
+   "portada": "img/cajas/mk4-arcade-folleto.jpg",
+   "contraportada": "img/cajas/mk4-arcade-folleto-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/details/arcademanual_Mortal_Kombat_4_Conversion_Kit",
+   "manualFuente": "Internet Archive (kit de conversión, en inglés)",
+   "trucos": [
+    {
+     "nombre": "Meat",
+     "donde": "Selección de método de combate",
+     "seq": "Completa el modo Grupo con los 15 luchadores y empieza otra pelea",
+     "efecto": "Juegas como Meat, un cuerpo sin piel, con los golpes del luchador que elijas.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Toasty! 3D",
+     "donde": "Durante el Fatality \"Toasty\" de Scorpion",
+     "seq": "Mantén Start",
+     "efecto": "Se escucha a Dan Forden decir \"Toasty! 3D!\".",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Armas que no se pierden",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "002-002",
+     "efecto": "Nadie puede botar su arma.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Combate explosivo",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "050-050",
+     "efecto": "El perdedor explota con el último golpe.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Muchas armas",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "555-555",
+     "efecto": "Aparecen todas las armas en la pelea.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Pelear en la guarida de Goro",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "011-011",
+     "efecto": "Te lleva al escenario del Fatality con púas en el techo.",
+     "fuente": "MKKomplete",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798900000000,
+   "huella": "mortal-kombat-4-arcade-1997-1"
+  },
+  {
+   "id": "game:mortal-kombat-4-playstation-1998",
+   "titulo": "Mortal Kombat 4",
+   "consola": "PlayStation",
+   "anio": "1998",
+   "genero": "Lucha",
+   "desarrolladora": "Midway (conversión de Eurocom)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Americana: suelto ~US$16 / completo ~US$32 / nuevo ~US$200. Europea: suelto ~US$43 / completo ~US$68 / nuevo ~US$266",
+   "disponibilidad": "Fácil de conseguir",
+   "historia": "Shinnok, un dios caído que llevaba siglos encerrado en el Netherrealm, logra escapar con la ayuda del hechicero Quan Chi. Quiere vengarse de los Dioses Antiguos que lo desterraron, y parte por conquistar el reino de Edenia gracias a la traición de Tanya. Raiden vuelve a reunir a los guerreros de la Tierra para detenerlo.",
+   "curiosidades": [
+    "La conversión la hizo el estudio inglés Eurocom, con ayuda de Ed Boon y de Dave Michicich, jefe de arte del juego.",
+    "Aquí la introducción, las biografías y los finales son videos. En Nintendo 64 se ven con los personajes moviéndose dentro del juego.",
+    "El final de Reiko es distinto al de Nintendo 64: se ve cómo recibe el casco de Shao Kahn.",
+    "Goro vuelve como penúltimo jefe solo en las versiones para la casa. En el arcade no está.",
+    "En Europa lo distribuyó GT Interactive."
+   ],
+   "notaMundial": "GameSpot le puso 8,6 y IGN 8,0, pero la revista oficial de PlayStation lo dejó en 5 de 10. Su promedio en GameRankings es de 75,75%.",
+   "halloween": false,
+   "portada": "img/cajas/mk4-ps1-us.jpg",
+   "contraportada": "img/cajas/mk4-ps1-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/details/Mortal_Kombat_4_English",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Jugar con Goro",
+     "donde": "Selección de personaje",
+     "seq": "Gana el juego con Shinnok. Luego mantén Correr sobre HIDDEN, presiona ↑ ↑ ↑ ← hasta Shinnok y, sin soltar, presiona Bloqueo",
+     "efecto": "Peleas con el gigante de cuatro brazos.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Noob Saibot",
+     "donde": "Selección de personaje",
+     "seq": "Gana el juego con Reiko y usa el código 012-012 en Versus. Luego mantén Correr sobre HIDDEN, presiona ↑ ↑ ← hasta Reiko y, sin soltar, presiona Bloqueo",
+     "efecto": "Peleas con el ninja de las sombras.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Meat",
+     "donde": "Selección de método de combate",
+     "seq": "Completa el modo Grupo con los 15 luchadores y empieza otra pelea",
+     "efecto": "Juegas como Meat, un cuerpo sin piel, con los golpes del luchador que elijas.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Menú secreto",
+     "donde": "Opciones",
+     "seq": "Usa el código 302-213 en Versus. Luego marca Versus Screen Enabled y mantén Bloqueo + Correr por 10 segundos",
+     "efecto": "Puedes ver los finales y activar los Fatalities fáciles.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Fatality con un botón",
+     "donde": "Con los Fatalities activados en el menú secreto",
+     "seq": "↓ + Puño alto después de \"Finish Him\"",
+     "efecto": "Hace el remate sin el comando completo.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Cabezas grandes",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "321-321",
+     "efecto": "Los luchadores pelean con la cabeza gigante. Solo en las consolas.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Armas que no se pierden",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "002-002",
+     "efecto": "Nadie puede botar su arma.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Combate explosivo",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "050-050",
+     "efecto": "El perdedor explota con el último golpe.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Muchas armas",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "555-555",
+     "efecto": "Aparecen todas las armas en la pelea.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Pelear en la guarida de Goro",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "011-011",
+     "efecto": "Te lleva al escenario del Fatality con púas en el techo.",
+     "fuente": "MKKomplete",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798900000000,
+   "huella": "mortal-kombat-4-playstation-1998-1"
+  },
+  {
+   "id": "game:mortal-kombat-4-n64-1998",
+   "titulo": "Mortal Kombat 4",
+   "consola": "N64",
+   "anio": "1998",
+   "genero": "Lucha",
+   "desarrolladora": "Midway (conversión de Eurocom)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Americana: suelto ~US$25 / completo ~US$80 / nuevo ~US$232",
+   "disponibilidad": "Cartucho fácil de conseguir; con caja es más escaso",
+   "historia": "Shinnok, un dios caído que llevaba siglos encerrado en el Netherrealm, logra escapar con la ayuda del hechicero Quan Chi. Quiere vengarse de los Dioses Antiguos que lo desterraron, y parte por conquistar el reino de Edenia gracias a la traición de Tanya. Raiden vuelve a reunir a los guerreros de la Tierra para detenerlo.",
+   "curiosidades": [
+    "La conversión la hizo el estudio inglés Eurocom, con ayuda de Ed Boon y de Dave Michicich, jefe de arte del juego.",
+    "Como el cartucho no tenía espacio para videos, los finales se cuentan con los mismos personajes del juego.",
+    "Kitana quedó escondida en el cartucho, pero solo aparece con un código de GameShark.",
+    "Goro vuelve como penúltimo jefe solo en las versiones para la casa. En el arcade no está.",
+    "Fue la versión mejor evaluada: GameSpot le puso 8,9 e IGN 8,8.",
+    "Después salió Mortal Kombat Gold para Dreamcast, una versión ampliada de este mismo juego."
+   ],
+   "notaMundial": "Muy buenas notas: 8,9 en GameSpot y 8,8 en IGN. Next Generation fue más fría, con 3 de 5. Su promedio en GameRankings es de 76,07%.",
+   "halloween": false,
+   "portada": "img/cajas/mk4-n64-us.jpg",
+   "contraportada": "img/cajas/mk4-n64-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/download/Nintendo64Manuals_201812/Mortal%20Kombat%204%20%28USA%29_text.pdf",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Menú secreto",
+     "donde": "Opciones, con Continues marcado",
+     "seq": "Mantén Bloqueo + Correr por 10 segundos",
+     "efecto": "Puedes ver los finales y activar los Fatalities fáciles.",
+     "fuente": "GameSpot y MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Goro",
+     "donde": "Selección de personaje",
+     "seq": "Gana el juego con Shinnok. Luego mantén Correr sobre HIDDEN, presiona ↑ ↑ ↑ ← hasta Shinnok y, sin soltar, presiona Bloqueo",
+     "efecto": "Peleas con el gigante de cuatro brazos.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Noob Saibot",
+     "donde": "Selección de personaje",
+     "seq": "Gana el juego con Reiko y usa el código 012-012 en Versus. Luego mantén Correr sobre HIDDEN, presiona ↑ ↑ ← hasta Reiko y, sin soltar, presiona Bloqueo",
+     "efecto": "Peleas con el ninja de las sombras.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Meat",
+     "donde": "Selección de método de combate",
+     "seq": "Completa el modo Grupo con los 15 luchadores y empieza otra pelea",
+     "efecto": "Juegas como Meat, un cuerpo sin piel, con los golpes del luchador que elijas.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Fatality con un botón",
+     "donde": "Con los Fatalities activados en el menú secreto",
+     "seq": "↓ + Puño alto después de \"Finish Him\"",
+     "efecto": "Hace el remate sin el comando completo.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Cabezas grandes",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "321-321",
+     "efecto": "Los luchadores pelean con la cabeza gigante. Solo en las consolas.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Armas que no se pierden",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "002-002",
+     "efecto": "Nadie puede botar su arma.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Combate explosivo",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "050-050",
+     "efecto": "El perdedor explota con el último golpe.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Muchas armas",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "555-555",
+     "efecto": "Aparecen todas las armas en la pelea.",
+     "fuente": "MKKomplete",
+     "conf": true
+    },
+    {
+     "nombre": "Pelear en la guarida de Goro",
+     "donde": "Pantalla Versus, con Puño bajo, Bloqueo y Patada baja",
+     "seq": "011-011",
+     "efecto": "Te lleva al escenario del Fatality con púas en el techo.",
+     "fuente": "MKKomplete",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798900000000,
+   "huella": "mortal-kombat-4-n64-1998-1"
   }
  ]
 }
