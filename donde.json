@@ -1363,6 +1363,27 @@
     }
    ],
    "tambien": "Esta versión no está a la venta hoy. Sí están la de PC y la de arcade, que viene en la Legacy Kollection."
+  },
+  "game:mortal-kombat-4-game-boy-color-1998": {
+   "estado": "otra",
+   "opciones": [
+    {
+     "nombre": "Mortal Kombat 4 en GOG",
+     "detalle": "PC · compra digital · versión de PC",
+     "link": "https://www.gog.com/en/game/mortal_kombat_4"
+    },
+    {
+     "nombre": "Mortal Kombat: Legacy Kollection en Steam",
+     "detalle": "PC · compra digital · incluye la versión arcade",
+     "link": "https://store.steampowered.com/app/3454980/Mortal_Kombat_Legacy_Kollection/"
+    }
+   ],
+   "tambien": "Esta versión no está a la venta hoy. Sí están la de PC y la de arcade, que viene en la Legacy Kollection."
+  },
+  "game:mortal-kombat-gold-dreamcast-1999": {
+   "estado": "no",
+   "opciones": [],
+   "tambien": "No encontramos ninguna reedición. Mortal Kombat 4, el juego en que se basa, sí está a la venta en GOG y dentro de Mortal Kombat: Legacy Kollection."
   }
  }
 }

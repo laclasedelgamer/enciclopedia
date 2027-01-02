@@ -631,6 +631,33 @@
     "lomo": "img/cajas/mk4-n64-eu-lomo.jpg",
     "color": "#a8742a"
    }
+  },
+  "game:mortal-kombat-4-game-boy-color-1998": {
+   "americana": {
+    "portada": "img/cajas/mk4-gbc-us.jpg",
+    "contraportada": "img/cajas/mk4-gbc-us-contra.jpg",
+    "lomo": "img/cajas/mk4-gbc-us-lomo.jpg",
+    "color": "#0a0a0b"
+   },
+   "europa": {
+    "portada": "img/cajas/mk4-gbc-eu.jpg",
+    "contraportada": "img/cajas/mk4-gbc-eu-contra.jpg",
+    "color": "#0a0a0b"
+   }
+  },
+  "game:mortal-kombat-gold-dreamcast-1999": {
+   "americana": {
+    "portada": "img/cajas/mk-gold-dc-us.jpg",
+    "contraportada": "img/cajas/mk-gold-dc-us-contra.jpg",
+    "lomo": "img/cajas/mk-gold-dc-us-lomo.jpg",
+    "color": "#8a6a1c"
+   },
+   "europa": {
+    "portada": "img/cajas/mk-gold-dc-eu.jpg",
+    "contraportada": "img/cajas/mk-gold-dc-eu-contra.jpg",
+    "lomo": "img/cajas/mk-gold-dc-eu-lomo.jpg",
+    "color": "#4450a8"
+   }
   }
  }
 }

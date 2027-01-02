@@ -1804,6 +1804,150 @@
    "secretos": [],
    "actualizado": 1798900000000,
    "huella": "mortal-kombat-4-n64-1998-1"
+  },
+  {
+   "id": "game:mortal-kombat-4-game-boy-color-1998",
+   "titulo": "Mortal Kombat 4",
+   "consola": "Game Boy Color",
+   "anio": "1998",
+   "genero": "Lucha",
+   "desarrolladora": "Digital Eclipse (editado por Midway)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Poco común",
+   "precio": "Americana: suelto ~US$24 / completo ~US$53 / nuevo ~US$142. Europea: suelto ~US$12 / completo ~US$35 / nuevo ~US$60",
+   "disponibilidad": "Se consigue sin mucho problema; la europea es más barata",
+   "historia": "Shinnok escapó del Netherrealm y quiere vengarse de los dioses que lo desterraron. Raiden reúne a los guerreros de la Tierra para frenarlo. Es la misma historia del arcade, pero contada en peleas 2D de bolsillo: eliges luchador y subes hasta enfrentar a Shinnok.",
+   "curiosidades": [
+    "Es el único Mortal Kombat 4 en 2D. Usa el motor que Digital Eclipse había hecho para Mortal Kombat 3 de Game Boy.",
+    "Trae nueve luchadores: Raiden, Quan Chi, Fujin, Liu Kang, Sub-Zero, Reiko, Tanya, Scorpion y Reptile, que está oculto.",
+    "Los Fatalities se ven en pequeños videos, algo poco común en un cartucho de Game Boy Color.",
+    "Tiene voces grabadas. La caja lo anuncia como una de las grandes novedades.",
+    "Quedaron fuera los combos y las armas, que eran lo nuevo de Mortal Kombat 4.",
+    "También funciona en la Game Boy original, en blanco y negro.",
+    "Digital Eclipse es el mismo estudio que en 2025 hizo la Mortal Kombat: Legacy Kollection."
+   ],
+   "notaMundial": "Fue la versión peor recibida del juego: GameSpot le puso 3,5, IGN 4,0 y la revista Total Game Boy un 51%.",
+   "halloween": false,
+   "portada": "img/cajas/mk4-gbc-us.jpg",
+   "contraportada": "img/cajas/mk4-gbc-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://www.videogamemanual.com/gbc/Mortal%20Kombat%204%20(USA).pdf",
+   "manualFuente": "Video Game Manual (inglés)",
+   "trucos": [
+    {
+     "nombre": "Jugar con Reptile",
+     "donde": "Pantalla de código de Kombat",
+     "seq": "192234",
+     "efecto": "Desbloquea a Reptile, el luchador oculto.",
+     "fuente": "StrategyWiki",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798903600000,
+   "huella": "mortal-kombat-4-game-boy-color-1998-1"
+  },
+  {
+   "id": "game:mortal-kombat-gold-dreamcast-1999",
+   "titulo": "Mortal Kombat Gold",
+   "consola": "Sega Dreamcast",
+   "anio": "1999",
+   "genero": "Lucha",
+   "desarrolladora": "Eurocom (editado por Midway)",
+   "nota": 0,
+   "duracion": "",
+   "dificultad": "",
+   "rareza": "Común",
+   "precio": "Americana: suelto ~US$33 / completo ~US$50 / nuevo ~US$71. Edición Hot! New!: completo ~US$55 / nuevo ~US$104",
+   "disponibilidad": "Fácil de conseguir; la europea aparece menos",
+   "historia": "Es la misma guerra de Mortal Kombat 4: Shinnok escapa del Netherrealm con ayuda de Quan Chi y quiere vengarse de los Dioses Antiguos. Raiden y los guerreros de la Tierra salen a detenerlo, esta vez con viejos conocidos que vuelven a la pelea.",
+   "curiosidades": [
+    "Es el único Mortal Kombat que salió en Dreamcast, y estuvo entre los juegos de estreno de la consola en Estados Unidos.",
+    "Suma a Kitana, Mileena, Cyrax, Kung Lao y Baraka. Sektor está oculto.",
+    "Antes de pelear eliges tu arma, algo que no existía en Mortal Kombat 4.",
+    "La primera tirada venía con errores graves. Al mes salió una versión corregida, que además permitía guardar en la VMU.",
+    "Para reconocer la corregida: el disco es rojizo y no dorado, y el manual dice \"Hot! New!\" en verde.",
+    "Iba a tener otro personaje, Belokk, pero no alcanzó el tiempo. Sus imágenes se filtraron a la revista Game Informer y por años se creyó que estaba escondido en el juego.",
+    "Fue el segundo juego más vendido de Dreamcast en Brasil."
+   ],
+   "notaMundial": "Notas bajas: GameSpot 5 de 10, IGN 6,3 y Next Generation 2 de 5. Lo compararon con Soulcalibur, que salió para la misma consola y se veía mucho mejor. Promedio en GameRankings: 55%.",
+   "halloween": false,
+   "portada": "img/cajas/mk-gold-dc-us.jpg",
+   "contraportada": "img/cajas/mk-gold-dc-us-contra.jpg",
+   "youtubeUrl": "",
+   "manual": "https://archive.org/details/Mortal_Kombat_Gold_1999_U_color",
+   "manualFuente": "Internet Archive (inglés)",
+   "trucos": [
+    {
+     "nombre": "Menú de trucos",
+     "donde": "Pantalla de título",
+     "seq": "↑, ↑, ↓, ↓, ←, ←, →, →",
+     "efecto": "Se escucha \"Outstanding\". Después, en el menú principal, marca Options y presiona L + R para abrirlo.",
+     "fuente": "MegaGames y Cheat Code Central",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Goro",
+     "donde": "Con el menú de trucos activado, en Selección de personaje",
+     "seq": "Marca HIDDEN, mantén L + R y presiona ↑ ← A",
+     "efecto": "Peleas con el gigante de cuatro brazos.",
+     "fuente": "Cheat Code Central y MegaGames",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Noob Saibot",
+     "donde": "Con el menú de trucos activado, en Selección de personaje",
+     "seq": "Marca HIDDEN, mantén L + R y presiona ↑ ↑ ← ← ← ← A",
+     "efecto": "Peleas con el ninja de las sombras.",
+     "fuente": "MegaGames y Kamidogu",
+     "conf": true
+    },
+    {
+     "nombre": "Jugar con Sektor",
+     "donde": "Con el menú de trucos activado, en Selección de personaje",
+     "seq": "Marca HIDDEN, mantén L + R y presiona ↑ ↑ ↑ ↑ ← ← ← ← A",
+     "efecto": "Peleas con el ninja robot rojo.",
+     "fuente": "MegaGames y Kamidogu",
+     "conf": true
+    },
+    {
+     "nombre": "Cabezas grandes",
+     "donde": "Pantalla Versus (código de Kombat)",
+     "seq": "321-321",
+     "efecto": "Los luchadores pelean con la cabeza gigante.",
+     "fuente": "GameRevolution",
+     "conf": true
+    },
+    {
+     "nombre": "Combate explosivo",
+     "donde": "Pantalla Versus (código de Kombat)",
+     "seq": "050-050",
+     "efecto": "El perdedor explota con el último golpe.",
+     "fuente": "GameRevolution",
+     "conf": true
+    },
+    {
+     "nombre": "Muchas armas",
+     "donde": "Pantalla Versus (código de Kombat)",
+     "seq": "555-555",
+     "efecto": "Aparecen todas las armas en la pelea.",
+     "fuente": "GameRevolution",
+     "conf": true
+    },
+    {
+     "nombre": "Pelear en la guarida de Goro",
+     "donde": "Pantalla Versus (código de Kombat)",
+     "seq": "011-011",
+     "efecto": "Te lleva a ese escenario.",
+     "fuente": "GameRevolution",
+     "conf": true
+    }
+   ],
+   "secretos": [],
+   "actualizado": 1798903600000,
+   "huella": "mortal-kombat-gold-dreamcast-1999-1"
   }
  ]
 }

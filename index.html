@@ -434,7 +434,7 @@ main.wrap{position:relative;z-index:1}
 var CATALOG_URL='catalogo.json';
 var LS='lcg:';
 var NOTAS={1:'Nefasto',1.5:'Muy deficiente',2:'Muy malo',2.5:'Flojo',3:'Malo',3.5:'Mediocre',4:'Solo si te sobra tiempo',4.5:'Pasable',5:'Salva con lo justo',5.5:'Bueno',6:'Entretenido y divierte',6.5:'Muy bueno',7:'Imprescindible'};
-var CONSOLE_ORDER=['GAME&WATCH','Game & Watch','Tiger Electronics','Famicom','NES','Famicom Disk System','Game Boy','SNES','Super Famicom','Virtual Boy','N64','Game Boy Color','Game Boy Advance','GameCube','Nintendo DS','Wii','Nintendo 3DS','Wii U','Switch','Switch 2','Sega Genesis','Sega CD','Sega 32X','Sega Master System','Sega Game Gear','Sega Saturn','PlayStation','Atari Jaguar','Arcade'];
+var CONSOLE_ORDER=['GAME&WATCH','Game & Watch','Tiger Electronics','Famicom','NES','Famicom Disk System','Game Boy','SNES','Super Famicom','Virtual Boy','N64','Game Boy Color','Game Boy Advance','GameCube','Nintendo DS','Wii','Nintendo 3DS','Wii U','Switch','Switch 2','Sega Genesis','Sega CD','Sega 32X','Sega Master System','Sega Game Gear','Sega Saturn','Sega Dreamcast','PlayStation','Atari Jaguar','Arcade'];
 var CONSOLE_LABEL={'Famicom Disk System':'Famicom Disk','Sega Genesis':'Sega Genesis / Mega Drive','Sega CD':'Sega CD / Mega-CD','GAME&WATCH':'Game & Watch'};
 function buildTabs(){
   var seen={};state.games.forEach(function(g){if(g.consola)seen[g.consola]=1});
@@ -615,7 +615,7 @@ var LOGOS={
   'Sega Master System':{img:'master-system'},'Sega Genesis':{img:'genesis-mega-drive'},'Sega 32X':{img:'32x'},
   'GAME&WATCH':{img:'game-and-watch',fondo:'game-and-watch-fondo',alto:1},'Game & Watch':{img:'game-and-watch',fondo:'game-and-watch-fondo',alto:1},'Tiger Electronics':{img:'tiger',fondo:'tiger-fondo'},'Famicom Disk System':{img:'famicom-disk',nombre:'Famicom Disk System'},'Game Boy':{img:'game-boy',oscuro:1},
   'N64':{img:'n64',alto:1,nombre:'Nintendo 64'},'Game Boy Color':{img:'game-boy-color'},'Game Boy Advance':{img:'game-boy-advance'},'Nintendo DS':{img:'ds',fondo:'ds-fondo'},
-  'Nintendo 3DS':{img:'3ds',fondo:'3ds-fondo'},'Sega Game Gear':{img:'game-gear',fondo:'game-gear-fondo',alto:1},'Sega CD':{img:'sega-cd',fondo:'sega-cd-fondo'},'Sega Saturn':{img:'saturn',fondo:'saturn-fondo'},'PlayStation':{img:'playstation',fondo:'playstation-fondo',alto:1},'Atari Jaguar':{img:'jaguar'},
+  'Nintendo 3DS':{img:'3ds',fondo:'3ds-fondo'},'Sega Game Gear':{img:'game-gear',fondo:'game-gear-fondo',alto:1},'Sega CD':{img:'sega-cd',fondo:'sega-cd-fondo'},'Sega Saturn':{img:'saturn',fondo:'saturn-fondo'},'Sega Dreamcast':{img:'dreamcast',fondo:'dreamcast-fondo',alto:1},'PlayStation':{img:'playstation',fondo:'playstation-fondo',alto:1},'Atari Jaguar':{img:'jaguar'},
   'Wii':{img:'wii'},'Wii U':{img:'wii-u'},'Arcade':{img:'arcade',alto:1}};
 function logoUrl(n){return 'img/logos/'+n+'.webp'}
 function renderHome(){
